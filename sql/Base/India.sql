@@ -4,8 +4,8 @@ UPDATE Improvement_BonusYieldChanges SET PrereqCivic='CIVIC_FEUDALISM' WHERE Id=
 -- Stepwells get +1 food per adajacent farm | November 28, 2026: 1 faith and gold from farms
 INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentImprovement) VALUES
     ('BBG_STEPWELL_FOOD', 'Placeholder', 'YIELD_FOOD', 1, 1, 'IMPROVEMENT_FARM'),
-    ('BBG_STEPWELL_FAITH', 'Placeholder', 'YIELD_FOOD', 1, 1, 'IMPROVEMENT_FAITH'),
-    ('BBG_STEPWELL_GOLD', 'Placeholder', 'YIELD_FOOD', 1, 1, 'IMPROVEMENT_GOLD');
+    ('BBG_STEPWELL_FAITH', 'Placeholder', 'YIELD_FAITH', 1, 1, 'IMPROVEMENT_FARM'),
+    ('BBG_STEPWELL_GOLD', 'Placeholder', 'YIELD_GOLD', 1, 1, 'IMPROVEMENT_FARM');
 INSERT INTO Improvement_Adjacencies (ImprovementType, YieldChangeId) VALUES
     ('IMPROVEMENT_STEPWELL', 'BBG_STEPWELL_FOOD'),
     ('IMPROVEMENT_STEPWELL', 'BBG_STEPWELL_FAITH'),
