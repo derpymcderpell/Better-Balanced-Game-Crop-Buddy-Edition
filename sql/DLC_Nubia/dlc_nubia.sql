@@ -1,7 +1,7 @@
 --UPDATE ModifierArguments SET Value='0' WHERE ModifierId='TRAIT_INFORMATION_RANGED_UNIT_PRODUCTION' and Name='Amount';
 --UPDATE ModifierArguments SET Value='25' WHERE ModifierId='TRAIT_RANGED_EXPERIENCE_MODIFIER' and Name='Amount';
 
-UPDATE Improvements SET PrereqCivic='CIVIC_CRAFTSMANSHIP' WHERE ImprovementType='IMPROVEMENT_HACIENDA';
+UPDATE Improvements SET PrereqCivic='CIVIC_CRAFTSMANSHIP' WHERE ImprovementType='IMPROVEMENT_PYRAMID';
 
 INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType , YieldChangeId) VALUES
     ('TRAIT_CIVILIZATION_TA_SETI' , 'River_Gold'),
