@@ -223,13 +223,13 @@ INSERT INTO BuildingModifiers(BuildingType, ModifierId) SELECT
 	'BUILDING_DAR_E_MEHR', 'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER';
 
 
--- November 28, 2026: Stepwells can be built on hills at feudalism; on Gandhi, grant faith and gold for farms
-INSERT OR IGNORE INTO Improvement_ValidTerrains (ImprovementType, TerrainType, PrereqCivic) VALUES
-	('IMPROVEMENT_STEPWELL', 'TERRAIN_GRASS_HILLS', 'CIVIC_FEUDALISM'),
-	('IMPROVEMENT_STEPWELL', 'TERRAIN_PLAINS_HILLS', 'CIVIC_FEUDALISM'),
-	('IMPROVEMENT_STEPWELL', 'TERRAIN_DESERT_HILLS', 'CIVIC_FEUDALISM'),
-	('IMPROVEMENT_STEPWELL', 'TERRAIN_TUNDRA_HILLS', 'CIVIC_FEUDALISM'),
-	('IMPROVEMENT_STEPWELL', 'TERRAIN_SNOW_HILLS', 'CIVIC_FEUDALISM');
+-- November 28, 2026: Stepwells can be built on hills
+INSERT OR IGNORE INTO Improvement_ValidTerrains (ImprovementType, TerrainType) VALUES
+	('IMPROVEMENT_STEPWELL', 'TERRAIN_GRASS_HILLS'),
+	('IMPROVEMENT_STEPWELL', 'TERRAIN_PLAINS_HILLS'),
+	('IMPROVEMENT_STEPWELL', 'TERRAIN_DESERT_HILLS'),
+	('IMPROVEMENT_STEPWELL', 'TERRAIN_TUNDRA_HILLS'),
+	('IMPROVEMENT_STEPWELL', 'TERRAIN_SNOW_HILLS');
 
 -- November 28, 2026: Stepwells gain faith at Theology and Reformed Church for Gandhi
 INSERT INTO RequirementSets(RequirementSetId, RequirementSetType) VALUES
