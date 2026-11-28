@@ -861,7 +861,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_STEPWELL_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Indian unique builder improvement unlocked with Irrigation.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food, +1 [ICON_FAITH] Faith, and +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith with Feudalism.[NEWLINE]+1 [ICON_FOOD] Food for each adjacent Farm.[NEWLINE]+1 [ICON_FAITH] Faith if adjacent to a Holy Site district.[NEWLINE]+1 [ICON_HOUSING] Housing with Sanitation.[NEWLINE][NEWLINE]Cannot be built adjacent to another Stepwell. May not be built on Hills until Feudalism.</Text>
+			<Text>Indian unique builder improvement unlocked with Irrigation.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food, +1 [ICON_FAITH] Faith, and +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith with Feudalism.[NEWLINE]+1 [ICON_FOOD] Food for each adjacent Farm.[NEWLINE]+1 [ICON_FAITH] Faith if adjacent to a Holy Site district.[NEWLINE]+1 [ICON_HOUSING] Housing with Sanitation.[NEWLINE][NEWLINE]Cannot be built adjacent to another Stepwell.</Text>
 		</Replace>
 
 
@@ -1250,7 +1250,7 @@
 		<!-- == NUBIA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_TA_SETI_DESCRIPTION" Language="en_US">
-			<Text>+30% [ICON_PRODUCTION] Production toward Ranged and Naval Ranged units. All Ranged and Naval Ranged units gain +50% combat experience. Mines over strategic resources provide +1 [ICON_PRODUCTION]. Mines over bonus and luxury resources provide +2 [ICON_GOLD] Gold.[NEWLINE][NEWLINE]All [ICON_DISTRICT] Districts except for the [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone receive no adjacency bonuses.[NEWLINE][NEWLINE][NEWLINE][ICON_BULLET]Bias: T2 Plains, T5 Minable Resources.</Text>
+			<Text>+30% [ICON_PRODUCTION] Production toward Ranged and Naval Ranged units. All Ranged and Naval Ranged units gain +50% combat experience. Mines over strategic resources provide +1 [ICON_PRODUCTION]. Mines over bonus and luxury resources provide +2 [ICON_GOLD] Gold.[NEWLINE][NEWLINE]All [ICON_DISTRICT] Districts except for the [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone receive no adjacency bonuses except from [ICON_DISTRICT_NEIGHBORHOOD] Neighbourhoods.[NEWLINE][NEWLINE][NEWLINE][ICON_BULLET]Bias: T2 Plains, T5 Minable Resources.</Text>
 		</Replace>
 		<!-- = leader ability = --> <!-- production icon -->
 		<Replace Tag="LOC_TRAIT_LEADER_KANDAKE_OF_MEROE_DESCRIPTION" Language="en_US">
