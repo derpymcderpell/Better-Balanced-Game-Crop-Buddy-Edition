@@ -84,7 +84,7 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_RAMSES', 'BBG_PTOLE_FASTER_HS_RIVER');
 
 -- 03/12/24 Ramses gets +1 production for HS adjacent to river
-INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
+/*INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
     ('BBG_RAMSES_RIVER_PRODUCTION_HS', 'MODIFIER_PLAYER_CITIES_RIVER_ADJACENCY');
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_RAMSES_RIVER_PRODUCTION_HS', 'Amount', 1),
@@ -92,7 +92,7 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_RAMSES_RIVER_PRODUCTION_HS', 'DistrictType', 'DISTRICT_HOLY_SITE'),
     ('BBG_RAMSES_RIVER_PRODUCTION_HS', 'YieldType', 'YIELD_PRODUCTION');
 INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
-    ('TRAIT_LEADER_RAMSES', 'BBG_RAMSES_RIVER_PRODUCTION_HS');
+    ('TRAIT_LEADER_RAMSES', 'BBG_RAMSES_RIVER_PRODUCTION_HS');*/
 
 -- November 27, 2026: HS IZ standard adj
 -- November 28, 2026: Sphinxes grant adj instead
