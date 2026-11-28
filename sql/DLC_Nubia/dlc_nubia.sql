@@ -1,10 +1,13 @@
 --UPDATE ModifierArguments SET Value='0' WHERE ModifierId='TRAIT_INFORMATION_RANGED_UNIT_PRODUCTION' and Name='Amount';
 --UPDATE ModifierArguments SET Value='25' WHERE ModifierId='TRAIT_RANGED_EXPERIENCE_MODIFIER' and Name='Amount';
 
+UPDATE Improvements SET PrereqCivic='CIVIC_CRAFTSMANSHIP' WHERE ImprovementType='IMPROVEMENT_HACIENDA';
+
 INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType , YieldChangeId) VALUES
     ('TRAIT_CIVILIZATION_TA_SETI' , 'River_Gold'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Harbor_Gold'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'District_Gold'),
+    ('TRAIT_CIVILIZATION_TA_SETI' , 'BBG_COMMERCIAL_HUB_CITY_CENTER'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Mountains_Science1'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Mountains_Science2'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Mountains_Science3'),
