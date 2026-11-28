@@ -23,6 +23,11 @@ INSERT INTO Adjacency_YieldChanges(ID, Description, YieldType, YieldChange, Adja
     ('BBG_COMMERCIAL_HUB_CITY_CENTER', 'LOC_DISTRICT_CITY_CENTER_GOLD', 'YIELD_GOLD', 2, 'DISTRICT_CITY_CENTER');
 INSERT INTO District_Adjacencies(DistrictType, YieldChangeId) VALUES
     ('DISTRICT_COMMERCIAL_HUB', 'BBG_COMMERCIAL_HUB_CITY_CENTER');
+
+-- November 28, 2026: Exclude Nubia
+INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType , YieldChangeId) VALUES
+    ('TRAIT_CIVILIZATION_TA_SETI' , 'BBG_COMMERCIAL_HUB_CITY_CENTER');
+
 UPDATE Building_YieldChanges SET YieldChange=2 WHERE BuildingType='BUILDING_MARKET' AND YieldType='YIELD_GOLD';
 
 UPDATE Adjacency_YieldChanges SET YieldChange=1 WHERE ID='River_Gold';
