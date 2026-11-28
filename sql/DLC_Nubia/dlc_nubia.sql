@@ -12,7 +12,6 @@ INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType , YieldChangeId) VALUES
     ('TRAIT_CIVILIZATION_TA_SETI' , 'River_Gold'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Harbor_Gold'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'District_Gold'),
-    ('TRAIT_CIVILIZATION_TA_SETI' , 'BBG_COMMERCIAL_HUB_CITY_CENTER'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Mountains_Science1'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Mountains_Science2'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Mountains_Science3'),
