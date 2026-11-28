@@ -4,11 +4,11 @@
 UPDATE Improvements SET PrereqCivic='CIVIC_CRAFTSMANSHIP' WHERE ImprovementType='IMPROVEMENT_PYRAMID';
 
 INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType , YieldChangeId) VALUES
-    ('TRAIT_CIVILIZATION_TA_SETI' , 'Government_Culture'),
+    /*('TRAIT_CIVILIZATION_TA_SETI' , 'Government_Culture'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Government_Science'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Government_Faith'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Government_Production'),
-    ('TRAIT_CIVILIZATION_TA_SETI' , 'Government_Gold'),
+    ('TRAIT_CIVILIZATION_TA_SETI' , 'Government_Gold'),*/
     ('TRAIT_CIVILIZATION_TA_SETI' , 'River_Gold'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'Harbor_Gold'),
     ('TRAIT_CIVILIZATION_TA_SETI' , 'District_Gold'),
