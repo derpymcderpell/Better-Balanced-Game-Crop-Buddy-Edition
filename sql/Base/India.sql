@@ -1,3 +1,12 @@
+INSERT INTO RequirementSets(RequirementSetId , RequirementSetType) VALUES
+    ('BBG_PLAYER_IS_GANDHI', 'REQUIREMENTSET_TEST_ANY');
+INSERT INTO RequirementSetRequirements(RequirementSetId , RequirementId) VALUES
+    ('BBG_PLAYER_IS_GANDHI', 'BBG_PLAYER_IS_GANDHI_REQUIREMENT');
+INSERT INTO Requirements(RequirementId , RequirementType) VALUES
+    ('BBG_PLAYER_IS_GANDHI_REQUIREMENT' , 'REQUIREMENT_PLAYER_LEADER_TYPE_MATCHES');
+INSERT INTO RequirementArguments(RequirementId , Name, Value) VALUES
+    ('BBG_PLAYER_IS_GANDHI_REQUIREMENT' , 'LeaderType', 'LEADER_GANDHI');
+
 -- Stepwell Unique Improvement gets +1 base Faith and +1 Food moved from Professional Sports to Feudalism
 UPDATE Improvement_YieldChanges SET YieldChange=1 WHERE ImprovementType='IMPROVEMENT_STEPWELL' AND YieldType='YIELD_FAITH'; 
 UPDATE Improvement_BonusYieldChanges SET PrereqCivic='CIVIC_FEUDALISM' WHERE Id='20';
@@ -15,14 +24,14 @@ INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId) VALUES
 
 -- +1 gold to farms adj to stepwell
 INSERT INTO Requirements (RequirementId, RequirementType) VALUES
-    ('BBG_REQUIRES_PLOT_ADJACENT_TO_STEPWELL', 'REQUIREMENT_PLOT_ADJACENT_IMPROVEMENT_TYPE_MATCHES');
+    ('BBG_REQUIRES_GANDHI_PLOT_ADJACENT_TO_STEPWELL', 'REQUIREMENT_PLOT_ADJACENT_IMPROVEMENT_TYPE_MATCHES');
 INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
-    ('BBG_REQUIRES_PLOT_ADJACENT_TO_STEPWELL', 'ImprovementType', 'IMPROVEMENT_STEPWELL'),
-    ('BBG_REQUIRES_PLOT_ADJACENT_TO_STEPWELL', 'ImprovementType', 'BBG_PLAYER_IS_GANDHI_REQUIREMENT');
+    ('BBG_REQUIRES_GANDHI_PLOT_ADJACENT_TO_STEPWELL', 'ImprovementType', 'IMPROVEMENT_STEPWELL');
 INSERT INTO RequirementSets(RequirementSetId , RequirementSetType) VALUES
 	('BBG_GANDHI_STEPWELL_ADJACENT', 'REQUIREMENTSET_TEST_ALL');
 INSERT INTO RequirementSetRequirements(RequirementSetId , RequirementId) VALUES
-	('BBG_GANDHI_STEPWELL_ADJACENT', 'BBG_REQUIRES_PLOT_ADJACENT_TO_STEPWELL');
+	('BBG_GANDHI_STEPWELL_ADJACENT', 'BBG_REQUIRES_PLOT_ADJACENT_TO_STEPWELL'),
+	('BBG_GANDHI_STEPWELL_ADJACENT', 'BBG_PLAYER_IS_GANDHI_REQUIREMENT');
 INSERT INTO Modifiers(ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId) VALUES
     ('BBG_FARM_GOLD_STEPWELL', 'MODIFIER_SINGLE_PLOT_ADJUST_PLOT_YIELDS', 0, 0, 'BBG_GANDHI_STEPWELL_ADJACENT');
 INSERT INTO ModifierArguments(ModifierId, Name, Value) VALUES
@@ -106,15 +115,6 @@ INSERT INTO Requirements (RequirementId, RequirementType, Inverse) VALUES
 --     ('REQUIREMENT_UNIT_IS_SETTLER', 'UnitType', 'UNIT_SETTLER');
 
 -- 05/07/24 Gandhi movement settler/builder delayed to cities with hs
-INSERT INTO RequirementSets(RequirementSetId , RequirementSetType) VALUES
-    ('BBG_PLAYER_IS_GANDHI', 'REQUIREMENTSET_TEST_ANY');
-INSERT INTO RequirementSetRequirements(RequirementSetId , RequirementId) VALUES
-    ('BBG_PLAYER_IS_GANDHI', 'BBG_PLAYER_IS_GANDHI_REQUIREMENT');
-INSERT INTO Requirements(RequirementId , RequirementType) VALUES
-    ('BBG_PLAYER_IS_GANDHI_REQUIREMENT' , 'REQUIREMENT_PLAYER_LEADER_TYPE_MATCHES');
-INSERT INTO RequirementArguments(RequirementId , Name, Value) VALUES
-    ('BBG_PLAYER_IS_GANDHI_REQUIREMENT' , 'LeaderType', 'LEADER_GANDHI');
-
 INSERT INTO Types (Type, Kind) VALUES
     ('BBG_ABILITY_GANDHI_SETTLER_BUILDER_MOVEMENT', 'KIND_ABILITY');
 INSERT INTO TypeTags (Type, Tag) VALUES
