@@ -605,7 +605,7 @@ INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
     ('BBG_POLICY_NAVAL_GUILDS', 'POLICY_SUK_JAHAZI_PRODUCTION');
 
 INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
-    ('POLICY_MARITIME_INDUSTRIES', 'BBG_POLICY_NAVAL_GUILDS'),
+    ('POLICY_MARITIME_INDUSTRIES', 'BBG_POLICY_NAVAL_GUILDS');
 
     -- Diplomatic Capital: Now increases war weariness for enemies
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
