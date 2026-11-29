@@ -38,7 +38,7 @@ UPDATE Units SET Combat = 60, RangedCombat = 70 WHERE UnitType = 'UNIT_MER_GRENZ
 --         'LEADER_MINOR_CIV_RELIGIOUS', 'LEADER_MINOR_CIV_SCIENTIFIC', 'LEADER_MINOR_CIV_TRADE');
 
 -- remove green card ? 
-DELETE FROM Modifiers WHERE ModifierId = 'MODIFIER_MER_CROWNLANDS_DIPLOMACY_SLOT';
+--DELETE FROM Modifiers WHERE ModifierId = 'MODIFIER_MER_CROWNLANDS_DIPLOMACY_SLOT';
 
 -- implement the unique gpp that captures cs you re suz
 INSERT INTO Types(Type, Kind) 
