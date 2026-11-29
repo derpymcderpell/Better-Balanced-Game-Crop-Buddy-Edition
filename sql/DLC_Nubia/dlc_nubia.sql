@@ -37,7 +37,7 @@ INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType , YieldChangeId) VALUES
 -- 15/06/23 Nubia also gets xp bonus for naval ranged units
 INSERT INTO TypeTags (Type, Tag) VALUES
     ('ABILITY_NUBIA_RANGED_EXPERIENCE_MODIFIER', 'CLASS_NAVAL_RANGED');
-@@ -117,7 +143,7 @@ INSERT INTO ImprovementModifiers (ImprovementType, ModifierID) VALUES
+INSERT INTO ImprovementModifiers (ImprovementType, ModifierID) VALUES
     ('IMPROVEMENT_PYRAMID', 'TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER');
 
 -- Pyramid can be placed on any flat tiles, limited to one per city and non adjacent to another pyramid
@@ -45,7 +45,7 @@ UPDATE Improvements SET OnePerCity=0, SameAdjacentValid=0 WHERE ImprovementType=
 
 -- 01/12/24 removed
 -- Base Nubian Pyramid is +2 food/2 faith
-@@ -135,27 +161,31 @@ UPDATE Improvements SET OnePerCity=1, SameAdjacentValid=0 WHERE ImprovementType=
+--UPDATE Improvements SET OnePerCity=1, SameAdjacentValid=0 WHERE ImprovementType='IMPROVEMENT_PYRAMID';
 
 -- Nubian district gets standard adjacency from nubian pyramid
 INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentImprovement) VALUES
