@@ -56,7 +56,7 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
 
 
 -- Culture for every improvement on strat resource next to theater
-INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+ INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
     ('BBG_MAGNIFICENCE_CULTURE_ON_IMPROVED_STRAT_RESOURCE_NEXT_TO_THEATER_REQSET', 'REQUIREMENTSET_TEST_ALL'); 
 INSERT INTO RequirementSetRequirements (RequirementSetId , RequirementId) VALUES
     ('BBG_MAGNIFICENCE_CULTURE_ON_IMPROVED_STRAT_RESOURCE_NEXT_TO_THEATER_REQSET', 'REQUIRES_PLOT_HAS_IMPROVED_STRATEGIC'),
@@ -154,7 +154,7 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_MAGNIFICENCE_TOURISM_ON_IMPROVEMENTS', 'Amount', 25);
 INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
-    ('TRAIT_LEADER_MAGNIFICENCES', 'BBG_MAGNIFICENCE_TOURISM_ON_IMPROVEMENTS')
+    ('TRAIT_LEADER_MAGNIFICENCES', 'BBG_MAGNIFICENCE_TOURISM_ON_IMPROVEMENTS');
 
 -- 30/06/25 Catherine the Magnificient : No longer gets 1 culture on resources next to chateau
 -- Luxury next to chateau grant 1 amenity
