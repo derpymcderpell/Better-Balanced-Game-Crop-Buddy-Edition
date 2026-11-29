@@ -36,7 +36,7 @@ UPDATE Modifiers SET ModifierType='MODIFIER_PLAYER_ADJUST_PLOT_YIELD', SubjectRe
 UPDATE Improvements SET OnePerCity=1, SameAdjacentValid=1 WHERE ImprovementType='IMPROVEMENT_ROCK_HEWN_CHURCH';
     
 INSERT OR IGNORE INTO ModifiersModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId) SELECT
-    'BBG_ETHIOPIAN_CITY_HAS_IMPROVED_' || Resources.ResourceType, 'MODIFIER_SINGLE_PLOT_ADJUST_PLOT_YIELDS', 0, 0, 'BBG_CITY_HAS_IMPROVED_' || Resources.ResourceType || '_REQSET' FROM Resources WHERE NOT Resources.ResourceType='BBG_DUMMY_RESOURCE_MACEDON';
+    'BBG_ETHIOPIAN_CITY_HAS_IMPROVED_' || ResourceType, 'MODIFIER_SINGLE_PLOT_ADJUST_PLOT_YIELDS', 0, 0, 'BBG_CITY_HAS_IMPROVED_' || ResourceType || '_REQSET' FROM Resources WHERE NOT ResourceType='BBG_DUMMY_RESOURCE_MACEDON';
     
 INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_ETHIOPIAN_CITY_HAS_IMPROVED_RESOURCE_BANANAS', 'Amount', '1'),
