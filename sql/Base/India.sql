@@ -1,11 +1,11 @@
-INSERT INTO RequirementSets(RequirementSetId , RequirementSetType) VALUES
-    ('BBG_PLAYER_IS_GANDHI', 'REQUIREMENTSET_TEST_ANY');
-INSERT INTO RequirementSetRequirements(RequirementSetId , RequirementId) VALUES
-    ('BBG_PLAYER_IS_GANDHI', 'BBG_PLAYER_IS_GANDHI_REQUIREMENT');
 INSERT INTO Requirements(RequirementId , RequirementType) VALUES
     ('BBG_PLAYER_IS_GANDHI_REQUIREMENT' , 'REQUIREMENT_PLAYER_LEADER_TYPE_MATCHES');
 INSERT INTO RequirementArguments(RequirementId , Name, Value) VALUES
     ('BBG_PLAYER_IS_GANDHI_REQUIREMENT' , 'LeaderType', 'LEADER_GANDHI');
+INSERT INTO RequirementSets(RequirementSetId , RequirementSetType) VALUES
+    ('BBG_PLAYER_IS_GANDHI', 'REQUIREMENTSET_TEST_ANY');
+INSERT INTO RequirementSetRequirements(RequirementSetId , RequirementId) VALUES
+    ('BBG_PLAYER_IS_GANDHI', 'BBG_PLAYER_IS_GANDHI_REQUIREMENT');
 
 -- Stepwell Unique Improvement gets +1 base Faith and +1 Food moved from Professional Sports to Feudalism
 UPDATE Improvement_YieldChanges SET YieldChange=1 WHERE ImprovementType='IMPROVEMENT_STEPWELL' AND YieldType='YIELD_FAITH'; 
