@@ -109,12 +109,14 @@ UPDATE Improvements SET PrereqTech=NULL, PrereqCivic='CIVIC_CRAFTSMANSHIP' WHERE
 
 -- Nubia gets +40% production on districts when a Pyramid is in the city (from 20%, doubled when adjacent to city center) 
 -- Nubian Pyramid double district bonus even if not adjacent to city center
-UPDATE Modifiers SET SubjectRequirementSetId=NULL WHERE ModifierId='TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER';
+/*UPDATE Modifiers SET SubjectRequirementSetId=NULL WHERE ModifierId='TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER';
 UPDATE Modifiers SET ModifierType='MODIFIER_SINGLE_CITY_ADJUST_DISTRICT_PRODUCTION_MODIFIER' WHERE ModifierId='TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER';
-UPDATE ModifierArguments SET Value=20 WHERE ModifierId='TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER' AND Name='Amount';
-DELETE FROM TraitModifiers WHERE ModifierId='TRAIT_LEADER_KANDAKE_OF_MEROE';
-INSERT INTO ImprovementModifiers (ImprovementType, ModifierID) VALUES
-    ('IMPROVEMENT_PYRAMID', 'TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER');
+UPDATE ModifierArguments SET Value=20 WHERE ModifierId='TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER' AND Name='Amount';*/
+--DELETE FROM TraitModifiers WHERE ModifierId='TRAIT_LEADER_KANDAKE_OF_MEROE';
+/*INSERT INTO ImprovementModifiers (ImprovementType, ModifierID) VALUES
+    ('IMPROVEMENT_PYRAMID', 'TRAIT_PYRAMID_DISTRICT_PRODUCTION_MODIFIER');*/
+
+-- November 29, 2026: Fix pyramid prod: removed above BBG code (does mean needs next to city centre again)
 
 -- Pyramid can be placed on any flat tiles, limited to one per city and non adjacent to another pyramid
 UPDATE Improvements SET OnePerCity=0, SameAdjacentValid=0 WHERE ImprovementType='IMPROVEMENT_PYRAMID';
