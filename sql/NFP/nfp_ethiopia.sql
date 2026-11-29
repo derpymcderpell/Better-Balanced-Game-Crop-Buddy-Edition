@@ -193,7 +193,7 @@ INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_ETHIOPIAN_CITY_HAS_IMPROVED_RESOURCE_P0K_FIGS', 'YieldType', 'YIELD_CULTURE');
     
 INSERT OR IGNORE INTO ImprovementModifiers (ImprovementType, ModifierID) SELECT
-    'IMPROVEMENT_ROCK_HEWN_CHURCH', 'BBG_ETHIOPIAN_CITY_HAS_IMPROVED_' || Resources.ResourceType FROM Resources WHERE NOT Resources.ResourceType='BBG_DUMMY_RESOURCE_MACEDON';
+    'IMPROVEMENT_ROCK_HEWN_CHURCH', 'BBG_ETHIOPIAN_CITY_HAS_IMPROVED_' || ResourceType FROM Resources WHERE NOT Resources.ResourceType='BBG_DUMMY_RESOURCE_MACEDON';
 
 -- November 27, 2026: archaeologists + movement
 INSERT INTO Types (Type, Kind) VALUES
