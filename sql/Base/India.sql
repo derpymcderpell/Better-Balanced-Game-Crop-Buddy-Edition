@@ -170,7 +170,7 @@ INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
 	SELECT 'BBG_GANDHI_PURCHASE_LANDCIVILIAN_WITH_' || BuildingType, 'Tag', 'CLASS_LANDCIVILIAN' FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1 UNION
 	SELECT 'BBG_GANDHI_PURCHASE_LANDCIVILIAN_WITH_' || BuildingType, 'Tag', 'CLASS_SUPPORT' FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1;
 
-INSERT INTO TraitModifiers (TraitType, ModifierId)
+INSERT OR IGNORE INTO TraitModifiers (TraitType, ModifierId)
 	SELECT 'TRAIT_LEADER_SATYAGRAHA', 'BBG_GANDHI_PURCHASE_LANDCIVILIAN_WITH_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1;
 
 -- discount 30% on faith buying units with worship building
