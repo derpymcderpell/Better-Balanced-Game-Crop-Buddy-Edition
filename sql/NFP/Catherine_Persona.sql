@@ -56,7 +56,7 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
 
 
 -- Culture for every improvement on strat resource next to theater
- INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
     ('BBG_MAGNIFICENCE_CULTURE_ON_IMPROVED_STRAT_RESOURCE_NEXT_TO_THEATER_REQSET', 'REQUIREMENTSET_TEST_ALL'); 
 INSERT INTO RequirementSetRequirements (RequirementSetId , RequirementId) VALUES
     ('BBG_MAGNIFICENCE_CULTURE_ON_IMPROVED_STRAT_RESOURCE_NEXT_TO_THEATER_REQSET', 'REQUIRES_PLOT_HAS_IMPROVED_STRATEGIC'),
