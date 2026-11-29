@@ -18,8 +18,7 @@ INSERT INTO Improvement_Adjacencies (ImprovementType, YieldChangeId) VALUES
     ('IMPROVEMENT_STEPWELL', 'BBG_STEPWELL_FOOD'),
     ('IMPROVEMENT_STEPWELL', 'BBG_STEPWELL_FAITH');
 INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId)
-   SELECT TraitType, 'BBG_STEPWELL_FAITH' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_INDIA' GROUP BY CivilizationType UNION
-   SELECT TraitType, 'BBG_STEPWELL_GOLD' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_INDIA' GROUP BY CivilizationType;
+   SELECT TraitType, 'BBG_STEPWELL_FAITH' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_INDIA' GROUP BY CivilizationType;
 INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId) VALUES
 	('TRAIT_LEADER_ARTHASHASTRA', 'BBG_STEPWELL_FAITH');
 
