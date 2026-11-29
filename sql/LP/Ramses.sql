@@ -117,11 +117,19 @@ INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId) VALUES
 	('TRAIT_LEADER_MEDITERRANEAN', 'BBG_RAMSES_IZ_HS_PROD');
 
 -- November 28, 2026: Sphinxes get food from 2 HS and prod from 2 IZ
-INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict, PrereqCivic, PrereqTech, ObsoleteCivic, ObsoleteTech) VALUES
-    ('BBG_RAMSES_SPHINX_FOOD_FROM_HS', '+1 [ICON_FOOD] Food from every 2 adjacent [ICON_DISTRICT_HOLY_SITE] Holy Sites.', 'YIELD_FOOD', 1, 2, 'DISTRICT_HOLY_SITE', '', '', 'CIVIC_MEDIEVAL_FAIRES', ''),
-    ('BBG_RAMSES_SPHINX_PRODUCTION_FROM_IZ', '+1 [ICON_PRODUCTION] Production from every 2 adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones.', 'YIELD_PRODUCTION', 1, 2, 'DISTRICT_INDUSTRIAL_ZONE', '', '', '', 'TECH_MACHINERY'),
-    ('BBG_RAMSES_SPHINX_FOOD_FROM_HS_UPGRADE', '+1 [ICON_FOOD] Food from each adjacent [ICON_DISTRICT_HOLY_SITE] Holy Site at Medieval Faires.', 'YIELD_FOOD', 1, 1, 'DISTRICT_HOLY_SITE', 'CIVIC_MEDIEVAL_FAIRES', '', '', ''),
-    ('BBG_RAMSES_SPHINX_PRODUCTION_FROM_IZ_UPGRADE', '+1 [ICON_PRODUCTION] Production from each adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone at Machinery.', 'YIELD_PRODUCTION', 1, 1, 'DISTRICT_INDUSTRIAL_ZONE', '', 'TECH_MACHINERY', '', '');
+/*INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict, PrereqCivic, PrereqTech, ObsoleteCivic, ObsoleteTech) VALUES
+    ('BBG_RAMSES_SPHINX_FOOD_FROM_HS', '+1 [ICON_FOOD] Food from every 2 adjacent [ICON_DISTRICT_HOLY_SITE] Holy Sites.', 'YIELD_FOOD', 1, 2, 'DISTRICT_HOLY_SITE', NULL, NULL, 'CIVIC_MEDIEVAL_FAIRES', NULL),
+    ('BBG_RAMSES_SPHINX_PRODUCTION_FROM_IZ', '+1 [ICON_PRODUCTION] Production from every 2 adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones.', 'YIELD_PRODUCTION', 1, 2, 'DISTRICT_INDUSTRIAL_ZONE', NULL, NULL, NULL, 'TECH_MACHINERY'),
+    ('BBG_RAMSES_SPHINX_FOOD_FROM_HS_UPGRADE', '+1 [ICON_FOOD] Food from each adjacent [ICON_DISTRICT_HOLY_SITE] Holy Site at Medieval Faires.', 'YIELD_FOOD', 1, 1, 'DISTRICT_HOLY_SITE', 'CIVIC_MEDIEVAL_FAIRES', NULL, NULL, NULL),
+    ('BBG_RAMSES_SPHINX_PRODUCTION_FROM_IZ_UPGRADE', '+1 [ICON_PRODUCTION] Production from each adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone at Machinery.', 'YIELD_PRODUCTION', 1, 1, 'DISTRICT_INDUSTRIAL_ZONE', NULL, 'TECH_MACHINERY', NULL, NULL);*/
+INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict, ObsoleteCivic) VALUES
+	('BBG_RAMSES_SPHINX_FOOD_FROM_HS', '+1 [ICON_FOOD] Food from every 2 adjacent [ICON_DISTRICT_HOLY_SITE] Holy Sites.', 'YIELD_FOOD', 1, 2, 'DISTRICT_HOLY_SITE', 'CIVIC_MEDIEVAL_FAIRES');
+INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict, ObsoleteTech) VALUES
+    ('BBG_RAMSES_SPHINX_PRODUCTION_FROM_IZ', '+1 [ICON_PRODUCTION] Production from every 2 adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones.', 'YIELD_PRODUCTION', 1, 2, 'DISTRICT_INDUSTRIAL_ZONE', 'TECH_MACHINERY');
+INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict, PrereqCivic) VALUES
+    ('BBG_RAMSES_SPHINX_FOOD_FROM_HS_UPGRADE', '+1 [ICON_FOOD] Food from each adjacent [ICON_DISTRICT_HOLY_SITE] Holy Site at Medieval Faires.', 'YIELD_FOOD', 1, 1, 'DISTRICT_HOLY_SITE', 'CIVIC_MEDIEVAL_FAIRES');
+INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict, PrereqTech) VALUES
+    ('BBG_RAMSES_SPHINX_PRODUCTION_FROM_IZ_UPGRADE', '+1 [ICON_PRODUCTION] Production from each adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone at Machinery.', 'YIELD_PRODUCTION', 1, 1, 'DISTRICT_INDUSTRIAL_ZONE', 'TECH_MACHINERY');
 INSERT INTO Improvement_Adjacencies (ImprovementType, YieldChangeId) VALUES
     ('IMPROVEMENT_SPHINX', 'BBG_RAMSES_SPHINX_FOOD_FROM_HS'),
     ('IMPROVEMENT_SPHINX', 'BBG_RAMSES_SPHINX_PRODUCTION_FROM_IZ'),
