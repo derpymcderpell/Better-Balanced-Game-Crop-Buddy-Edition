@@ -171,12 +171,12 @@ INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType , YieldChangeId) VALUES
     --('DISTRICT_COMMERCIAL_HUB', 'BBG_PYRAMID_DISTRICT_GOLD'),
     --('DISTRICT_HARBOR', 'BBG_PYRAMID_DISTRICT_GOLD');
 
-UPDATE Adjacency_YieldChanges SET YieldChange=3 WHERE ImprovementType='IMPROVEMENT_PYRAMID' AND AdjacentDistrict='DISTRICT_CAMPUS';
-UPDATE Adjacency_YieldChanges SET YieldChange=3 WHERE ImprovementType='IMPROVEMENT_PYRAMID' AND AdjacentDistrict='DISTRICT_THEATER';
-UPDATE Adjacency_YieldChanges SET YieldChange=2 WHERE ImprovementType='IMPROVEMENT_PYRAMID' AND AdjacentDistrict='DISTRICT_INDUSTRIAL_ZONE';
-UPDATE Adjacency_YieldChanges SET YieldChange=2 WHERE ImprovementType='IMPROVEMENT_PYRAMID' AND AdjacentDistrict='DISTRICT_HOLY_SITE';
-UPDATE Adjacency_YieldChanges SET YieldChange=4 WHERE ImprovementType='IMPROVEMENT_PYRAMID' AND AdjacentDistrict='DISTRICT_COMMERCIAL_HUB';
-UPDATE Adjacency_YieldChanges SET YieldChange=4 WHERE ImprovementType='IMPROVEMENT_PYRAMID' AND AdjacentDistrict='DISTRICT_HARBOR';
+UPDATE Adjacency_YieldChanges SET YieldChange=3 WHERE ID='Pyramid_CampusAdjacency';
+UPDATE Adjacency_YieldChanges SET YieldChange=3 WHERE ID='Pyramid_TheaterAdjacency';
+UPDATE Adjacency_YieldChanges SET YieldChange=2 WHERE ID='Pyramid_IndustrialZoneAdjacency';
+UPDATE Adjacency_YieldChanges SET YieldChange=2 WHERE ID='Pyramid_HolySiteAdjacency';
+UPDATE Adjacency_YieldChanges SET YieldChange=4 WHERE ID='Pyramid_CommercialHubAdjacency';
+UPDATE Adjacency_YieldChanges SET YieldChange=4 WHERE ID='Pyramid_HarborAdjacency';
 
 -- Encampment and Aerodrome give +1 production to Pyramid, and Gov Plaza give +1 culture/2 gold
 INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict) VALUES
