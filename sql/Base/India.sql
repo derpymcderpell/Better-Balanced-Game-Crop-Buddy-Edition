@@ -207,9 +207,9 @@ INSERT INTO BuildingModifiers(BuildingType, ModifierId) VALUES
 -- discount 30% on faith buying units with worship building
 INSERT OR IGNORE INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) SELECT
 	'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER', 'MODIFIER_PLAYER_CITIES_ADJUST_UNIT_PURCHASE_COST', 'BBG_PLAYER_IS_GANDHI' FROM Units;
-INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value) SELECT
-	'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER', 'Amount', 30 UNION
-	'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER', 'UnitType', Units.UnitType;
+INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
+	SELECT 'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER', 'Amount', 30 UNION
+	SELECT 'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER', 'UnitType', Units.UnitType;
 INSERT INTO BuildingModifiers(BuildingType, ModifierId) SELECT
 	'BUILDING_CATHEDRAL', 'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER' UNION
 	'BUILDING_GURDWARA', 'BBG_GANDHI_PURCHASE_SUPPORT_WITH_WORSHIP_' || Units.UnitType || '_CHEAPER' UNION
