@@ -4150,7 +4150,7 @@
 			<Text>Gain +1 [ICON_CITIZEN] Population, [ICON_HOUSING] Housing, and [ICON_AMENITIES] Amenity in this city.</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_CITY_APPEAL_SMALL" Language="en_US">
-			<Text>This city provides +{Amount} Appeal to any tiles it owns. This city receives +2 [ICON_GOLD] Gold from each breathtaking tile.</Text>
+			<Text>This city provides +{Amount} Appeal to any tiles it owns. This city receives +4 [ICON_GOLD] Gold from each Charming tile.</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_WONDER_PURCHASE" Language="en_US">
 			<Text>Purchase [ICON_PRODUCTION] Production towards wonder construction at the rate of 2 [ICON_GOLD] Gold per 1 [ICON_PRODUCTION] Production.</Text>
