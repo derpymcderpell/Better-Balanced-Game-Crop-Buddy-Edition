@@ -6,11 +6,6 @@ INSERT OR IGNORE INTO Improvement_ValidFeatures (ImprovementType , FeatureType)
 	('IMPROVEMENT_PYRAMID' , 'FEATURE_FLOODPLAINS_GRASSLAND'),
 	('IMPROVEMENT_PYRAMID' , 'FEATURE_FLOODPLAINS_PLAINS');
 
-INSERT OR IGNORE INTO Improvement_ValidTerrains (ImprovementType , TerrainType)
-	VALUES
-	('IMPROVEMENT_PYRAMID' , 'TERRAIN_GRASS'),
-	('IMPROVEMENT_PYRAMID' , 'TERRAIN_PLAINS');
-
 
 --==============================================================
 --******			W O N D E R S  (MAN-MADE)			  ******
