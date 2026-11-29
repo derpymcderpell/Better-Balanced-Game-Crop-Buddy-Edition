@@ -722,7 +722,7 @@
 		<!-- == GREECE == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_DESCRIPTION" Language="en_US">
-			<Text>One extra Wildcard policy slot in any [ICON_GOVERNMENT] government with Early Empire.[NEWLINE][ICON_BULLET]Bias: T4 Grassland and Plains Hills.</Text>
+			<Text>One extra Wildcard policy slot in any [ICON_GOVERNMENT] Government with Early Empire.[NEWLINE][ICON_BULLET]Bias: T4 Grassland and Plains Hills.</Text>
 		</Replace>
 		<!-- = leader ability (Gorgo) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_THERMOPYLAE_DESCRIPTION" Language="en_US">
@@ -1015,7 +1015,7 @@
 		<!-- == KUBLAI (LEADER) == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="en_US">
-			<Text>One extra Economic policy slot in any [ICON_GOVERNMENT] government.[NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international trade route and +1 [ICON_SCIENCE] Science for each 25 tiles traveled on all trade routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time.</Text>
+			<Text>One extra Economic policy slot in any [ICON_GOVERNMENT] Government.[NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international trade route and +1 [ICON_SCIENCE] Science for each 25 tiles traveled on all trade routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time.</Text>
 		</Replace>
 		
 
@@ -4759,7 +4759,7 @@
 			<Text>Diplomatic Marriage</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="en_US">
-			<Text>Established [ICON_Governor] Governors provides : [NEWLINE][ICON_BULLET]+1 [ICON_InfluencePerTurn] Influence point per turn[NEWLINE][ICON_BULLET]+15% [ICON_Production] Production towards districts[NEWLINE][ICON_BULLET]+15% [ICON_Production] Production towards units[NEWLINE][NEWLINE]Specialty districts provide +1 [ICON_Housing] Housing when a District of that type already exists in the [ICON_Capital] Capital.</Text>
+			<Text>Established [ICON_Governor] Governors provides : [NEWLINE][ICON_BULLET]+1 [ICON_InfluencePerTurn] Influence point per turn[NEWLINE][ICON_BULLET]+15% [ICON_Production] Production towards districts[NEWLINE][ICON_BULLET]+15% [ICON_Production] Production towards units[NEWLINE][NEWLINE]Specialty districts provide +1 [ICON_Housing] Housing when a District of that type already exists in the [ICON_Capital] Capital.[NEWLINE][NEWLINE]One extra Diplomatic policy slot in any [ICON_GOVERNMENT] Government with Political Philosophy</Text>
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MER_CROWNLANDS_DESCRIPTION" Language="en_US">
