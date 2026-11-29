@@ -164,8 +164,8 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 
 -- November 28, 2026: Can faith-buy civilian and support units with faith in cities with a worship building; discount of 30%
 INSERT OR IGNORE INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
-    SELECT 'BBG_GANDHI_PURCHASE_LANDCIVILIAN_WITH_' || BuildingType, 'MODIFIER_CITY_ENABLE_UNIT_FAITH_PURCHASE', 'BBG_UTILS_CITY_HAS_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1 UNION 
-	SELECT 'BBG_GANDHI_PURCHASE_SUPPORT_WITH_' || BuildingType, 'MODIFIER_CITY_ENABLE_UNIT_FAITH_PURCHASE', 'BBG_UTILS_CITY_HAS_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1; 
+    SELECT 'BBG_GANDHI_PURCHASE_LANDCIVILIAN_WITH_' || BuildingType, 'MODIFIER_PLAYER_CITIES_ENABLE_UNIT_FAITH_PURCHASE', 'BBG_UTILS_CITY_HAS_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1 UNION 
+	SELECT 'BBG_GANDHI_PURCHASE_SUPPORT_WITH_' || BuildingType, 'MODIFIER_PLAYER_CITIES_ENABLE_UNIT_FAITH_PURCHASE', 'BBG_UTILS_CITY_HAS_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1; 
 
 INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
 	SELECT 'BBG_GANDHI_PURCHASE_LANDCIVILIAN_WITH_' || BuildingType, 'Tag', 'CLASS_LANDCIVILIAN' FROM Buildings WHERE PrereqDistrict='DISTRICT_HOLY_SITE' AND EnabledByReligion=1 UNION
