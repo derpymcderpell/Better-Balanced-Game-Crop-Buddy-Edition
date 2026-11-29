@@ -35,10 +35,10 @@ UPDATE Modifiers SET ModifierType='MODIFIER_PLAYER_ADJUST_PLOT_YIELD', SubjectRe
 
 UPDATE Improvements SET OnePerCity=1, SameAdjacentValid=1 WHERE ImprovementType='IMPROVEMENT_ROCK_HEWN_CHURCH';
     
-INSERT OR IGNORE INTO Modifiers(ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId) SELECT
+INSERT OR IGNORE INTO ModifiersModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId) SELECT
     'BBG_ETHIOPIAN_CITY_HAS_IMPROVED_' || Resources.ResourceType, 'MODIFIER_SINGLE_PLOT_ADJUST_PLOT_YIELDS', 0, 0, 'BBG_CITY_HAS_IMPROVED_' || Resources.ResourceType || '_REQSET' FROM Resources WHERE NOT Resources.ResourceType='BBG_DUMMY_RESOURCE_MACEDON';
     
-INSERT OR IGNORE INTO ModifierArguments(ModifierId, Name, Value) VALUES
+INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_ETHIOPIAN_CITY_HAS_IMPROVED_RESOURCE_BANANAS', 'Amount', '1'),
     ('BBG_ETHIOPIAN_CITY_HAS_IMPROVED_RESOURCE_BANANAS', 'YieldType', 'YIELD_FOOD'),
     
@@ -192,7 +192,7 @@ INSERT OR IGNORE INTO ModifierArguments(ModifierId, Name, Value) VALUES
     ('BBG_ETHIOPIAN_CITY_HAS_IMPROVED_RESOURCE_P0K_FIGS', 'Amount', '1'),
     ('BBG_ETHIOPIAN_CITY_HAS_IMPROVED_RESOURCE_P0K_FIGS', 'YieldType', 'YIELD_CULTURE');
     
-INSERT OR IGNORE INTO ImprovementModifiers(ImprovementType, ModifierID) SELECT
+INSERT OR IGNORE INTO ImprovementModifiers (ImprovementType, ModifierID) SELECT
     'IMPROVEMENT_ROCK_HEWN_CHURCH', 'BBG_ETHIOPIAN_CITY_HAS_IMPROVED_' || Resources.ResourceType FROM Resources WHERE NOT Resources.ResourceType='BBG_DUMMY_RESOURCE_MACEDON';
 
 -- November 27, 2026: archaeologists + movement
