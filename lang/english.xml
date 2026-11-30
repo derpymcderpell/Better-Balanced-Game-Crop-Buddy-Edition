@@ -985,7 +985,7 @@
 		</Replace>
 		<!-- = leader ability (Sejong) -->
 		<Replace Tag="LOC_TRAIT_LEADER_SEJONG_DESCRIPTION" Language="en_US">
-			<Text>When you complete your first Technology from a new Era, receive your [ICON_SCIENCE] Science per turn as [ICON_CULTURE] Culture. [ICON_DISTRICT_CAMPUS] Seowons receive -1 [ICON_SCIENCE] Science for each adjacent [ICON_DISTRICT] District. [ICON_DISTRICT_CAMPUS] Seowons and [ICON_DISTRICT_THEATER] Theater Squares receive major adjacency from each other. Cities with a [ICON_DISTRICT_CAMPUS] Seowon and a [ICON_DISTRICT_THEATER] Theater Square receive +1 [ICON_CULTURE] Culture and +3 [ICON_TOURISM] Tourism per district. +30% [ICON_PRODUCTION] Production toward builders after Feudalism.</Text>
+			<Text>When you complete your first Technology from a new Era, receive your [ICON_SCIENCE] Science per turn as [ICON_CULTURE] Culture.[NEWLINE][NEWLINE][ICON_DISTRICT_CAMPUS] Seowons receive -1 [ICON_SCIENCE] Science for each adjacent [ICON_DISTRICT] District. [ICON_DISTRICT_CAMPUS] Seowons and [ICON_DISTRICT_THEATER] Theater Squares receive major adjacency from each other. Cities with a [ICON_DISTRICT_CAMPUS] Seowon and a [ICON_DISTRICT_THEATER] Theater Square receive +1 [ICON_CULTURE] Culture and +3 [ICON_TOURISM] Tourism per district. +30%[NEWLINE][NEWLINE][ICON_PRODUCTION] Production toward builders after Feudalism.</Text>
 		</Replace>
 		<!-- = leader ability (Seondeok) -->
 		<Replace Tag="LOC_TRAIT_LEADER_HWARANG_DESCRIPTION" Language="en_US">
@@ -993,7 +993,7 @@
 		</Replace>
 		<!-- = unique district = -->
 		<Replace Tag="LOC_DISTRICT_SEOWON_DESCRIPTION" Language="en_US">
-			<Text>A district unique to Korea that replaces the [ICON_DISTRICT_CAMPUS] Campus and has unique adjacencies. Culture bombs adjacent tiles when completed. Science Specialists grant +1 [ICON_FOOD] Food.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Science base adjacency.[NEWLINE]+1 [ICON_SCIENCE] Science for every 2 adjacent mines.[NEWLINE]+2 [ICON_SCIENCE] Science for each adjacent Geothermal Fissure.</Text>
+			<Text>A District unique to Korea that replaces the [ICON_DISTRICT_CAMPUS] Campus and has unique adjacencies. Culture bombs adjacent tiles when completed. Science Specialists grant +1 [ICON_FOOD] Food.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Science base adjacency.[NEWLINE][ICON_BULLET]+1 [ICON_SCIENCE] Science for every 2 adjacent mines.[NEWLINE][ICON_BULLET]+2 [ICON_SCIENCE] Science for each adjacent Geothermal Fissure.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_SEOWON_DESCRIPTION_ADJACENCY" Language="en_US">
 			<Text>Adjacency: +1 [ICON_SCIENCE] Science for every 2 adjacent mines. +2 [ICON_SCIENCE] Science for each adjacent Geothermal Fissure.</Text>
@@ -1005,10 +1005,10 @@
 			<Text>+{1_num} [ICON_SCIENCE] Science from the adjacent {1_Num : plural 1?Mines; other?Mines;}.</Text>
 		</Row>
 		<Row Tag="LOC_DISTRICT_SEOWON_THEATER_BONUS" Language="en_US">
-			<Text>+{1_num} [ICON_SCIENCE] Science from the adjacent Theater Square.</Text>
+			<Text>+{1_num} [ICON_SCIENCE] Science from the adjacent [ICON_DISTRICT_THEATER] Theater Square.</Text>
 		</Row>
 		<Row Tag="LOC_DISTRICT_THEATER_SEOWON_BONUS" Language="en_US">
-			<Text>+{1_num} [ICON_CULTURE] Culture from the adjacent Seowon.</Text>
+			<Text>+{1_num} [ICON_CULTURE] Culture from the adjacent [ICON_DISTRICT_CAMPUS] Seowon.</Text>
 		</Row>
 
 
@@ -1064,21 +1064,21 @@
 		<!-- == MALI == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MALI_GOLD_DESERT_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_FOOD] Food on all featureless Desert tiles other than City Centers.[NEWLINE]After Foreign Trade, your capital and any cities settled on Desert tiles gain +2 [ICON_FAITH] Faith.[NEWLINE]Farms can be constructed in Desert. After Civil Engineering is unlocked, Farms can be built on Desert Hills.[NEWLINE]Mines on desert tiles grant +2 [ICON_GOLD] Gold.[NEWLINE][NEWLINE]Can purchase Suguba buildings with [ICON_FAITH] Faith.[NEWLINE][ICON_BULLET]Bias: T1 Desert, T5 Minable Resources.</Text>
+			<Text>+2 [ICON_FOOD] Food on all featureless Desert tiles other than City Centers.[NEWLINE]After Foreign Trade, your capital and any cities settled on Desert tiles gain +2 [ICON_FAITH] Faith.[NEWLINE]Farms can be constructed in Desert. After Civil Engineering is unlocked, Farms can be built on Desert Hills.[NEWLINE]Mines on desert tiles grant +2 [ICON_GOLD] Gold.[NEWLINE][NEWLINE]Can purchase [ICON_DISTRICT_COMMERCIAL_HUB] Suguba buildings with [ICON_FAITH] Faith.[NEWLINE][ICON_BULLET]Bias: T1 Desert, T5 Minable Resources.</Text>
 		</Replace>
 		<!-- = leader ability (Mansa Musa) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SAHEL_MERCHANTS_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_TRADEROUTE] Trade Route capacity after Banking. [ICON_DISTRICT_HOLY_SITE] Holy Sites grant major adjacency to Sugubas. +10% [ICON_PRODUCTION] Production toward [ICON_DISTRICT_HOLY_SITE] Holy Sites and their buildings.</Text>
+			<Text>+1 [ICON_TRADEROUTE] Trade Route capacity after Banking. [ICON_DISTRICT_HOLY_SITE] Holy Sites grant major adjacency to [ICON_DISTRICT_COMMERCIAL_HUB] Sugubas. +10% [ICON_PRODUCTION] Production toward [ICON_DISTRICT_HOLY_SITE] Holy Sites and their buildings.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SUGUBA_HOLY_SITE_MANSA" Language="en_US">
 			<Text>Holy Site adjacency: +{1_num} [ICON_GOLD] Gold.</Text>
 		</Replace>
 		<!-- = leader ability (Sundiata) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="en_US">
-			<Text>Patronage of [ICON_GREATPERSON] Great People costs 30% less [ICON_GOLD] Gold.[NEWLINE][NEWLINE][ICON_DISTRICT_THEATER] Theater Squares grant major adjacency to Sugubas. Cities with a [ICON_DISTRICT_THEATER] Theater Square and Suguba receive +1 [ICON_GreatWriter] Great Writer point. Markets gain 2 slots for [ICON_GREATWORK_WRITING] Great Works of Writing in cities founded by Sundiata. [ICON_GREATWORK_WRITING] Great Works of Writing grant +1 [ICON_CULTURE] Culture and +4 [ICON_GOLD] Gold.</Text>
+			<Text>Patronage of [ICON_GREATPERSON] Great People costs 30% less [ICON_GOLD] Gold.[NEWLINE][NEWLINE][ICON_DISTRICT_THEATER] Theater Squares grant major adjacency to [ICON_DISTRICT_COMMERCIAL_HUB] Sugubas. Cities with a [ICON_DISTRICT_THEATER] Theater Square and [ICON_DISTRICT_COMMERCIAL_HUB] Suguba receive +1 [ICON_GreatWriter] Great Writer point. Markets gain 2 slots for [ICON_GREATWORK_WRITING] Great Works of Writing in cities founded by Sundiata. [ICON_GREATWORK_WRITING] Great Works of Writing grant +1 [ICON_CULTURE] Culture and +4 [ICON_GOLD] Gold.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SUGUBA_THEATER_SUNDIATA" Language="en_US">
-			<Text>Theater adjacency: +{1_num} [ICON_GOLD] Gold (Sogolon).</Text>
+			<Text>Theater Square adjacency: +{1_num} [ICON_GOLD] Gold (Sogolon).</Text>
 		</Replace>
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_UNIT_MALI_MANDEKALU_CAVALRY_DESCRIPTION" Language="en_US">
