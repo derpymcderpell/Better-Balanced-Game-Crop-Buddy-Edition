@@ -179,8 +179,8 @@ INSERT INTO RequirementSetRequirements(RequirementSetId , RequirementId) VALUES
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_CLEO_FASTER_WONDER_RIVER_PER_WONDER_FROM_' || BuildingType, 'MODIFIER_PLAYER_CITIES_ADJUST_RIVER_WONDER_PRODUCTION', 'BBG_PLAYER_IS_CLEOPATRA_AND_PLOT_ADJACENT_TO_RIVER' FROM Buildings WHERE IsWonder=1;
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
-    ('BBG_CLEO_FASTER_WONDER_RIVER_PER_WONDER', 'IsWonder', 1),
-    ('BBG_CLEO_FASTER_WONDER_RIVER_PER_WONDER', 'Amount', 1);
+    SELECT 'BBG_CLEO_FASTER_WONDER_RIVER_PER_WONDER_FROM_' || BuildingType, 'IsWonder', 1 FROM Buildings WHERE IsWonder=1 UNION
+    SELECT 'BBG_CLEO_FASTER_WONDER_RIVER_PER_WONDER_FROM_' || BuildingType, 'Amount', 1 FROM Buildings WHERE IsWonder=1;
 INSERT INTO BuildingModifiers (BuildingType, ModifierId)
     SELECT BuildingType, 'BBG_CLEO_FASTER_WONDER_RIVER_PER_WONDER_FROM_' || BuildingType FROM Buildings WHERE IsWonder=1;
 
