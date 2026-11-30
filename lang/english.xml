@@ -433,21 +433,21 @@
 		<!-- == DUTCH == -->
 		<!-- = civilization ability = -->
 		 <Replace Tag="LOC_TRAIT_CIVILIZATION_GROTE_RIVIEREN_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Major adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones if next to a river.[NEWLINE]Culture Bomb adjacent tiles when completing a [ICON_DISTRICT_HARBOR] Harbor.[NEWLINE]+50% [ICON_Production] Production toward the Dam district and Flood Barrier building.[NEWLINE][ICON_BULLET]Bias: T2 Rivers, T3 Coast.</Text>
+			<Text>Major adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones if next to a river.[NEWLINE][NEWLINE]Culture Bomb adjacent tiles when completing a [ICON_DISTRICT_HARBOR] Harbor.[NEWLINE][NEWLINE]+50% [ICON_Production] Production towards Dams and Flood Barriers.[NEWLINE][ICON_BULLET]Bias: T2 Rivers, T3 Coast.</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="en_US">
-			<Text>Your [ICON_TRADEROUTE] Trade Routes to your own cities provide +2 Loyalty per turn for the origin city. [ICON_TRADEROUTE] Trade Routes to foreign cities or from foreign cities provide +2 [ICON_CULTURE] Culture to you and +1 [ICON_CULTURE] Culture for the sender. +3 [ICON_STRENGTH] Combat Strength for all naval units when defending on a Polder improvement. Dutch campuses provide +1 [ICON_GREATADMIRAL] Great Admiral point.</Text>
+			<Text>Your [ICON_TRADEROUTE] Trade Routes to your own cities provide +2 Loyalty per turn for the origin city. [ICON_TRADEROUTE] Trade Routes to foreign cities or from foreign cities provide +2 [ICON_CULTURE] Culture to you and +1 [ICON_CULTURE] Culture for the sender.[NEWLINE][NEWLINE]+3 [ICON_STRENGTH] Combat Strength for all naval units when defending on a Polder improvement. Dutch campuses provide +1 [ICON_GREATADMIRAL] Great Admiral point.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_POLDER_DEFENSIVE_CS" Language="en_US">
-			<Text>+3 when defending on Polder (Radio Oranje)</Text>
+			<Text>+3 [ICON_STRENGTH] Combat Strength when defending on Polder (Radio Oranje).</Text>
 		</Row>
 		<Row Tag="LOC_BBG_POLDER_DEFENSIVE_CS_DESC" Language="en_US">
-			<Text>+3 [ICON_STRENGTH] Combat Strength when defending on Polder improvements.</Text>
+			<Text>+3 [ICON_STRENGTH] Combat Strength when defending on Polder (Radio Oranje).</Text>
 		</Row>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_POLDER_DESCRIPTION" Language="en_US">
-			<Text>Dutch unique builder improvement unlocked at Feudalism. Must be placed on a Coast or Lake tile adjacent to 1 or more passable land tiles.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food, +1 [ICON_PRODUCTION] Production, and +0.5 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food for every adjacent Polder, increasing to +2 [ICON_FOOD] Food for every adjacent Polder with Replaceable Parts.[NEWLINE]+1 [ICON_PRODUCTION] Production for every adjacent Harbor.[NEWLINE]+1 [ICON_PRODUCTION] Production for every 2 adjacent Polders, increasing to +1 [ICON_PRODUCTION] Production for every adjacent Polder with Replaceable Parts.[NEWLINE]+4 [ICON_GOLD] Gold with Civil Engineering.[NEWLINE]+3 [ICON_STRENGTH] Combat Strength for Dutch naval units on Polder tiles.</Text>
+			<Text>Dutch unique builder improvement unlocked at Feudalism. Must be placed on a Coast or Lake tile adjacent to 1 or more passable land tiles.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food, +1 [ICON_PRODUCTION] Production, and +0.5 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food for every adjacent Polder, increasing to +2 [ICON_FOOD] Food for every adjacent Polder with Replaceable Parts.[NEWLINE]+1 [ICON_PRODUCTION] Production for every adjacent [ICON_DISTRICT_HARBOR] Harbor.[NEWLINE]+1 [ICON_PRODUCTION] Production for every 2 adjacent Polders, increasing to +1 [ICON_PRODUCTION] Production for every adjacent Polder with Replaceable Parts.[NEWLINE]+4 [ICON_GOLD] Gold with Civil Engineering.[NEWLINE]+3 [ICON_STRENGTH] Combat Strength for Dutch naval units on Polder tiles.</Text>
 		</Replace>
 		
 
