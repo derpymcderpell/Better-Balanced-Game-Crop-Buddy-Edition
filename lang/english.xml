@@ -461,21 +461,21 @@
 		</Replace>
 		<!-- = leader ability (Egypt, Cleopatra Egyptian) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MEDITERRANEAN_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your [ICON_TRADEROUTE] Trade Routes to other civilizations provide +6 [ICON_GOLD] Gold for Egypt. Other civilizations' [ICON_TRADEROUTE] Trade Routes to Egypt provide +1 [ICON_FOOD] Food for them and +2 [ICON_GOLD] Gold for Egypt. Trading with Allies earns twice as many bonus Alliance Points.[NEWLINE][NEWLINE] -2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production on domestic [ICON_TRADEROUTE] Trade Routes. [NEWLINE][NEWLINE] +15% [ICON_PRODUCTION] production toward [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs. +10% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders when the city is settled on a river, rising by 1% [ICON_PRODUCTION] for each [ICON_DISTRICT_WONDER] in her empire.</Text>
+			<Text>Your [ICON_TRADEROUTE] Trade Routes to other civilizations provide +6 [ICON_GOLD] Gold for Egypt. Other civilizations' [ICON_TRADEROUTE] Trade Routes to Egypt provide +1 [ICON_FOOD] Food for them and +2 [ICON_GOLD] Gold for Egypt. Trading with Allies earns twice as many bonus Alliance Points.[NEWLINE][NEWLINE] -2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production on domestic [ICON_TRADEROUTE] Trade Routes.[NEWLINE][NEWLINE]+15% [ICON_PRODUCTION] Production [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs on Rivers. +10% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders on Rivers, rising by 1% [ICON_PRODUCTION] for each [ICON_DISTRICT_WONDER] Wonder in her empire.</Text>
 		</Replace>
 		<!-- = leader ability (Ramses II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="en_US">
-			<Text>Gain [ICON_CULTURE] Culture equal to 10% of the construction cost when finishing Buildings and 15% [ICON_CULTURE] Culture when completing [ICON_DISTRICT_WONDER] Wonders.[NEWLINE][NEWLINE][ICON_DISTRICT_HOLY_SITE] Holy Sites are granted +1 [ICON_PRODUCTION] Production from Rivers and +1 [ICON_FAITH] Faith from adjacent Sphinxes. [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones are granted +1 [ICON_PRODUCTION] Production from adjacent Sphinxes.[NEWLINE][NEWLINE]Sphinxes receive additional yields:[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food when adjacent to a [ICON_DISTRICT_HOLY_SITE] Holy Site, rising to +2 [ICON_FOOD] Food at Medieval Faires.[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production when adjacent to an [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, rising to +2 [ICON_PRODUCTION] at Machinery.[NEWLINE][NEWLINE]+15% production bonus towards [ICON_DISTRICT_HOLY_SITE] Holy Sites and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones when the city is settled on a river.</Text>
+			<Text>Gain [ICON_CULTURE] Culture equal to 10% of the construction cost when finishing Buildings and 15% [ICON_CULTURE] Culture when completing [ICON_DISTRICT_WONDER] Wonders.[NEWLINE][NEWLINE][ICON_DISTRICT_HOLY_SITE] Holy Sites are granted +1 [ICON_PRODUCTION] Production from Rivers and +1 [ICON_FAITH] Faith from adjacent Sphinxes. [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones are granted +1 [ICON_PRODUCTION] Production from adjacent Sphinxes.[NEWLINE][NEWLINE]Sphinxes receive additional yields:[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food when adjacent to a [ICON_DISTRICT_HOLY_SITE] Holy Site, rising to +2 [ICON_FOOD] Food at Medieval Faires.[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production when adjacent to an [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, rising to +2 [ICON_PRODUCTION] at Machinery.[NEWLINE][NEWLINE]+15% Production towards [ICON_DISTRICT_HOLY_SITE] Holy Sites and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones on Rivers.</Text>
 		</Replace>
 		<!-- = leader ability (Egypt, Cleopatra Ptolemaic) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_CLEOPATRA_ALT_DESCRIPTION" Language="en_US">
-			<Text>Military units can cross rivers without movement or combat penalty starting in the Classical Era.[NEWLINE][NEWLINE]+15% production bonus for [ICON_DISTRICT_CAMPUS] Campuses and [ICON_DISTRICT_ENCAMPMENT] Encampments when the city is settled on a river. Campus and Encampments receive major [ICON_SCIENCE] Science adjacency from rivers.</Text>
+			<Text>Military units can cross Rivers without a [ICON_MOVEMENT] Movement or [ICON_STRENGTH] Combat Penalty starting in the Classical Era.[NEWLINE][NEWLINE]+15% Production towards [ICON_DISTRICT_CAMPUS] Campuses and [ICON_DISTRICT_ENCAMPMENT] Encampments on Rivers. Campus and Encampments receive major [ICON_SCIENCE] Science adjacency from rivers.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PTOLE_BONUSES_ON_FLOODPLAIN_ABILITY_DESC" Language="en_US">
-			<Text>+5 [ICON_STRENGTH] Combat Strength when fighting on floodplains.</Text>
+			<Text>+5 [ICON_STRENGTH] Combat Strength when fighting on Floodplains.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PTOLE_NO_MALUSES_ON_RIVER_ABILITY_DESC" Language="en_US">
-			<Text>No movement penalty when crossing rivers starting in the Classical Era.</Text>
+			<Text>No [ICON_MOVEMENT] Movement penalty when crossing Rivers starting in the Classical Era.</Text>
 		</Replace>
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_UNIT_EGYPTIAN_CHARIOT_ARCHER_DESCRIPTION" Language="en_US">
