@@ -2338,7 +2338,7 @@
 		<!-- === PANTHEONS === -->
 		<!-- == City Patron Goddess == -->
 		<Replace Tag="LOC_BELIEF_CITY_PATRON_GODDESS_DESCRIPTION" Language="en_US">
-			<Text>+40% [ICON_PRODUCTION] Production toward all [ICON_DISTRICT] districts in cities without a specialty [ICON_DISTRICT] district.</Text>
+			<Text>+40% [ICON_PRODUCTION] Production toward all [ICON_DISTRICT] Districts in cities without a specialty [ICON_DISTRICT] District.</Text>
 		</Replace>		
 		<!-- == Dance of the Aurora == -->
 		<Replace Tag="LOC_BELIEF_DANCE_OF_THE_AURORA_NAME" Language="en_US">
@@ -2350,13 +2350,20 @@
 		<Replace Tag="LOC_DISTRICT_TUNDRA_FAITH" Language="en_US">
 			<Text>+{1_num} [ICON_FAITH] Faith from the adjacent flat Tundra {1_Num : plural 1?tile; other?tiles;}.</Text>
 		</Replace>
+		<!-- == Desert Folklore == -->
+		<Replace Tag="LOC_BELIEF_DESERT_FOLKLORE_NAME" Language="en_US">
+			<Text>Holy Gatherings</Text>
+		</Replace>
+		<Replace Tag="LOC_BELIEF_DESERT_FOLKLORE_DESCRIPTION" Language="en_US">
+			<Text>+1 [ICON_FAITH] Faith from improved Resources adjacent to freshwater.</Text>
+		</Replace>
 		<!-- == Divine Spark == -->
 		<Replace Tag="LOC_BELIEF_DIVINE_SPARK_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_GreatPerson] Great Person point for Holy Sites ([ICON_GreatProphet] Great Prophet), Campuses ([ICON_GreatScientist] Great Scientist), Amphitheaters ([ICON_GreatWriter] Great Writer), and Workshops ([ICON_GreatEngineer] Great Engineer).</Text>
+			<Text>+1 [ICON_GreatPerson] Great Person point for [ICON_DISTRICT_HOLY_SITE] Holy Sites, [ICON_DISTRICT_CAMPUS] Campuses ([ICON_GreatScientist] Great Scientist), Amphitheaters ([ICON_GreatWriter] Great Writer), and Workshops ([ICON_GreatEngineer] Great Engineer).</Text>
 		</Replace>
 		<!-- == Earth Goddess == -->
 		<Replace Tag="LOC_BELIEF_EARTH_GODDESS_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_FAITH] Faith from tiles with Charming or better Appeal, except city centers.</Text>
+			<Text>+1 [ICON_FAITH] Faith from tiles with Charming or better Appeal, excluding [ICON_DISTRICT_CITY_CENTER] City Centers.</Text>
 		</Replace>
 		<!-- == Fertility Rites == -->
 		<Replace Tag="LOC_BELIEF_FERTILITY_RITES_DESCRIPTION" Language="en_US">
@@ -2371,14 +2378,14 @@
 		</Replace>
 		<!-- == God of Craftsmen == -->
 		<Replace Tag="LOC_BELIEF_GOD_OF_CRAFTSMEN_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_Production] Production and +1 [ICON_Faith] Faith from improved Strategic resources. All improved Strategic resources yield +1 additional resource per turn.</Text>
+			<Text>+1 [ICON_Production] Production and +1 [ICON_Faith] Faith from improved Strategic resources. All improved Strategic resources yield +1 additional Resource per turn.</Text>
 		</Replace>
 		<!-- == God of the Forge == -->
 		<Replace Tag="LOC_BELIEF_GOD_OF_THE_FORGE_NAME" Language="en_US">
 			<Text>God of Wealth</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_GOD_OF_THE_FORGE_DESCRIPTION" Language="en_US">
-			<Text>Farmed resources receive +5 [ICON_GOLD] Gold.</Text>
+			<Text>Farmed resources receive +4 [ICON_GOLD] Gold.</Text>
 		</Replace>
 		<!-- Goddess of Tides - BBG Replacement of God of Healing -->
 		<Replace Tag="LOC_BELIEF_GOD_OF_HEALING_NAME" Language="en_US">
@@ -2392,7 +2399,7 @@
 			<Text>God of War and Plunder</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_GOD_OF_WAR_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_GreatPerson] Great Person point for Barracks or Stable ([ICON_GreatGeneral] Great General), Lighthouse ([ICON_GREATADMIRAL] Great Admiral), and Market ([ICON_GreatMerchant] Great Merchant) buildings. Gets another +1 [ICON_GreatPerson] with Military Academy([ICON_GreatGeneral] Great General), Seaport ([ICON_GREATADMIRAL] Great Admiral), and Stock Exchange ([ICON_GreatMerchant] Great Merchant).</Text>
+			<Text>+1 [ICON_GreatPerson] Great Person point for Barracks or Stable ([ICON_GreatGeneral] Great General), Lighthouse ([ICON_GREATADMIRAL] Great Admiral), and Market ([ICON_GreatMerchant] Great Merchant) buildings. Gets another +1 [ICON_GreatPerson] for Military Academy([ICON_GreatGeneral] Great General), Seaport ([ICON_GREATADMIRAL] Great Admiral), and Stock Exchange ([ICON_GreatMerchant] Great Merchant) buildings.</Text>
 		</Replace>
 		<!-- == Goddess of the Hunt == -->
 		<Replace Tag="LOC_BELIEF_GODDESS_OF_THE_HUNT_DESCRIPTION" Language="en_US">
@@ -2407,7 +2414,7 @@
 		</Replace>
 		<!-- == Lady of the Reeds and Marshes == -->
 		<Replace Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_PRODUCTION] Production on Marsh, Oasis, and improved Floodplains tiles or City Centers founded on these tiles.</Text>
+			<Text>+1 [ICON_PRODUCTION] Production on Marsh, Oasis, and improved Floodplains tiles or [ICON_DISTRICT_CITY_CENTER] City Centers founded on these tiles.</Text>
 		</Replace>
 		<!-- == Monument to the Gods == -->
 		<Replace Tag="LOC_BELIEF_MONUMENT_TO_THE_GODS_DESCRIPTION" Language="en_US">
@@ -2415,7 +2422,7 @@
 		</Replace>
 		<!-- == Religious Idols == -->
 		<Replace Tag="LOC_BELIEF_RELIGIOUS_IDOLS_DESCRIPTION" Language="en_US">
-			<Text>+3 [ICON_FAITH] Faith and +3 [ICON_GOLD] Gold from Mines over Luxury and Bonus resources.</Text>
+			<Text>+3 [ICON_FAITH] Faith and +3 [ICON_GOLD] Gold from Mines over Luxury and Bonus Resources.</Text>
 		</Replace>
 		<!-- == Religious Settlements == -->
 		<Replace Tag="LOC_BELIEF_RELIGIOUS_SETTLEMENTS_DESCRIPTION" Language="en_US">
@@ -2426,14 +2433,14 @@
 		</Replace>
 		<!-- == River Goddess == -->
 		<Replace Tag="LOC_BELIEF_RIVER_GODDESS_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Rivers give +1 [ICON_FAITH] Faith adjacency to Holy Site Districts. +1 [ICON_AMENITIES] Amenity to cities if they have a Holy Site district adjacent to a River.</Text>
+			<Text>Rivers give +1 [ICON_FAITH] Faith adjacency to [ICON_DISTRICT_HOLY_SITE] Holy Sites. +1 [ICON_AMENITIES] Amenity to cities if they have a [ICON_DISTRICT_HOLY_SITE] Holy Site adjacent to a River.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_RIVER_GODDESS_DESCRIPTION" Language="en_US">
-			<Text>Rivers give +1 [ICON_FAITH] Faith adjacency to Holy Site Districts. +1 [ICON_AMENITIES] Amenity to cities if they have a Holy Site district adjacent to a River.</Text>
+			<Text>Rivers give +1 [ICON_FAITH] Faith adjacency to [ICON_DISTRICT_HOLY_SITE] Holy Sites. +1 [ICON_AMENITIES] Amenity to cities if they have a [ICON_DISTRICT_HOLY_SITE] Holy Site adjacent to a River.</Text>
 		</Replace>
 		<!-- == Sacred Path == -->
 		<Replace Tag="LOC_BELIEF_SACRED_PATH_DESCRIPTION" Language="en_US">
-			<Text>Holy Site districts get +1 [ICON_FAITH] Faith from adjacent Rainforest, Woods, and Marsh tiles.</Text>
+			<Text>[ICON_DISTRICT_HOLY_SITE] Holy Sites receive +1 [ICON_FAITH] Faith from adjacent Rainforest, Woods, and Marsh tiles.</Text>
 		</Replace>
 		<Row Tag="LOC_DISTRICT_SACREDPATH_WOODS_FAITH" Language="en_US">
 			<Text>+{1_num} [ICON_FAITH] Faith from the adjacent Woods {1_Num : plural 1?tile; other?tiles;}.</Text>
@@ -2453,19 +2460,19 @@
 			<Text>Shrines provide +2 [ICON_FOOD] Food and +1 [ICON_HOUSING] Housing. Temples provide +4 [ICON_FOOD] Food and +1 [ICON_HOUSING] Housing.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_DIVINE_INSPIRATION_DESCRIPTION" Language="en_US">
-			<Text>All world wonders provide +6 [ICON_FAITH] Faith.</Text>
+			<Text>All [ICON_DISTRICT_WONDER] World Wonders provide +6 [ICON_FAITH] Faith.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_ZEN_MEDITATION_DESCRIPTION" Language="en_US">
 			<Text>+1 [ICON_AMENITIES] Amenity in cities with a specialty district.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_JESUIT_EDUCATION_DESCRIPTION" Language="en_US">
-			<Text>May purchase Campus and Theater Square district buildings with [ICON_FAITH] Faith. Reduce purchase cost for Campus and Theater Square buildings by 15%.</Text>
+			<Text>May purchase [ICON_DISTRICT_CAMPUS] Campus and [ICON_DISTRICT_THEATER] Theater Square district buildings with [ICON_FAITH] Faith. Reduce purchase cost for [ICON_DISTRICT_CAMPUS] Campus and [ICON_DISTRICT_THEATER] Theater Square buildings by 15%.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_WARRIOR_MONKS_DESCRIPTION" Language="en_US">
-			<Text>Allows spending [ICON_FAITH] Faith to train Warrior Monks, land combat units with a unique promotion tree. May be purchased in a city with a Shrine in its Holy Site.</Text>
+			<Text>Allows spending [ICON_FAITH] Faith to train Warrior Monks, land combat units with a unique promotion tree. May be purchased in a city with a Shrine in its [ICON_DISTRICT_HOLY_SITE] Holy Site.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_WARRIOR_MONKS_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Allows spending [ICON_FAITH] Faith to train Warrior Monks, land combat units with a unique promotion tree. May be purchased in a city with a Shrine in its Holy Site. Culture Bomb adjacent tiles when completing a Holy Site.</Text>
+			<Text>Allows spending [ICON_FAITH] Faith to train Warrior Monks, land combat units with a unique promotion tree. May be purchased in a city with a Shrine in its [ICON_DISTRICT_HOLY_SITE] Holy Site. Culture Bomb adjacent tiles when completing a [ICON_DISTRICT_HOLY_SITE] Holy Site.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_WORK_ETHIC_DESCRIPTION" Language="en_US">
 			<Text>Shrines provide +2 [ICON_PRODUCTION] Production. Temples provide +4 [ICON_PRODUCTION] Production.</Text>
@@ -2488,13 +2495,13 @@
 			<Text>+2 [ICON_GOLD] Gold for each city following the Religion. Gain an additional +1 [ICON_GOLD] Gold with Theology.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_STEWARDSHIP_DESCRIPTION" Language="en_US">
-			<Text>Each Campus or Commercial Hub district in a city following this Religion provides +2 [ICON_SCIENCE] Science or +2 [ICON_GOLD] Gold respectively.</Text>
+			<Text>Each [ICON_DISTRICT_CAMPUS] Campus or [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub district in a city following this Religion provides +2 [ICON_SCIENCE] Science and +2 [ICON_GOLD] Gold respectively.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_STEWARDSHIP_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Each Campus or Commercial Hub district in a city following this Religion provides +2 [ICON_SCIENCE] Science or +2 [ICON_GOLD] Gold respectively.</Text>
+			<Text>Each [ICON_DISTRICT_CAMPUS] Campus or [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub district in a city following this Religion provides +2 [ICON_SCIENCE] Science and +2 [ICON_GOLD] Gold respectively.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_LAY_MINISTRY_DESCRIPTION" Language="en_US">
-			<Text>Each Holy Site or Theater Square district in a city following this Religion provides +2 [ICON_FAITH] Faith or +2 [ICON_CULTURE] Culture respectively.</Text>
+			<Text>Each [ICON_DISTRICT_HOLY_SITE] Holy Site or [ICON_DISTRICT_THEATER] Theater Square district in a city following this Religion provides +2 [ICON_FAITH] Faith and +2 [ICON_CULTURE] Culture respectively.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_DESCRIPTION" Language="en_US">
 			<Text>+1 [ICON_SCIENCE] Science for every 3 followers of this Religion in other civilizations.</Text>
@@ -2517,7 +2524,7 @@
 		</Replace>
 		<!-- == Worship Buildings == -->
 		<Replace Tag="LOC_BELIEF_CATHEDRAL_DESCRIPTION" Language="en_US">
-			<Text>Allows construction of Cathedrals (+3 [ICON_FAITH] Faith, 1 slot for Great Work of any type).</Text>
+			<Text>Allows construction of Cathedrals (+3 [ICON_FAITH] Faith, 1 slot for a Great Work of any type).</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_DAR_E_MEHR_DESCRIPTION" Language="en_US">
 			<Text>+2 [ICON_CULTURE] Culture.</Text>
@@ -2541,7 +2548,7 @@
 			<Text>Allows construction of Meeting Houses (+3 [ICON_FAITH] Faith, +3 [ICON_PRODUCTION] Production).</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_MOSQUE_DESCRIPTION" Language="en_US">
-			<Text>Allows construction of Mosques (+3 [ICON_FAITH] Faith, grants 1 free Missionary of that city's majority Religion when constructed, Missionaries and Apostles created here have +2 spreads).</Text>
+			<Text>Allows construction of Mosques (+3 [ICON_FAITH] Faith, grants 1 free Missionary of that city's majority [ICON_RELIGION] Religion when constructed, Missionaries and Apostles created here have +2 spreads).</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_MOSQUE_DESCRIPTION" Language="en_US">
 			<Text>Grants 1 free Missionary of that city's majority Religion when constructed. Missionary and Apostles created here have +2 spreads.</Text>
@@ -2598,30 +2605,30 @@
 		</Replace>
 		-->
 		<Replace Tag="LOC_DISTRICT_HARBOR_EXPANSION1_DESCRIPTION" Language="en_US">
-			<Text>A district for naval activity in your city. Also removes the [ICON_Movement] Movement penalty for embarking and disembarking to and from this tile. +1 [ICON_HOUSING] Housing. Must be built on Coast or Lake Terrain adjacent to land. Cannot be built on Reef.</Text>
+			<Text>A district for naval activity in your city. Also removes the [ICON_Movement] Movement penalty for embarking and disembarking to and from this tile. +1 [ICON_HOUSING] Housing. Must be built on Coast or Lake Terrain adjacent to land. Cannot be built on Reefs.</Text>
 		</Replace>
 
 		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_FOOD]Food.[NEWLINE]Increase of +1 to the adjacency bonuses being earned by any adjacent district[NEWLINE]A district in your city that provides housing based on the Appeal of the tile:[NEWLINE]Breathtaking: +6 [ICON_Housing] Housing.[NEWLINE]Charming: +5 [ICON_Housing] Housing.[NEWLINE]Average: +4 [ICON_Housing] Housing.[NEWLINE]Uninviting: +3 [ICON_Housing] Housing.[NEWLINE]Disgusting: +2 [ICON_Housing] Housing.</Text>
+			<Text>+2 [ICON_FOOD]Food.[NEWLINE]Grants standard adjancency to all [ICON_DISTRICT] Districts.[NEWLINE]A District in your city that provides housing based on the Appeal of the tile:[NEWLINE]Breathtaking: +6 [ICON_Housing] Housing.[NEWLINE]Charming: +5 [ICON_Housing] Housing.[NEWLINE]Average: +4 [ICON_Housing] Housing.[NEWLINE]Uninviting: +3 [ICON_Housing] Housing.[NEWLINE]Disgusting: +2 [ICON_Housing] Housing.</Text>
 		</Replace>
 		
 		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_FOOD" Language="en_US">
-			<Text>Neighborhood adjacent : [ICON_FOOD] Food +{1_num}.</Text>
+			<Text>[ICON_DISTRICT_NEIGHBORHOOD] Neighborhood adjacent: [ICON_FOOD] Food +{1_num}.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_FAITH" Language="en_US">
-			<Text>Neighborhood adjacent : [ICON_FAITH] Faith +{1_num}.</Text>
+			<Text>[ICON_DISTRICT_NEIGHBORHOOD] Neighborhood adjacent: [ICON_FAITH] Faith +{1_num}.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_CULTURE" Language="en_US">
-			<Text>Neighborhood adjacent : [ICON_CULTURE] Culture +{1_num}.</Text>
+			<Text>[ICON_DISTRICT_NEIGHBORHOOD] Neighborhood adjacent: [ICON_CULTURE] Culture +{1_num}.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_SCIENCE" Language="en_US">
-			<Text>Neighborhood adjacent : [ICON_SCIENCE] Science +{1_num}.</Text>
+			<Text>[ICON_DISTRICT_NEIGHBORHOOD] Neighborhood adjacent: [ICON_SCIENCE] Science +{1_num}.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_GOLD" Language="en_US">
-			<Text>Neighborhood adjacent : [ICON_GOLD] Gold +{1_num}.</Text>
+			<Text>[ICON_DISTRICT_NEIGHBORHOOD] Neighborhood adjacent: [ICON_GOLD] Gold +{1_num}.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_PRODUCTION" Language="en_US">
-			<Text>Neighborhood adjacent : [ICON_PRODUCTION] Production +{1_num}.</Text>
+			<Text>[ICON_DISTRICT_NEIGHBORHOOD] Neighborhood adjacent: [ICON_PRODUCTION] Production +{1_num}.</Text>
 		</Replace>
 
 		<!-- === BUILDINGS === -->
