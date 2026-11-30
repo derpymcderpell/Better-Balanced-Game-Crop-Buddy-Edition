@@ -2355,7 +2355,7 @@
 			<Text>Holy Gatherings</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_DESERT_FOLKLORE_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_FAITH] Faith from improved Resources adjacent to freshwater.</Text>
+			<Text>+1 [ICON_FAITH] Faith from improved land Resources adjacent to freshwater.</Text>
 		</Replace>
 		<!-- == Divine Spark == -->
 		<Replace Tag="LOC_BELIEF_DIVINE_SPARK_EXPANSION2_DESCRIPTION" Language="en_US">
