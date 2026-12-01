@@ -545,7 +545,13 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
 	('BUILDING_HAGIA_SOPHIA', 'BBG_HAGIA_SOFIA_SCIENCE_SHRINE');
 
-
+-- December 1, 2026: Stonehenge buildable on hills and requires any quarry resource
+INSERT OR IGNORE INTO Building_ValidTerrains (BuildingType, TerrainType) VALUES
+	('BUILDING_STONEHENGE', 'TERRAIN_GRASS_HILLS'),
+	('BUILDING_TERRACOTTA_ARMY', 'TERRAIN_PLAINS_HILLS'),
+	('BUILDING_TERRACOTTA_ARMY', 'TERRAIN_SNOW_HILLS'),
+	('BUILDING_TERRACOTTA_ARMY', 'TERRAIN_TUNDRA_HILLS'),
+	('BUILDING_TERRACOTTA_ARMY', 'TERRAIN_DESERT_HILLS');
 
 -- 30/06/25 Terracota no longer work on naval and air units
 UPDATE Modifiers SET SubjectRequirementSetId='BBG_UNIT_IS_NOT_NAVAL_OR_PLANE_REQSET' WHERE ModifierId='TERRACOTTA_ARMY_LEVEL_UP_UNITS';
