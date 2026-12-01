@@ -156,7 +156,7 @@
 		<!-- == AUSTRALIA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_LAND_DOWN_UNDER_DESCRIPTION" Language="en_US">
-			<Text>+3 [ICON_HOUSING] Housing in coastal cities. +1 [ICON_PRODUCTION] Production on Pastures at Political Philosophy. Pastures trigger a Culture Bomb.[NEWLINE][NEWLINE]Unlocked at Early Empire, City Centers gain +1 [ICON_AMENITIES] Amenity if they are Charming, doubled if Breathtaking.[NEWLINE][ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs, and [ICON_DISTRICT_HOLY_SITE] Holy Sites receive +1 Adjacency in tiles with Charming Appeal, +3 in Breathtaking.[NEWLINE][ICON_BULLET]Bias:T1 Coast, T4 Horse, Cattle, Sheep, -T2 Floodplains, -T4 Rainforest. Special "I am Salty", may spawn coastal without freshwater.</Text>
+			<Text>+3 [ICON_HOUSING] Housing in coastal cities. +1 [ICON_PRODUCTION] Production on Pastures at Political Philosophy. Pastures trigger a Culture Bomb.[NEWLINE][NEWLINE]Unlocked at Early Empire, [ICON_DISTRICT_CITY_CENTER] City Centers gain +1 [ICON_AMENITIES] Amenity if they are Charming, doubled if Breathtaking.[NEWLINE][ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs, and [ICON_DISTRICT_HOLY_SITE] Holy Sites receive +1 Adjacency in tiles with Charming Appeal, +3 in Breathtaking.[NEWLINE][ICON_BULLET]Bias:T1 Coast, T4 Horse, Cattle, Sheep, -T2 Floodplains, -T4 Rainforest. Special "I am Salty", may spawn coastal without freshwater.</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_CITADEL_CIVILIZATION_EXPANSION2_DESCRIPTION" Language="en_US">
