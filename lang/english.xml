@@ -461,7 +461,7 @@
 		</Replace>
 		<!-- = leader ability (Egypt, Cleopatra Egyptian) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MEDITERRANEAN_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your [ICON_TRADEROUTE] Trade Routes to other civilizations provide +6 [ICON_GOLD] Gold for Egypt. Other civilizations' [ICON_TRADEROUTE] Trade Routes to Egypt provide +1 [ICON_FOOD] Food for them and +2 [ICON_GOLD] Gold for Egypt. Trading with Allies earns twice as many bonus Alliance Points.[NEWLINE][NEWLINE] -2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production on domestic [ICON_TRADEROUTE] Trade Routes.[NEWLINE][NEWLINE]+15% [ICON_PRODUCTION] Production [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs in cities settled on Rivers. +10% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders on Rivers, rising by 1% [ICON_PRODUCTION] for each [ICON_DISTRICT_WONDER] Wonder in her empire.</Text>
+			<Text>Your [ICON_TRADEROUTE] Trade Routes to other civilizations provide +6 [ICON_GOLD] Gold for Egypt. Other civilizations' [ICON_TRADEROUTE] Trade Routes to Egypt provide +1 [ICON_FOOD] Food for them and +2 [ICON_GOLD] Gold for Egypt. Trading with Allies earns twice as many bonus Alliance Points.[NEWLINE][NEWLINE] -2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production on domestic [ICON_TRADEROUTE] Trade Routes.[NEWLINE][NEWLINE]+15% [ICON_PRODUCTION] Production [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs in cities settled on Rivers. +5% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders on Rivers, rising by 1% [ICON_PRODUCTION] for each [ICON_DISTRICT_WONDER] Wonder in her empire.</Text>
 		</Replace>
 		<!-- = leader ability (Ramses II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="en_US">
