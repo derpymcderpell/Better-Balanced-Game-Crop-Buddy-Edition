@@ -246,3 +246,7 @@ UPDATE GreatPersonIndividuals SET ActionRequiresVisibleLuxury=0 WHERE GreatPerso
 UPDATE GreatPersonIndividuals SET ActionEffectTileHighlighting=0 WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN';
 UPDATE GreatPersonIndividuals SET ActionRequiresVisibleLuxury=1 WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_RAJENDRA_CHOLA';
 UPDATE GreatPersonIndividuals SET ActionEffectTileHighlighting=1 WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_RAJENDRA_CHOLA';
+
+-- December 2, 2026: Reduce Atomic- and Information-Era GP costs
+UPDATE Eras SET GreatPersonBaseCost=660 WHERE EraType='ERA_ATOMIC';
+UPDATE Eras SET GreatPersonBaseCost=800 WHERE EraType='ERA_INFORMATION';
