@@ -797,7 +797,7 @@
 		<!-- == INCA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_GREAT_MOUNTAINS_DESCRIPTION" Language="en_US">
-			<Text>Citizens can work Mountain tiles. Mountain tiles provide additional yields:[NEWLINE][ICON_BULLET]+2 [ICON_PRODUCTION] Production, increasing to +3 [ICON_PRODUCTION] Production after you reach the Industrial Era.[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production at Military Science.[NEWLINE][ICON_BULLET]+1 [ICON_SCIENCE] Science for each adjacent [ICON_DISTRICT_AQUEDUCT] Aqueduct.[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food for each adjacent Terrace Farm.[NEWLINE][NEWLINE]Cities do not suffer penalties on non-food yields for being negative amenities.[NEWLINE][ICON_BULLET]Bias: T3 Grassland and Plains Mountains. Special "Mountain Lover".</Text>
+			<Text>Citizens can work Mountain tiles. Mountain tiles provide additional yields:[NEWLINE][ICON_BULLET]+2 [ICON_PRODUCTION] Production, increasing to +3 [ICON_PRODUCTION] Production after you reach the Industrial Era.[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production at Military Science.[NEWLINE][ICON_BULLET]+1 [ICON_SCIENCE] Science when adjacent to an [ICON_DISTRICT_AQUEDUCT] Aqueduct.[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food for each adjacent Terrace Farm.[NEWLINE][NEWLINE]Cities do not suffer penalties on non-food yields for being negative amenities.[NEWLINE][ICON_BULLET]Bias: T3 Grassland and Plains Mountains. Special "Mountain Lover".</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="en_US">
@@ -815,7 +815,7 @@
 		</Replace>
 		<!-- = leader ability (Chandragupta) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_ARTHASHASTRA_DESCRIPTION" Language="en_US">
-			<Text>Shrines grant +1 [ICON_MOVEMENT] Movement and Temples grant +1 Sight for all newly trained military units in the city.[NEWLINE][NEWLINE]Units receive +1 [ICON_STRENGTH] Combat Strength for each Holy Site building in the city when produced.</Text>
+			<Text>Shrines grant +1 [ICON_MOVEMENT] Movement and Temples grant +1 Sight for all newly trained military units in the city.[NEWLINE][NEWLINE]Units receive +1 [ICON_STRENGTH] Combat Strength for each [ICON_DISTRICT_HOLY_SITE] Holy Site building in the city when produced.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_CHANDRA_MOVEMENT_ABILITY_DESC" Language="en_US">
 			<Text>+1 [ICON_MOVEMENT] Movement from Shrine building (Arthashastra)</Text>
