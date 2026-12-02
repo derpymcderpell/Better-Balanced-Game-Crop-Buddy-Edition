@@ -178,7 +178,7 @@ INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
 
 -- December 2, 2026: +1 prod on mountains at military science
 INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType)
-    SELECT 'BBG_PLOT_HAS_' || TerrainType, 'REQUIREMENT_PLOT_IMPROVEMENT_TYPE_MATCHES' FROM Terrains WHERE Mountain=1;
+    SELECT 'BBG_PLOT_HAS_' || TerrainType, 'REQUIREMENT_PLOT_TERRAIN_TYPE_MATCHES' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value)
     SELECT 'BBG_PLOT_HAS_' || TerrainType, 'TerrainType', TerrainType FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO RequirementSets (RequirementSetId, RequirementSetType)
