@@ -202,8 +202,8 @@ INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value) VALUES
 INSERT OR IGNORE INTO RequirementSets (RequirementSetId, RequirementSetType)
     SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT', 'REQUIREMENTSET_TEST_ALL' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementId)
-    SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_PLOT_HAS_' || TerrainType FROM Terrains WHERE Mountain=1 UNION
-	SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_REQUIRES_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
+    SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT', 'BBG_PLOT_HAS_' || TerrainType FROM Terrains WHERE Mountain=1 UNION
+	SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT', 'BBG_REQUIRES_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
