@@ -2,11 +2,11 @@
 UPDATE ModifierArguments SET Value=10 WHERE ModifierId='RAMSES_CULTURE_POSITIVE_WONDERS_BUILDINGS' AND Name='BuildingProductionPercent';
 
 -- 26/02/25 Ramses gets doubled culture (10% to 20%) on buildings if the city has a wonder
-INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType) VALUES
     ('BBG_CITY_HAS_WONDER_REQUIREMENT', 'REQUIREMENT_CITY_HAS_ANY_WONDER');
-INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+INSERT OR IGNORE INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
     ('BBG_CITY_HAS_WONDER_REQSET', 'REQUIREMENTSET_TEST_ALL');
-INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
     ('BBG_CITY_HAS_WONDER_REQSET', 'BBG_CITY_HAS_WONDER_REQUIREMENT');
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
     ('BBG_RAMSES_CULTURE_POSITIVE_BUILDINGS_IF_WONDER', 'MODIFIER_PLAYER_CITIES_GRANT_YIELD_PER_BUILDING_COST', 'BBG_CITY_HAS_WONDER_REQSET');
