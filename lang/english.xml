@@ -797,7 +797,7 @@
 		<!-- == INCA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_GREAT_MOUNTAINS_DESCRIPTION" Language="en_US">
-			<Text>Citizens can work Mountain tiles. Mountain tiles provide +2 [ICON_PRODUCTION] Production, increasing to +3 [ICON_PRODUCTION] Production after you reach the Industrial Era, and +1 [ICON_FOOD] Food for each adjacent Terrace Farm.[NEWLINE][NEWLINE]Cities do not suffer penalties on non-food yields for being negative amenities.[NEWLINE][ICON_BULLET]Bias: T3 Grassland and Plains Mountains. Special "Mountain Lover".</Text>
+			<Text>Citizens can work Mountain tiles. Mountain tiles provide additional yields:[NEWLINE][ICON_BULLET]+2 [ICON_PRODUCTION] Production, increasing to +3 [ICON_PRODUCTION] Production after you reach the Industrial Era.[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production at Military Science.[NEWLINE][ICON_BULLET]+1 [ICON_SCIENCE] Science for each adjacent [ICON_DISTRICT_AQUEDUCT] Aqueduct.[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food for each adjacent Terrace Farm.[NEWLINE][NEWLINE]Cities do not suffer penalties on non-food yields for being negative amenities.[NEWLINE][ICON_BULLET]Bias: T3 Grassland and Plains Mountains. Special "Mountain Lover".</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="en_US">
@@ -805,13 +805,13 @@
 		</Replace>
 			<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_TERRACE_FARM_DESCRIPTION" Language="en_US">
-			<Text>Incan unique builder improvement available at the start of the game. Can be placed on Grassland Hills, Plains Hills, Desert Hills, or Volcanic Soil.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food for each adjacent Mountain.[NEWLINE]+1 [ICON_FOOD] Food for every 2 adjacent Terrace Farms, increasing to +1 Food for every Terrace Farm with Replaceable Parts.[NEWLINE]+1 [ICON_PRODUCTION] Production if adjacent to Fresh Water and not an Aqueduct.[NEWLINE]+2 [ICON_PRODUCTION] Production for each adjacent Aqueduct.[NEWLINE]+1 [ICON_PRODUCTION] Production if the city has a Water Mill.</Text>
+			<Text>Incan unique builder improvement available at the start of the game. Can be placed on Grassland Hills, Plains Hills, Desert Hills, or Volcanic Soil.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food for each adjacent Mountain.[NEWLINE]+1 [ICON_FOOD] Food for every 2 adjacent Terrace Farms, increasing to +1 Food for every Terrace Farm with Replaceable Parts.[NEWLINE]+1 [ICON_PRODUCTION] Production if adjacent to Fresh Water and not an Aqueduct.[NEWLINE]+2 [ICON_PRODUCTION] Production for each adjacent [ICON_DISTRICT_AQUEDUCT] Aqueduct.[NEWLINE]+1 [ICON_PRODUCTION] Production if the city has a Water Mill.</Text>
 		</Replace>
 
 		<!-- == INDIA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_DHARMA_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Receives Follower Belief bonuses in a city from each Religion that has at least 1 Follower. Cities gain +1 [ICON_AMENITIES] Amenity if they follow your majority religion. Missionaries have +2 spreads. +100% Religious pressure from your [ICON_TRADEROUTE] Trade Routes.[NEWLINE][ICON_BULLET]Bias: None.</Text>
+			<Text>Receives Follower Belief bonuses in a city from each [ICON_RELIGION] Religion that has at least 1 Follower. Cities gain +1 [ICON_AMENITIES] Amenity if they follow your majority [ICON_RELIGION] Religion. Missionaries have +2 spreads. +100% Religious pressure from your [ICON_TRADEROUTE] Trade Routes.[NEWLINE][ICON_BULLET]Bias: None.</Text>
 		</Replace>
 		<!-- = leader ability (Chandragupta) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_ARTHASHASTRA_DESCRIPTION" Language="en_US">
