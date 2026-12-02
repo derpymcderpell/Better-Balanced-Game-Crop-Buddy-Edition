@@ -177,37 +177,37 @@ INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
     ('BUILDING_WATER_MILL', 'BBG_WATERMILL_PRODUCTION_TERRACE_FARM');
 
 -- December 2, 2026: +1 prod on mountains at military science
-INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType)
+INSERT INTO Requirements (RequirementId, RequirementType)
     SELECT 'BBG_PLOT_HAS_' || TerrainType, 'REQUIREMENT_PLOT_TERRAIN_TYPE_MATCHES' FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value)
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
     SELECT 'BBG_PLOT_HAS_' || TerrainType, 'TerrainType', TerrainType FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO RequirementSets (RequirementSetId, RequirementSetType)
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
     SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'REQUIREMENTSET_TEST_ALL' FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
     SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_PLOT_HAS_' || TerrainType FROM Terrains WHERE Mountain=1 UNION
 	SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_UTILS_PLAYER_HAS_TECH_MILITARY_SCIENCE_REQUIREMENT' FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
-    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE' FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_', 'YieldType', "YIELD_PRODUCTION" FROM Terrains WHERE Mountain=1;
-    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_', 'Amount', 1 FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO TraitModifiers (TraitType, ModifierId)
-    SELECT 'TRAIT_CIVILIZATION_GREAT_MOUNTAINS', 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_' FROM Terrains WHERE Mountain=1;
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE' FROM Terrains WHERE Mountain=1;
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE', 'YieldType', "YIELD_PRODUCTION" FROM Terrains WHERE Mountain=1;
+    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE', 'Amount', 1 FROM Terrains WHERE Mountain=1;
+INSERT INTO TraitModifiers (TraitType, ModifierId)
+    SELECT 'TRAIT_CIVILIZATION_GREAT_MOUNTAINS', 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE' FROM Terrains WHERE Mountain=1;
 
 -- December 2, 2026: +1 science on mountains adj to aqueducts
-INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType) VALUES
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
 	('BBG_REQUIRES_ADJACENT_AQUEDUCT', 'REQUIREMENT_PLOT_ADJACENT_DISTRICT_TYPE_MATCHES');
-INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value) VALUES
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
 	('BBG_REQUIRES_ADJACENT_AQUEDUCT', 'DistrictType', 'DISTRICT_AQUEDUCT');
-INSERT OR IGNORE INTO RequirementSets (RequirementSetId, RequirementSetType)
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
     SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT', 'REQUIREMENTSET_TEST_ALL' FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
     SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT', 'BBG_PLOT_HAS_' || TerrainType FROM Terrains WHERE Mountain=1 UNION
 	SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT', 'BBG_REQUIRES_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'YieldType', "YIELD_SCIENCE" FROM Terrains WHERE Mountain=1;
     SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'Amount', 1 FROM Terrains WHERE Mountain=1;
-INSERT OR IGNORE INTO TraitModifiers (TraitType, ModifierId)
+INSERT INTO TraitModifiers (TraitType, ModifierId)
     SELECT 'TRAIT_CIVILIZATION_GREAT_MOUNTAINS', 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
