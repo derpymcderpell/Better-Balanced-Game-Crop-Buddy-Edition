@@ -187,7 +187,7 @@ INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementI
     SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_PLOT_HAS_' || TerrainType FROM Terrains WHERE Mountain=1 UNION
 	SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_UTILS_PLAYER_HAS_TECH_MILITARY_SCIENCE_REQUIREMENT' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
-    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_', 'MODIFIER_CITY_PLOT_YIELDS_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE' FROM Terrains WHERE Mountain=1;
+    SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
     SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_', 'YieldType', "YIELD_PRODUCTION" FROM Terrains WHERE Mountain=1;
     SELECT 'BBG_INCA_' || TerrainType || '_PRODUCTION_AT_MILITARY_SCIENCE_', 'Amount', 1 FROM Terrains WHERE Mountain=1;
@@ -205,7 +205,7 @@ INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementI
     SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_PLOT_HAS_' || TerrainType FROM Terrains WHERE Mountain=1 UNION
 	SELECT 'BBG_PLOT_HAS_' || TerrainType || '_AND_MILITARY_SCIENCE', 'BBG_REQUIRES_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
-    SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'MODIFIER_CITY_PLOT_YIELDS_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
+    SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_' || TerrainType || '_AND_ADJACENT_AQUEDUCT' FROM Terrains WHERE Mountain=1;
 INSERT OR IGNORE INTO ModifierArguments (ModifierId, Name, Value)
     SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'YieldType', "YIELD_SCIENCE" FROM Terrains WHERE Mountain=1;
     SELECT 'BBG_INCA_' || TerrainType || '_SCIENCE_ADJACENT_AQUEDUCT', 'Amount', 1 FROM Terrains WHERE Mountain=1;
