@@ -235,10 +235,10 @@
 			<Text>+1 [ICON_GreatProphet] Great Prophet point from cities with a [ICON_DISTRICT_HOLY_SITE] Holy Site district.[NEWLINE][NEWLINE]When defeating a unit, spreads Byzantium's Religion pressure (based on melee [ICON_STRENGTH] Combat Strength of the defeated unit) within 5 tiles.[NEWLINE][ICON_BULLET]Bias: None.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_BYZANTIUM_COMBAT_UNITS_DESCRIPTION" Language="en_US">
-			<Text>Receive +1 [ICON_STRENGTH] Combat Strength for each Holy City converted to your Religion and Byzantium's Religion is spread to nearby cities when a major civilization's unit is defeated (Taxis)</Text>
+			<Text>Receive +2 [ICON_STRENGTH] Combat Strength for each Holy City converted to your Religion and Byzantium's Religion is spread to nearby cities when a major civilization's unit is defeated (Taxis)</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_BYZANTIUM_RELIGIOUS_UNITS_DESCRIPTION" Language="en_US">
-			<Text>Receive +1 [ICON_RELIGION] Religious Strength for each Holy City converted to your Religion.</Text>
+			<Text>Receive +2 [ICON_RELIGION] Religious Strength for each Holy City converted to your Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_HIPPODROME_DESCRIPTION" Language="en_US">
 			<Text>A district unique to Byzantium. Replaces the Entertainment Complex district, provides +3 [ICON_AMENITIES] Amenities, and is cheaper to build. When buildings in this district are constructed, receive a Heavy Cavalry unit.</Text>
@@ -876,7 +876,7 @@
 		</Replace>
 		<!-- = unique improvement (Kampung) = -->
 		<Replace Tag="LOC_IMPROVEMENT_KAMPUNG_DESCRIPTION" Language="en_US">
-			<Text>Indonesian unique builder improvement unlocked at Shipbuilding. Must be placed on a Coast or Lake tile adjacent to a sea resource.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production, +1 [ICON_FAITH] Faith, and +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food, +1 [ICON_CULTURE] Culture, and +1 [ICON_FAITH] Faith for each adjacent Fishing Boat.[NEWLINE]+1 [ICON_PRODUCTION] Production with Civil Engineering.[NEWLINE]+1 [ICON_HOUSING] Housing with Mass Production.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from [ICON_FOOD] Food after researching Flight.</Text>
+			<Text>Indonesian unique builder improvement unlocked at Celestial Navigation. Must be placed on a Coast or Lake tile adjacent to a sea resource.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production, +1 [ICON_FAITH] Faith, and +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_FOOD] Food, +1 [ICON_CULTURE] Culture, and +1 [ICON_FAITH] Faith for each adjacent Fishing Boat.[NEWLINE]+1 [ICON_PRODUCTION] Production with Civil Engineering.[NEWLINE]+1 [ICON_HOUSING] Housing with Mass Production.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from [ICON_FOOD] Food after researching Flight.</Text>
 		</Replace>
 		<!-- = unique unit (Jong) = -->
 		<Replace Tag="LOC_UNIT_INDONESIAN_JONG_DESCRIPTION" Language="en_US">
@@ -897,7 +897,7 @@
 			<Text>Land units receive +3 [ICON_STRENGTH] Combat Strength in land tiles adjacent to Coast; naval units receive +3 [ICON_STRENGTH] Combat Strength in shallow water tiles.[NEWLINE][NEWLINE]+50% [ICON_PRODUCTION] Production to Theater Square, Holy Site, and Encampment districts.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_DIVINE_WIND_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>+50% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_HOLY_SITE] Holy Sites, and [ICON_DISTRICT_ENCAMPMENT] Encampments.[NEWLINE][NEWLINE][ICON_DISTRICT_COMMERCIAL_HUB]Commercial Hubs and [ICON_DISTRICT_HARBOR] Harbors receive standard adjacency bonus for being adjacent to another [ICON_DISTRICT] district.[NEWLINE][NEWLINE]Land units receive +3 [ICON_STRENGTH] Combat Strength in land tiles adjacent to Coast; naval units receive +3 [ICON_STRENGTH] Combat Strength in shallow water tiles. Units do not receive damage from Hurricanes. Civilizations that are at war with Japan receive +100% unit damage from Hurricanes in Japanese territory.</Text>
+			<Text>+100% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_HOLY_SITE] Holy Sites, and [ICON_DISTRICT_ENCAMPMENT] Encampments.[NEWLINE][NEWLINE][ICON_DISTRICT_COMMERCIAL_HUB]Commercial Hubs and [ICON_DISTRICT_HARBOR] Harbors receive standard adjacency bonus for being adjacent to another [ICON_DISTRICT] district.[NEWLINE][NEWLINE]Land units receive +3 [ICON_STRENGTH] Combat Strength in land tiles adjacent to Coast; naval units receive +3 [ICON_STRENGTH] Combat Strength in shallow water tiles. Units do not receive damage from Hurricanes. Civilizations that are at war with Japan receive +100% unit damage from Hurricanes in Japanese territory.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_COMBAT_SHALLOW_WATER_DESCRIPTION" Language="en_US">
 			<Text>+3 [ICON_STRENGTH] Combat Strength in shallow waters</Text>
@@ -985,7 +985,7 @@
 		</Replace>
 		<!-- = leader ability (Sejong) -->
 		<Replace Tag="LOC_TRAIT_LEADER_SEJONG_DESCRIPTION" Language="en_US">
-			<Text>When you complete your first Technology from a new Era, receive your [ICON_SCIENCE] Science per turn as [ICON_CULTURE] Culture.[NEWLINE][NEWLINE][ICON_DISTRICT_CAMPUS] Seowons receive -1 [ICON_SCIENCE] Science for each adjacent [ICON_DISTRICT] District. [ICON_DISTRICT_CAMPUS] Seowons and [ICON_DISTRICT_THEATER] Theater Squares receive major adjacency from each other. Cities with a [ICON_DISTRICT_CAMPUS] Seowon and a [ICON_DISTRICT_THEATER] Theater Square receive +1 [ICON_CULTURE] Culture and +3 [ICON_TOURISM] Tourism per district. +30%[NEWLINE][NEWLINE][ICON_PRODUCTION] Production toward builders after Feudalism.</Text>
+			<Text>When you complete your first Technology from a new Era, receive 150% of your [ICON_SCIENCE] Science per turn as [ICON_CULTURE] Culture.[NEWLINE][NEWLINE][ICON_DISTRICT_CAMPUS] Seowons receive -1 [ICON_SCIENCE] Science for each adjacent [ICON_DISTRICT] District. [ICON_DISTRICT_CAMPUS] Seowons and [ICON_DISTRICT_THEATER] Theater Squares receive major adjacency from each other. Cities with a [ICON_DISTRICT_CAMPUS] Seowon and a [ICON_DISTRICT_THEATER] Theater Square receive +1 [ICON_CULTURE] Culture and +3 [ICON_TOURISM] Tourism per district. +30%[NEWLINE][NEWLINE][ICON_PRODUCTION] Production toward builders after Feudalism.</Text>
 		</Replace>
 		<!-- = leader ability (Seondeok) -->
 		<Replace Tag="LOC_TRAIT_LEADER_HWARANG_DESCRIPTION" Language="en_US">
@@ -1628,7 +1628,7 @@
 
 		<!-- == SWEDEN == -->
 		<Replace Tag="LOC_TRAIT_LEADER_KRISTINA_AUTO_THEME_DESCRIPTION" Language="en_US">
-			<Text>Buildings with at least three Great Work slots and [ICON_DISTRICT_WONDER] Wonders with at least two Great Work slots are automatically themed when they have all their slots filled. She may construct the Queen's Bibliotheque in the Government Plaza.[NEWLINE][NEWLINE]+4 [ICON_PRODUCTION] Production from [ICON_GreatWork_Music] Great Works of Music.</Text>
+			<Text>Buildings with at least three Great Work slots and [ICON_DISTRICT_WONDER] Wonders with at least two Great Work slots are automatically themed when they have all their slots filled. She may construct the Queen's Bibliotheque in the Government Plaza.[NEWLINE][NEWLINE]+3 [ICON_PRODUCTION] Production from [ICON_GreatWork_Music] Great Works of Music.</Text>
 		</Replace>
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_NOBEL_PRIZE_DESCRIPTION" Language="en_US">
@@ -2345,7 +2345,7 @@
 			<Text>Meditation by the Lake</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_DANCE_OF_THE_AURORA_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_GOLD] from improved freshwater tiles adjacent to a Lake or Coast tile.</Text>
+			<Text>+1 [ICON_GOLD] from improved freshwater tiles adjacent to a Lake or Coast tile.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_TUNDRA_FAITH" Language="en_US">
 			<Text>+{1_num} [ICON_FAITH] Faith from the adjacent flat Tundra {1_Num : plural 1?tile; other?tiles;}.</Text>
@@ -2385,7 +2385,7 @@
 			<Text>God of Wealth</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_GOD_OF_THE_FORGE_DESCRIPTION" Language="en_US">
-			<Text>Farmed resources receive +4 [ICON_GOLD] Gold.</Text>
+			<Text>Farmed resources receive +3 [ICON_GOLD] Gold.</Text>
 		</Replace>
 		<!-- Goddess of Tides - BBG Replacement of God of Healing -->
 		<Replace Tag="LOC_BELIEF_GOD_OF_HEALING_NAME" Language="en_US">
@@ -2418,7 +2418,7 @@
 		</Replace>
 		<!-- == Monument to the Gods == -->
 		<Replace Tag="LOC_BELIEF_MONUMENT_TO_THE_GODS_DESCRIPTION" Language="en_US">
-			<Text>+20% [ICON_PRODUCTION] Production towards Monuments. [ICON_DISTRICT_CITY_CENTER] City Centres with a Monument receive +1 [ICON_FOOD] at Political Philosophy.</Text>
+			<Text>+20% [ICON_PRODUCTION] Production towards Monuments. [ICON_DISTRICT_CITY_CENTER] City Centres with a Monument receive +1 [ICON_FOOD] at Games and Recreation.</Text>
 		</Replace>
 		<!-- == Religious Idols == -->
 		<Replace Tag="LOC_BELIEF_RELIGIOUS_IDOLS_DESCRIPTION" Language="en_US">
@@ -3912,7 +3912,7 @@
 			<Text>Preservation</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_PRESERVATION_DESCRIPTION" Language="en_US">
-			<Text>+12 [ICON_STRENGTH] Combat Strength on Walls.</Text>
+			<Text>+6 [ICON_STRENGTH] Combat Strength on Walls.</Text>
 		</Replace>
 		<!-- = Ecommerce = -->
 		<Replace Tag="LOC_POLICY_ECOMMERCE_DESCRIPTION" Language="en_US">
@@ -3944,7 +3944,19 @@
 			<Text>[ICON_DISTRICT_ENCAMPMENT] [ICON_DISTRICT_HARBOR] +30% [ICON_PRODUCTION] Production toward Encampment and Harbor districts and buildings.</Text>
 		</Replace>
 
-		<!-- == Economic Policies == -->	
+		<!-- == Economic Policies == -->
+		<!-- = Satellite Broadcasts = -->	
+		<Replace Tag="LOC_POLICY_SATELLITE_BROADCASTS_DESCRIPTION" Language="en_US">
+			<Text>+200% [ICON_TOURISM] Tourism from [ICON_GreatWork_Music] Great Works of Music at Rocketry.</Text>
+		</Replace>
+		<!-- = Cultural Heritage = -->	
+		<Replace Tag="LOC_POLICY_HERITAGE_TOURISM_DESCRIPTION" Language="en_US">
+			<Text>+100% [ICON_TOURISM] Tourism from [ICON_GreatWork_Landscape] Great Works of Art and [ICON_GreatWork_Artifact] Artifacts at Plastics.</Text>
+		</Replace>
+		<!-- = Online Communities = -->	
+		<Replace Tag="LOC_POLICY_ONLINE_COMMUNITIES_DESCRIPTION" Language="en_US">
+			<Text>+50% [ICON_TOURISM] Tourism output to civilizations to which you have a [ICON_TRADEROUTE] Trade Route at Satellites.</Text>
+		</Replace>
 		<!-- = Aesthetics = -->	
 		<Replace Tag="LOC_POLICY_AESTHETICS_DESCRIPTION" Language="en_US">
 			<Text>[ICON_DISTRICT_THEATER] +100% Theater Square district adjacency bonus.</Text>
