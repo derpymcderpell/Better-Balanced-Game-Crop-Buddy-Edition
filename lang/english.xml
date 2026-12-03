@@ -2418,7 +2418,7 @@
 		</Replace>
 		<!-- == Monument to the Gods == -->
 		<Replace Tag="LOC_BELIEF_MONUMENT_TO_THE_GODS_DESCRIPTION" Language="en_US">
-			<Text>+20% [ICON_PRODUCTION] Production towards Monuments. [ICON_DISTRICT_CITY_CENTER] City Centres with a Monument receive +1 [ICON_FOOD].</Text>
+			<Text>+20% [ICON_PRODUCTION] Production towards Monuments. [ICON_DISTRICT_CITY_CENTER] City Centres with a Monument receive +1 [ICON_FOOD] at Political Philosophy.</Text>
 		</Replace>
 		<!-- == Religious Idols == -->
 		<Replace Tag="LOC_BELIEF_RELIGIOUS_IDOLS_DESCRIPTION" Language="en_US">
