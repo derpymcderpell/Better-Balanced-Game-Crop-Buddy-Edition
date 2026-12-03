@@ -1,4 +1,5 @@
-
+-- December 3, 2026: kampung celestial
+UPDATE Improvements SET PrereqTech='TECH_CELESTIAL_NAVIGATION' WHERE ImprovementType='IMPROVEMENT_KAMPUNG';
 
 -- Jongs cost Niter
 -- 29/03/25 Jong no longer cost Niter
