@@ -51,11 +51,11 @@ INSERT OR IGNORE INTO ModifierArguments (ModifierId , Name , Value)
 INSERT OR IGNORE INTO ModifierArguments (ModifierId , Name , Value)
     VALUES ('SPHINX_DESERT_PRODUCTION_MODIFIER' , 'YieldType' , 'YIELD_PRODUCTION');
 INSERT OR IGNORE INTO ModifierArguments (ModifierId , Name , Value)
-    VALUES ('SPHINX_DESERT_PRODUCTION_MODIFIER' , 'Amount' , '2');
+    VALUES ('SPHINX_DESERT_PRODUCTION_MODIFIER' , 'Amount' , '1');
 INSERT OR IGNORE INTO ModifierArguments (ModifierId , Name , Value)
     VALUES ('SPHINX_DESERT_HILLS_PRODUCTION_MODIFIER' , 'YieldType' , 'YIELD_PRODUCTION');
 INSERT OR IGNORE INTO ModifierArguments (ModifierId , Name , Value)
-    VALUES ('SPHINX_DESERT_HILLS_PRODUCTION_MODIFIER' , 'Amount' , '2');
+    VALUES ('SPHINX_DESERT_HILLS_PRODUCTION_MODIFIER' , 'Amount' , '1');
 INSERT OR IGNORE INTO RequirementSets (RequirementSetId , RequirementSetType)
     VALUES ('SPHINX_FOOD_PLOT_HAS_DESERT_HILLS_REQUIREMENTS' , 'REQUIREMENTSET_TEST_ALL');
 INSERT OR IGNORE INTO RequirementSets (RequirementSetId , RequirementSetType)
