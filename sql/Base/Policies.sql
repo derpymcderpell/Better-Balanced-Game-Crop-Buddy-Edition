@@ -6,8 +6,16 @@
 
 
 -- === Existing Policies Adjustments ===
+-- December 3, 2026: Tourism card tech reqs
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_ROCKETRY' WHERE ModifierId='SATELLITEBROADCASTS_MUSICTOURISM';
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_PLASTICS' WHERE ModifierId='HERITAGE_SCULPTURETOURISM';
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_PLASTICS' WHERE ModifierId='HERITAGE_PORTRAITTOURISM';
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_PLASTICS' WHERE ModifierId='HERITAGE_LANDSCAPETOURISM';
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_PLASTICS' WHERE ModifierId='HERITAGE_RELIGIOUSTOURISM';
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_PLASTICS' WHERE ModifierId='HERITAGE_ARTIFACTTOURISM';
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_SATELLITES' WHERE ModifierId='ONLINECOMMUNITIES_TOURISM';
 -- Ecommerce buff +6 prod
-UPDATE ModifierArguments SET Value='6' WHERE ModifierId='ECOMMERCE_INTERNATIONALTRADEPRODUCTION' AND Name='Amount';
+UPDATE ModifierArguments SET Value='5' WHERE ModifierId='ECOMMERCE_INTERNATIONALTRADEPRODUCTION' AND Name='Amount';
 -- Buff Discipline +5 -> +10
 UPDATE ModifierArguments SET Value='10' WHERE ModifierId='DISCIPLINE_BARBARIANCOMBAT' AND Name='Amount';
 -- 14/07/26 Discipline also grants +1 vision to recon units
