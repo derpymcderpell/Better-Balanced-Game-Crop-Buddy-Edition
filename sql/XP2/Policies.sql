@@ -117,7 +117,7 @@ INSERT INTO TypeTags (Type, Tag) VALUES
 INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType) VALUES
     ('BBG_REQUIRES_PLOT_IS_GDR', 'REQUIREMENT_PLOT_UNIT_TYPE_MATCHES');
 
-INSERT OR IGNORE RequirementArguments (RequirementId, Name, Value) VALUES
+INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value) VALUES
     ('BBG_REQUIRES_PLOT_IS_GDR', 'UnitType', 'UNIT_GIANT_DEATH_ROBOT');
 
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
