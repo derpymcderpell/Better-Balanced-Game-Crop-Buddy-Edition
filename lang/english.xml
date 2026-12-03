@@ -465,7 +465,7 @@
 		</Replace>
 		<!-- = leader ability (Ramses II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="en_US">
-			<Text>Gain [ICON_CULTURE] Culture equal to 10% of the construction cost when completing Buildings or [ICON_DISTRICT_WONDER] Wonders.[NEWLINE][NEWLINE][ICON_DISTRICT_HOLY_SITE] Holy Sites are granted +1 [ICON_PRODUCTION] Production from Rivers and +1 [ICON_FAITH] Faith from adjacent Sphinxes. [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones are granted +1 [ICON_PRODUCTION] Production from adjacent Sphinxes.[NEWLINE][NEWLINE]Sphinxes receive additional yields:[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food when adjacent to a [ICON_DISTRICT_HOLY_SITE] Holy Site, rising to +2 [ICON_FOOD] Food at Medieval Faires.[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production when adjacent to an [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, rising to +2 [ICON_PRODUCTION] at Industrialization.[NEWLINE][NEWLINE]+15% Production towards [ICON_DISTRICT_HOLY_SITE] Holy Sites and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones in cities settled on Rivers.</Text>
+			<Text>Gain [ICON_CULTURE] Culture equal to 10% of the construction cost when completing Buildings or [ICON_DISTRICT_WONDER] Wonders.[NEWLINE][NEWLINE][ICON_DISTRICT_HOLY_SITE] Holy Sites are granted +1 [ICON_PRODUCTION] Production from Rivers and +1 [ICON_FAITH] Faith from adjacent Sphinxes. [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones are granted +1 [ICON_PRODUCTION] Production from adjacent Sphinxes.[NEWLINE][NEWLINE]Sphinxes receive additional yields:[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food when adjacent to a [ICON_DISTRICT_HOLY_SITE] Holy Site, rising to +2 [ICON_FOOD] Food at Diplomatic Service.[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production when adjacent to an [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, rising to +2 [ICON_PRODUCTION] at Industrialization.[NEWLINE][NEWLINE]+15% Production towards [ICON_DISTRICT_HOLY_SITE] Holy Sites and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones in cities settled on Rivers.</Text>
 		</Replace>
 		<!-- = leader ability (Egypt, Cleopatra Ptolemaic) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_CLEOPATRA_ALT_DESCRIPTION" Language="en_US">
@@ -489,10 +489,10 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION" Language="en_US">
-			<Text>Egyptian unique builder improvement unlocked with Craftsmanship. Cannot be built next to another Sphinx. Cannot be built on Snow tiles.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture and +2 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FOOD] Food on Plains tiles. +1 [ICON_PRODUCTION] Production on Grassland tiles.[NEWLINE]+1 [ICON_CULTURE] Culture if built on Floodplains.[NEWLINE]+1 [ICON_CULTURE] Culture with Diplomatic Service.[NEWLINE]+1 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture if built next to a wonder.[NEWLINE]+2 [ICON_FOOD] Food and +2 [ICON_PRODUCTION] Production if built on Desert (not Floodplains) or Desert Hills.[NEWLINE]+2 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
+			<Text>Egyptian unique builder improvement unlocked with Craftsmanship. Cannot be built next to another Sphinx. Cannot be built on Snow tiles.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture and +2 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FOOD] Food on Plains tiles, delayed until Recorded History if on Hills. +1 [ICON_PRODUCTION] Production on Grassland tiles, delayed until Recorded History if on Hills.[NEWLINE]+1 [ICON_CULTURE] Culture if built on Floodplains.[NEWLINE]+1 [ICON_CULTURE] Culture with Diplomatic Service.[NEWLINE]+1 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture if built next to a wonder.[NEWLINE]+2 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production if built on Desert (not Floodplains) or Desert Hills.[NEWLINE]+2 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Egyptian unique builder improvement unlocked with Craftsmanship. Cannot be built next to another Sphinx. Cannot be built on Snow tiles.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture and +2 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FOOD] Food on Plains tiles. +1 [ICON_PRODUCTION] Production on Grassland tiles.[NEWLINE]+1 [ICON_CULTURE] Culture if built on Floodplains.[NEWLINE]+1 [ICON_CULTURE] Culture with Diplomatic Service.[NEWLINE]+1 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture if built next to a wonder.[NEWLINE]+2 [ICON_FOOD] Food and +2 [ICON_PRODUCTION] Production if built on Desert (not Floodplains) or Desert Hills.[NEWLINE]+2 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
+			<Text>Egyptian unique builder improvement unlocked with Craftsmanship. Cannot be built next to another Sphinx. Cannot be built on Snow tiles.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture and +2 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FOOD] Food on Plains tiles. +1 [ICON_PRODUCTION] Production on Grassland tiles.[NEWLINE]+1 [ICON_CULTURE] Culture if built on Floodplains.[NEWLINE]+1 [ICON_CULTURE] Culture with Diplomatic Service.[NEWLINE]+1 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture if built next to a wonder.[NEWLINE]+2 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production if built on Desert (not Floodplains) or Desert Hills.[NEWLINE]+2 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
 		</Replace>
 
 		<!-- == ELEANOR (LEADER) == -->
@@ -3923,7 +3923,7 @@
 		</Replace>
 		<!-- = Global Coalition = -->
 		<Replace Tag="LOC_POLICY_FUTURE_COUNTER_DOMINATION_DESCRIPTION" Language="en_US">
-			<Text>+15 [ICON_STRENGTH] Combat Strength for units in friendly territory.</Text>
+			<Text>+5 [ICON_STRENGTH] Combat Strength for units in friendly territory. Additional +5 [ICON_STRENGTH] Combat Strength for Giant Death Robots.</Text>
 		</Replace>
 		<!-- = Diplomatic Capital = -->
 		<Replace Tag="LOC_POLICY_FUTURE_VICTORY_DIPLOMATIC_DESCRIPTION" Language="en_US">
