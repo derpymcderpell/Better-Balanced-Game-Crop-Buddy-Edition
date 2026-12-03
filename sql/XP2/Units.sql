@@ -224,10 +224,10 @@ INSERT INTO Types(Type, Kind) VALUES
 -- ROCKBAND 
 -- 02/07/23: Nerfed scaling of rockbands
 -- December 3: 20% less
-UPDATE Unit_RockbandResults_XP2 SET AlbumSales=32 WHERE ResultType='RESULT_OPENING_ACT';
-UPDATE Unit_RockbandResults_XP2 SET AlbumSales=64 WHERE ResultType='RESULT_RISING_STARS';
-UPDATE Unit_RockbandResults_XP2 SET AlbumSales=96 WHERE ResultType='RESULT_HEADLINERS';
-UPDATE Unit_RockbandResults_XP2 SET AlbumSales=128 WHERE ResultType='RESULT_LEGENDS_OF_ROCK';
+UPDATE Unit_RockbandResults_XP2 SET AlbumSales=30 WHERE ResultType='RESULT_OPENING_ACT';
+UPDATE Unit_RockbandResults_XP2 SET AlbumSales=60 WHERE ResultType='RESULT_RISING_STARS';
+UPDATE Unit_RockbandResults_XP2 SET AlbumSales=90 WHERE ResultType='RESULT_HEADLINERS';
+UPDATE Unit_RockbandResults_XP2 SET AlbumSales=120 WHERE ResultType='RESULT_LEGENDS_OF_ROCK';
 
 -- 17/03/26 : delay Rockband to SPACE RACE
 UPDATE Units SET PrereqCivic='CIVIC_SPACE_RACE' WHERE UnitType='UNIT_ROCK_BAND';
