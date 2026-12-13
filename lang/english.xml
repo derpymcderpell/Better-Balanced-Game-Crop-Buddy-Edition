@@ -241,10 +241,10 @@
 			<Text>Receive +2 [ICON_RELIGION] Religious Strength for each Holy City converted to your Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_HIPPODROME_DESCRIPTION" Language="en_US">
-			<Text>A District unique to Byzantium. Replaces the [ICON_ENTERTAINMENT_COMPLEX] Entertainment Complex district, provides +3 [ICON_AMENITIES] Amenities and is cheaper to build. When buildings in this district are constructed, receive a Heavy Cavalry unit.</Text>
+			<Text>A District unique to Byzantium. Replaces the [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex district, provides +3 [ICON_AMENITIES] Amenities and is cheaper to build. When buildings in this district are constructed, receive a Heavy Cavalry unit.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_HIPPODROME_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>A District unique to Byzantium. Replaces the [ICON_ENTERTAINMENT_COMPLEX] Entertainment Complex district, provides +3 [ICON_AMENITIES] Amenities and is cheaper to build. When buildings in this district are constructed, receive a Heavy Cavalry unit. Cannot be built in a city with a Water Park.</Text>
+			<Text>A District unique to Byzantium. Replaces the [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex district, provides +3 [ICON_AMENITIES] Amenities and is cheaper to build. When buildings in this district are constructed, receive a Heavy Cavalry unit. Cannot be built in a city with a Water Park.</Text>
 		</Replace>
 		<!-- = leader ability (Basil) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_BASIL_DESCRIPTION" Language="en_US">
