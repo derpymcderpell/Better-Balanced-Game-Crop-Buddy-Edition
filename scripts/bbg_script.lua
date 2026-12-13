@@ -4307,14 +4307,14 @@ function Initialize()
 			GameEvents.OnCombatOccurred.Add(OnGilgaCombatOccurred)
 			--print("BBG Gilga Hooks Added")
 			-- 15/12/24 starting warcart removed
-			-- if PlayerConfigurations[iPlayerID]:GetCivilizationTypeName() == "CIVILIZATION_SUMERIA" then
+			 if PlayerConfigurations[iPlayerID]:GetCivilizationTypeName() == "CIVILIZATION_SUMERIA" then
 			-- 	--print("Sumeria Detected")
-			-- 	if currentTurn == startTurn then
-			-- 		ApplySumeriaTrait()
-			-- 		--InitBarbData()
-			-- 	end
+			 	if currentTurn == startTurn then
+			 		ApplySumeriaTrait()
+			 		InitBarbData()
+			 	end
 			-- 	--print("Sumeria Warcart Added")
-			-- end
+			 end
 		elseif PlayerConfigurations[iPlayerID]:GetCivilizationTypeName() == "CIVILIZATION_SUMERIA" then
 			--print("Sumeria Detected")
 			if currentTurn == startTurn then
