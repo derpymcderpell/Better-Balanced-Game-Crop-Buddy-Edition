@@ -629,7 +629,7 @@
 		<!-- == GAUL == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_GAUL_DESCRIPTION" Language="en_US">
-			<Text>Quarries grant a standard adjacency bonus for all [ICON_DISTRICT] Districts (doubled for the [ICON_INDUSTRIAL_ZONE] Oppidum). Mines grant a minor adjacency bonus for all [ICON_DISTRICT] Districts. Specialty [ICON_DISTRICT] Districts do not receive a minor adjacency for being adjacent to another district, and these districts cannot be built adjacent to the City Center.[NEWLINE][ICON_BULLET]Bias: T3 Iron, T4 Quarry Resources, T5 Minable Resources.</Text>
+			<Text>Quarries grant a standard adjacency bonus for all [ICON_DISTRICT] Districts (doubled for the [ICON_DISTRICT_INDUSTRIAL_ZONE] Oppidum). Mines grant a minor adjacency bonus for all [ICON_DISTRICT] Districts. Specialty [ICON_DISTRICT] Districts do not receive a minor adjacency for being adjacent to another district, and these districts cannot be built adjacent to the City Center.[NEWLINE][ICON_BULLET]Bias: T3 Iron, T4 Quarry Resources, T5 Minable Resources.</Text>
 		</Replace>
 		<!-- = leader ability (Ambiorix) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_AMBIORIX_DESCRIPTION" Language="en_US">
