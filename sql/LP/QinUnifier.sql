@@ -80,7 +80,7 @@ INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_QIN', 'BBG_QIN_UNIFIER_BOOKS_GIVE_FOOD');
 
 -- Encampment buildings get +1 food
-INSERT INTO Modifiers(ModifierId, ModifierType) 
+/*INSERT INTO Modifiers(ModifierId, ModifierType) 
 	SELECT 'BBG_UNIFIER_ENCAMPMENT_FOOD' || buildingType, 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE' 
 FROM Buildings WHERE PrereqDistrict='DISTRICT_ENCAMPMENT';
 
@@ -98,7 +98,7 @@ INSERT INTO ModifierArguments(ModifierId, Name, Value)
 
 INSERT INTO TraitModifiers(TraitType, ModifierId) 
 	SELECT 'TRAIT_LEADER_QIN', 'BBG_UNIFIER_ENCAMPMENT_FOOD' || buildingType
-	FROM Buildings WHERE PrereqDistrict='DISTRICT_ENCAMPMENT';
+	FROM Buildings WHERE PrereqDistrict='DISTRICT_ENCAMPMENT';*/
 
 -- Strength from books try, it necessits the book to be moved at least once for it to work /:
 -- INSERT INTO RequirementSets(RequirementSetId , RequirementSetType) VALUES
