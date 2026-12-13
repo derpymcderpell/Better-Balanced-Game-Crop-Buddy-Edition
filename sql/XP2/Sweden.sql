@@ -135,7 +135,7 @@ INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
 
 -- 30/03/25 favor per gp nerfed to 5 (10 normal speed)
 -- 08/04 to 10
-UPDATE ModifierArguments SET Value=40 WHERE ModifierId='TRAIT_GREATPERSON_FAVOR_MODIFIER';
+UPDATE ModifierArguments SET Value=30 WHERE ModifierId='TRAIT_GREATPERSON_FAVOR_MODIFIER';
 
 
 INSERT INTO Requirements (RequirementId, RequirementType)
