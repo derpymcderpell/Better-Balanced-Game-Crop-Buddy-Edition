@@ -24,10 +24,10 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 -- 19/08/25 Bonus Science moved from Merchants to Admirals, base science reduced to +0
 -- DELETE FROM TraitModifiers WHERE ModifierId='MOD_LIME_ATTACH_TOMB_SCIENCE_BUFF';
 UPDATE Modifiers SET SubjectRequirementSetId='UNIT_IS_ADMIRAL' WHERE ModifierId='MOD_LIME_ATTACH_TOMB_SCIENCE_BUFF';
-UPDATE ModifierArguments SET YieldType='YIELD_GOLD' WHERE ModifierId='MOD_LIME_TOMB_SCIENCE_BUFF';
+--UPDATE ModifierArguments SET YieldType='YIELD_GOLD' WHERE ModifierId='MOD_LIME_TOMB_SCIENCE_BUFF';
 UPDATE Building_YieldChanges SET YieldChange=3 WHERE YieldType='YIELD_SCIENCE' AND BuildingType='LEADER_BUILDING_LIME_PHOE_AHIRAM_TOMB';
 
--- December 14, 2026: +2 merchants from harbour and harbour buildings if city has royal tomb
+-- December 14, 2026: +3 merchants from harbour and harbour buildings if city has royal tomb
 INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
     SELECT 'BBG_CITY_HAS_ROYAL_TOMB_AND_' || BuildingType, 'REQUIREMENTSET_TEST_ALL' FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR';
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
