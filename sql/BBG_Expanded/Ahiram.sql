@@ -24,7 +24,24 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 -- 19/08/25 Bonus Science moved from Merchants to Admirals, base science reduced to +0
 -- DELETE FROM TraitModifiers WHERE ModifierId='MOD_LIME_ATTACH_TOMB_SCIENCE_BUFF';
 UPDATE Modifiers SET SubjectRequirementSetId='UNIT_IS_ADMIRAL' WHERE ModifierId='MOD_LIME_ATTACH_TOMB_SCIENCE_BUFF';
-UPDATE Building_YieldChanges SET YieldChange=0 WHERE YieldType='YIELD_SCIENCE' AND BuildingType='LEADER_BUILDING_LIME_PHOE_AHIRAM_TOMB';
+UPDATE ModifierArguments SET YieldType='YIELD_GOLD' WHERE ModifierId='MOD_LIME_TOMB_SCIENCE_BUFF';
+UPDATE Building_YieldChanges SET YieldChange=3 WHERE YieldType='YIELD_SCIENCE' AND BuildingType='LEADER_BUILDING_LIME_PHOE_AHIRAM_TOMB';
+
+-- December 14, 2026: +2 merchants from harbour and harbour buildings if city has royal tomb
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT 'BBG_CITY_HAS_ROYAL_TOMB_AND_' || BuildingType, 'REQUIREMENTSET_TEST_ALL' FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR';
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT 'BBG_CITY_HAS_ROYAL_TOMB_AND_' || BuildingType, 'BBG_CITY_HAS_BUILDING_LEADER_BUILDING_LIME_PHOE_AHIRAM_TOMB_REQUIREMENT' FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR' UNION
+    SELECT 'BBG_CITY_HAS_ROYAL_TOMB_AND_' || BuildingType, 'BBG_CITY_HAS_' || BuildingType || '_REQUIREMENT' FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR';
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+    SELECT 'BBG_AHIRAM_GREAT_MERCHANT_POINT_GIVER_FROM_ROYAL_TOMB_AND_' || BuildingType, 'MODIFIER_PLAYER_CITIES_ATTACH_MODIFIER', NULL FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR' UNION
+    SELECT 'BBG_AHIRAM_GREAT_MERCHANT_POINT_FROM_ROYAL_TOMB_AND_' || BuildingType, 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 'BBG_CITY_HAS_ROYAL_TOMB_AND_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR';
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_AHIRAM_GREAT_MERCHANT_POINT_GIVER_FROM_ROYAL_TOMB_AND_' || BuildingType, 'ModifierId', 'BBG_AHIRAM_GREAT_MERCHANT_POINT_FROM_ROYAL_TOMB_AND_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR' UNION
+    SELECT 'BBG_AHIRAM_GREAT_MERCHANT_POINT_FROM_ROYAL_TOMB_AND_' || BuildingType, 'GreatPersonClassType', 'GREAT_PERSON_CLASS_MERCHANT' FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR' UNION
+    SELECT 'BBG_AHIRAM_GREAT_MERCHANT_POINT_FROM_ROYAL_TOMB_AND_' || BuildingType, 'Amount', 2 FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR';
+INSERT INTO TraitModifiers (TraitType, ModifierId)
+    SELECT 'TRAIT_LEADER_LIME_PHOE_AHIRAM_MERCHANT_PRINCES', 'BBG_AHIRAM_GREAT_MERCHANT_POINT_GIVER_FROM_ROYAL_TOMB_AND_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_HARBOR';
 
 UPDATE Buildings SET Maintenance=0 WHERE BuildingType='LEADER_BUILDING_LIME_PHOE_AHIRAM_TOMB';
 
