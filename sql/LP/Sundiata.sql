@@ -49,5 +49,8 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 UPDATE ModifierArguments SET VALUE='YIELD_CULTURE' WHERE ModifierId='SUNDIATA_KEITA_GREAT_WORK_PRODUCTION_WRITING' AND Name='YieldType';
 UPDATE ModifierArguments SET VALUE='1' WHERE ModifierId='SUNDIATA_KEITA_GREAT_WORK_PRODUCTION_WRITING' AND Name='Amount';
 
+-- December 14, 2026: +1 culture, +5 gold
+UPDATE ModifierArguments SET VALUE='5' WHERE ModifierId='SUNDIATA_KEITA_GREAT_WORK_GOLD_WRITING' AND Name='Amount';
+
 -- 30% Gold discount on Great People patronage
 UPDATE ModifierArguments SET VALUE=30 WHERE ModifierId='SUNDIATA_KEITA_PURCHASE_GREAT_PEOPLE' AND Name='Amount';
