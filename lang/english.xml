@@ -868,7 +868,7 @@
 		<!-- == INDONESIA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_INDONESIA_NUSANTARA_DESCRIPTION" Language="en_US">
-			<Text>Coast and Lake tiles provide a minor adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_HOLY_SITE] Holy Sites, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones. +1 [ICON_AMENITIES] Amenity from each [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex adjacent to a Coast or Lake tile. +1 Amenity from Water Parks.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
+			<Text>Coast and Lake tiles provide a minor adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_HOLY_SITE] Holy Sites, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones. +1 [ICON_AMENITIES] Amenity from each [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex adjacent to a Coast or Lake tile. +1 additional [ICON_AMENITIES] Amenity from Water Parks.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
 		</Replace>
 		<!-- = leader ability (Gitarja) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_EXALTED_GODDESS_DESCRIPTION" Language="en_US">
