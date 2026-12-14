@@ -1367,7 +1367,7 @@
 	        <Text>Royal Tomb</Text>
         </Replace>        
         <Replace Tag="LOC_LEADER_BUILDING_LIME_PHOE_AHIRAM_TOMB_DESCRIPTION" Language="en_US">
-            <Text>A Building unique to Ahiram that replaces the Library.[NEWLINE][ICON_BULLET]+3 [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]+1 [ICON_GOLD] Gold per Great Admiral recruited by Ahiram after this city was founded or conquered.[NEWLINE][ICON_BULLET]+3 [ICON_GreatMerchant] Great Merchant points per [ICON_DISTRICT_HARBOR] Harbour Building in this City.[NEWLINE][NEWLINE]Does not cost maintenance.</Text>
+            <Text>A Building unique to Ahiram that replaces the Library.[NEWLINE][ICON_BULLET]+3 [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]+3 [ICON_GreatMerchant] Great Merchant points per [ICON_DISTRICT_HARBOR] Harbour Building in this City.[NEWLINE][NEWLINE]Does not cost maintenance.</Text>
 	    </Replace>
 		<!-- = unique district (Cothon) = -->
 		<Replace Tag="LOC_DISTRICT_COTHON_DESCRIPTION" Language="en_US">
