@@ -14,8 +14,8 @@ DELETE FROM Modifiers WHERE ModifierId='VICTORIA_PRODUCTION_WORKSHOP';
 UPDATE ModifierArguments SET Value=5 WHERE Name='Amount' AND ModifierId IN ('VICTORIA_PRODUCTION_FACTORY', 'VICTORIA_PRODUCTION_POWER_PLANT');
 
 -- 04/07/24 England rework : get the % prod toward IZ building from England
---INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
---	('TRAIT_LEADER_VICTORIA_ALT', 'TRAIT_ADJUST_INDUSTRIAL_ZONE_BUILDINGS_PRODUCTION');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+	('TRAIT_LEADER_VICTORIA_ALT', 'TRAIT_ADJUST_INDUSTRIAL_ZONE_BUILDINGS_PRODUCTION');
 
 -- 04/07/24 AoS RND give +2 adjency to IZ
 -- 04/08/24 Reduced to +1
