@@ -38,7 +38,7 @@ INSERT OR IGNORE INTO RequirementSetRequirements(RequirementSetId, RequirementId
     SELECT 'BBG_KUBLAI_CHINA_' || buildingType || '_REQSET', 'BBG_PLAYER_IS_LEADER_KUBLAI_KHAN_CHINA_REQUIREMENT' FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR';
 INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId)
     SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType, 'MODIFIER_PLAYER_CITIES_ATTACH_MODIFIER', 1, 1, 'BBG_KUBLAI_CHINA_' || buildingType || '_REQSET' FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR' UNION
-    SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType || '_MODIFIER', 'MODIFIER_PLAYER_GRANT_RANDOM_TECHNOLOGY_BOOST_GOODY_HUT', 1, 1, null FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR';
+    SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType || '_MODIFIER', 'MODIFIER_PLAYER_GRANT_RANDOM_TECHNOLOGY_BOOST_GOODY_HUT', null, null, null FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR';
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType, 'ModifierId', 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType || '_MODIFIER' FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR' UNION
     SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType || '_MODIFIER', 'Amount', 1 FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR';
