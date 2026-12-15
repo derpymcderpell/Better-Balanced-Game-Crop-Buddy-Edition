@@ -35,7 +35,7 @@ INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
 INSERT OR IGNORE INTO RequirementSets(RequirementSetId, RequirementSetType) VALUES
     ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'REQUIREMENTSET_TEST_ALL');
 INSERT OR IGNORE INTO RequirementSetRequirements(RequirementSetId, RequirementId) VALUES
-    ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'REQUIRES_CAPITAL_CITY'),
+    ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'REQUIRES_OBJECT_6_TILES_FROM_CAPITAL'),
     ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'BBG_PLAYER_IS_LEADER_KUBLAI_KHAN_CHINA_REQUIREMENT');
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
     -- SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType, 'MODIFIER_PLAYER_CITIES_ATTACH_MODIFIER', 1, 1, 'BBG_PLAYER_IS_LEADER_KUBLAI_KHAN_CHINA_REQSET' FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR' UNION
@@ -43,8 +43,9 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     -- SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType, 'ModifierId', 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType || '_MODIFIER' FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR' UNION
     ('BBG_KUBLAI_CHINA_BOOST_MODIFIER', 'Amount', 1);
-INSERT INTO BuildingModifiers (BuildingType, ModifierId)
-    SELECT buildingType, 'BBG_KUBLAI_CHINA_BOOST_MODIFIER' FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR';
+INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
+    ('BUILDING_LIGHTHOUSE', 'BBG_KUBLAI_CHINA_BOOST_MODIFIER'),
+    ('BUILDING_MARKET', 'BBG_KUBLAI_CHINA_BOOST_MODIFIER');
 
 -- 30/06/25 China leaders get different wall buffs
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
