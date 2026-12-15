@@ -32,16 +32,17 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 DELETE FROM UnitAbilityModifiers WHERE ModifierId='LINCOLN_MELEE_BUFF';
 
 -- 14/07/26 +2 culture for all IZ buildings
+-- December 14, 2026: +1 workshop, +2 factory, +3 t3
 INSERT INTO Modifiers(ModifierId, ModifierType) 
 	SELECT 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType, 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE' 
-FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
+	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
 INSERT INTO ModifierArguments(ModifierId, Name, Value) 
 	SELECT 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType, 'BuildingType', buildingType
 	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
 INSERT INTO ModifierArguments(ModifierId, Name, Value) 
-	SELECT 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType, 'Amount', '2'
+	SELECT 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType, 'Amount', buildingType.Maintenance
 	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
 INSERT INTO ModifierArguments(ModifierId, Name, Value) 
