@@ -31,16 +31,16 @@ INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_KUBLAI', 'BBG_KUBLAI_SCIENCE_PER_TRADEROUTE_LENGTH'),
     ('TRAIT_LEADER_KUBLAI', 'BBG_KUBLAI_CULTURE_PER_TRADEROUTE_LENGTH');
 
--- December 14: Kublai China receives eureka on eco buildings for first time built
-INSERT OR IGNORE INTO Requirements (RequirementId , RequirementType) VALUES
+-- December 14: Kublai China receives eureka for bank/shipyard within 6 tiles of cap
+/*INSERT OR IGNORE INTO Requirements (RequirementId , RequirementType) VALUES
     ('REQUIRES_OBJECT_4_TILES_FROM_CAPITAL' , 'REQUIREMENT_PLOT_NEAR_CAPITAL');
 INSERT OR IGNORE INTO RequirementArguments (RequirementId , Name, Value) VALUES
     ('REQUIRES_OBJECT_4_TILES_FROM_CAPITAL' , 'MaxDistance', 4),
-    ('REQUIRES_OBJECT_4_TILES_FROM_CAPITAL' , 'MinDistance', 1);
+    ('REQUIRES_OBJECT_4_TILES_FROM_CAPITAL' , 'MinDistance', 1);*/
 INSERT OR IGNORE INTO RequirementSets(RequirementSetId, RequirementSetType) VALUES
     ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'REQUIREMENTSET_TEST_ALL');
 INSERT OR IGNORE INTO RequirementSetRequirements(RequirementSetId, RequirementId) VALUES
-    ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'REQUIRES_OBJECT_4_TILES_FROM_CAPITAL'),
+    ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'REQUIRES_OBJECT_6_TILES_FROM_CAPITAL'),
     ('BBG_KUBLAI_CHINA_CAPITAL_REQSET', 'BBG_PLAYER_IS_LEADER_KUBLAI_KHAN_CHINA_REQUIREMENT');
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
     -- SELECT 'BBG_KUBLAI_CHINA_BOOST_ON_' || buildingType, 'MODIFIER_PLAYER_CITIES_ATTACH_MODIFIER', 1, 1, 'BBG_PLAYER_IS_LEADER_KUBLAI_KHAN_CHINA_REQSET' FROM Buildings WHERE PrereqDistrict='DISTRICT_COMMERCIAL_HUB' OR PrereqDistrict='DISTRICT_HARBOR' UNION
