@@ -1015,7 +1015,7 @@
 		<!-- == KUBLAI (LEADER) == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="en_US">
-			<Text>One extra Economic policy slot in any [ICON_GOVERNMENT] Government.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international [ICON_TRADE_ROUTE] Trade Route and +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture for each 25 tiles traveled on all [ICON_TRADE_ROUTE] Trade Routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time. If leading China, also receives a [ICON_TechBoosted] Eureka when completing Buildings in a [ICON_DISTRICT_COMMERIAL_HUB] Commercial Hub or [ICON_DISTRICT_HARBOR] Harbour for the first time.</Text>
+			<Text>One extra Economic policy slot in any [ICON_GOVERNMENT] Government.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international [ICON_TRADEROUTE] Trade Route and +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture for each 25 tiles traveled on all [ICON_TRADEROUTE] Trade Routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time. If leading China, also receives a [ICON_TechBoosted] Eureka when completing Buildings in a [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub or [ICON_DISTRICT_HARBOR] Harbour for the first time.</Text>
 		</Replace>
 		
 
