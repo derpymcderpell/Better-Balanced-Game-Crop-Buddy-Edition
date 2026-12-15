@@ -42,7 +42,7 @@ INSERT INTO ModifierArguments(ModifierId, Name, Value)
 	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
 INSERT INTO ModifierArguments(ModifierId, Name, Value) 
-	SELECT 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType, 'Amount', buildingType.Maintenance
+	SELECT 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType, 'Amount', Maintenance
 	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
 INSERT INTO ModifierArguments(ModifierId, Name, Value) 
