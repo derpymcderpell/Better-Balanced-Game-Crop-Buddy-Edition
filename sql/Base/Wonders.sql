@@ -582,6 +582,8 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
 	('BUILDING_SYDNEY_OPERA_HOUSE', 'BBG_OPERA_SYDNEY_ROCKBAND');
 
+INSERT INTO BuildingPrereqs (Building, PrereqBuilding) VALUES
+	('BUILDING_STATUE_OF_ZEUS', 'BUILDING_STABLE');
 
 -- 17/12/25 Big Ben moved from Economics to Capitalism
 -- 23/07/26 reverted
