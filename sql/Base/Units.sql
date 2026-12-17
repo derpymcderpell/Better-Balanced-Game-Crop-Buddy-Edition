@@ -744,3 +744,8 @@ INSERT INTO Types (Type, Kind) VALUES
     ('BBG_ABILITY_CHARGE_VS_FORTIFIED_CAVALRY', 'KIND_ABILITY');
 INSERT INTO TypeTags (Type, Tag) VALUES
     ('BBG_ABILITY_CHARGE_VS_FORTIFIED_CAVALRY', 'CLASS_ALL_COMBAT_UNITS');
+
+--=======================================================================
+--******                       TRADER                                 ******
+--=======================================================================
+UPDATE GlobalParameters SET Value=20 WHERE Name='TRADE_ROUTE_BASE_RANGE';
