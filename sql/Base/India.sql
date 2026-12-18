@@ -253,6 +253,30 @@ INSERT INTO ImprovementModifiers (ImprovementType , ModifierId) VALUES
     --('IMPROVEMENT_STEPWELL', 'BBG_GANDHI_FAITH_STEPWELL_THEOLOGY'),
     ('IMPROVEMENT_STEPWELL', 'BBG_GANDHI_FAITH_STEPWELL_REFORMED_CHURCH');
 
+-- December 18, 2026: Stepwell -1 prod on hills
+INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_REQUIRES_PLOT_HAS_STEPWELL', 'REQUIREMENT_PLOT_IMPROVEMENT_TYPE_MATCHES');
+INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_REQUIRES_PLOT_HAS_STEPWELL', 'ImprovementType', 'IMPROVEMENT_STEPWELL');
+
+INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType)
+    SELECT 'BBG_REQUIRES_PLOT_HAS_' || TerrainType, 'REQUIREMENT_PLOT_TERRAIN_TYPE_MATCHES' FROM Terrains WHERE Hills=1;
+INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_REQUIRES_PLOT_HAS_' || TerrainType, 'TerrainType', TerrainType FROM Terrains WHERE Hills=1;
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT 'BBG_PLOT_HAS_STEPWELL_' || TerrainType || '_REQSET', 'REQUIREMENTSET_TEST_ALL' FROM Terrains WHERE Hills=1;
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT 'BBG_PLOT_HAS_STEPWELL_' || TerrainType || '_REQSET', 'BBG_REQUIRES_PLOT_HAS_' || TerrainType FROM Terrains WHERE Hills=1 UNION
+    SELECT 'BBG_PLOT_HAS_STEPWELL_' || TerrainType || '_REQSET', 'BBG_REQUIRES_PLOT_HAS_STEPWELL' FROM Terrains WHERE Hills=1;
+
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+	SELECT 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType, 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_STEPWELL_' || TerrainType || '_REQSET') FROM Terrain WHERE Hills=1;
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType, 'Amount', 1) FROM Terrains WHERE Hills=1 UNION
+    SELECT 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType, 'YieldType', 'YIELD_PRODUCTION') FROM Terrains WHERE Hills=1;
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+	SELECT 'TRAIT_CIVILIZATION_DHARMA', 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType) FROM Terrains WHERE Hills=1;
+
 -- 19/12/23 Varus cost 5 horse
 UPDATE Units SET StrategicResource='RESOURCE_HORSES' WHERE UnitType='UNIT_INDIAN_VARU';
 INSERT INTO Units_XP2 (UnitType, ResourceCost) VALUES
