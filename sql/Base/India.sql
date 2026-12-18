@@ -272,7 +272,7 @@ INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
 	SELECT 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType, 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_STEPWELL_' || TerrainType || '_REQSET' FROM Terrains WHERE Hills=1;
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType, 'Amount', 1 FROM Terrains WHERE Hills=1 UNION
+    SELECT 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType, 'Amount', -1 FROM Terrains WHERE Hills=1 UNION
     SELECT 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType, 'YieldType', 'YIELD_PRODUCTION' FROM Terrains WHERE Hills=1;
 INSERT INTO TraitModifiers (TraitType, ModifierId)
 	SELECT 'TRAIT_CIVILIZATION_DHARMA', 'BBG_STEPWELL_HILL_PROD_MALUS_' || TerrainType FROM Terrains WHERE Hills=1;
