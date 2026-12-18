@@ -24,7 +24,8 @@ UPDATE ModifierArguments SET Value=0 WHERE ModifierId='BARAYS_FAITH_POPULATION' 
 UPDATE ModifierArguments SET Value=0.3 WHERE ModifierId='PRASAT_CULTURE_POPULATION' AND Name='Amount';
 -- 15/10/2023: Nerfed holy site faith adjacency from river to +1
 -- 16/03/26 Holy site gain 1 less faith adjacency for river.
-DELETE from TraitModifiers where TraitType='TRAIT_LEADER_MONASTERIES_KING' and ModifierId='TRAIT_MONASTERIES_KING_HOLY_SITE_RIVER_ADJACENCY';
+UPDATE ModifierArguments SET Value=1 WHERE ModifierId='TRAIT_MONASTERIES_KING_HOLY_SITE_RIVER_ADJACENCY' AND Name='Amount'
+--DELETE from TraitModifiers where TraitType='TRAIT_LEADER_MONASTERIES_KING' and ModifierId='TRAIT_MONASTERIES_KING_HOLY_SITE_RIVER_ADJACENCY';
 
 -- 12/07/22: no more culture bomb on holy site
 -- 17/04/23 Revert
