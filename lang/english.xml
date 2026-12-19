@@ -711,11 +711,11 @@
 
 		<!-- = leader ability (Ludwig II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="en_US"> <!-- add icon -->
-			<Text>[ICON_DISTRICT_WONDER] Wonders (complete and incomplete) receive +1 [ICON_CULTURE] Culture for every adjacent [ICON_DISTRICT] District as adjacency bonus. All [ICON_CULTURE] Culture adjacencies provide [ICON_TOURISM] Tourism with Castles. [NEWLINE]Hansa receives major adjacency bonus from [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs.</Text>
+			<Text>[ICON_DISTRICT_WONDER] Wonders (complete and incomplete) receive +1 [ICON_CULTURE] Culture for every adjacent [ICON_DISTRICT] District as adjacency bonus. All [ICON_CULTURE] Culture adjacencies provide [ICON_TOURISM] Tourism with Castles. [NEWLINE][ICON_DISTRICT_HANSA] Hansa receives major adjacency bonus from [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs.</Text>
 		</Replace>
 		<!-- = unique district (Hansa) = -->
 		<Replace Tag="LOC_DISTRICT_HANSA_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>A District unique to Germany for industrial activity. Replaces the [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone district and cheaper to build.[NEWLINE][NEWLINE]+ 2[ICON_Production] Production bonus for each adjacent [ICON_DISTRICT_AQUEDUCT] Aqueduct, Canal, and Dam district. +1 [ICON_Production] Production bonus for each adjacent resource. +1 [ICON_Production] Production bonus for every two adjacent district tiles.</Text>
+			<Text>A District unique to Germany for industrial activity. Replaces the [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone district and cheaper to build.[NEWLINE][NEWLINE]+ 2[ICON_Production] Production bonus for each adjacent [ICON_DISTRICT_AQUEDUCT] Aqueduct, Canal, and Dam district. +1 [ICON_Production] Production bonus for each adjacent resource. +1 [ICON_Production] Production bonus for every two adjacent [ICON_DISTRICT] District tiles.</Text>
 		</Replace>
 
 
