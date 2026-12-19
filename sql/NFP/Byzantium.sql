@@ -2,10 +2,10 @@
 -- Byzantium
 --==================
 -- move combat bonus to basil
-INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
-    ('TRAIT_LEADER_BASIL', 'BYZANTIUM_COMBAT_HOLY_CITIES');
-
-DELETE FROM TraitModifiers WHERE ModifierId='BYZANTIUM_COMBAT_HOLY_CITIES' AND TraitType='TRAIT_CIVILIZATION_BYZANTIUM';
+--INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+--    ('TRAIT_LEADER_BASIL', 'BYZANTIUM_COMBAT_HOLY_CITIES');
+UPDATE TraitModifiers SET TraitType='TRAIT_LEADER_BASIL' WHERE TraitType='TRAIT_CIVILIZATION_BYZANTIUM' AND ModifierId='BYZANTIUM_COMBAT_HOLY_CITIES';
+--DELETE FROM TraitModifiers WHERE ModifierId='BYZANTIUM_COMBAT_HOLY_CITIES' AND TraitType='TRAIT_CIVILIZATION_BYZANTIUM';
 
 -- reduce combat bonus for holy cities
 UPDATE ModifierArguments SET Value='2' WHERE ModifierId='BYZANTIUM_COMBAT_HOLY_CITIES' AND Name='Amount';
