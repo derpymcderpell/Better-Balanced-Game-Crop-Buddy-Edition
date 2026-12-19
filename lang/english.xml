@@ -2773,7 +2773,7 @@
 			<Text>+1 [ICON_TRADEROUTE] Trade Route capacity. Grants a Trader unit. Foreign Trade Routes to this city provide +2 [ICON_GOLD] Gold to both cities. Must be built on the Coast, adjacent to land and a Harbor district.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_CRISTO_REDENTOR_DESCRIPTION" Language="en_US">
-			<Text>Awards 1 Relic [ICON_GreatWork_Relic]. Holy City and [ICON_GreatWork_Relic] Relic [ICON_TOURISM] Tourism is not diminished by other civilizations who have researched The Enlightenment civic. +100% [ICON_TOURISM] Tourism from Seaside Resorts across your civilization.[NEWLINE][NEWLINE]Must be built on Hills.</Text>
+			<Text>Awards 1 Relic [ICON_GreatWork_Relic]. Holy City and [ICON_GreatWork_Relic] Relic [ICON_TOURISM] Tourism is not diminished by other civilizations who have researched The Enlightenment civic. +75% [ICON_TOURISM] Tourism from Seaside Resorts across your civilization.[NEWLINE][NEWLINE]Must be built on Hills.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_EIFFEL_TOWER_DESCRIPTION" Language="en_US">
 			<Text>All tiles in your civilization gain +2 Appeal. Tourism other players receive against you is reduced by 25% versus your civilization. Must be built on flat land adjacent to the City Center.</Text>
