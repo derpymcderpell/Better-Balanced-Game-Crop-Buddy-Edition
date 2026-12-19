@@ -946,7 +946,7 @@
 		<!-- == KONGO == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_NKISI_DESCRIPTION" Language="en_US">
-			<Text>[ICON_GreatWork_Artifact] Artifacts, [ICON_GreatWork_Sculpture] Sculptures, and [ICON_GreatWork_Relic] Relics grant +2 [ICON_FOOD] Food, +2 [ICON_PRODUCTION] Production, +4 [ICON_GOLD] Gold and +2 [ICON_FAITH] Faith. Palace has slots for 5 Great Works. Receive a [ICON_GreatWork_Relic] Relic when completing each Government Plaza building.[NEWLINE][NEWLINE]Receive 50% more [ICON_GreatWriter] Great Writer, [ICON_GreatArtist] Great Artist, and [ICON_GreatMusician] Great Musician points. +100% [ICON_PRODUCTION] Production to Archaeologists.[NEWLINE][ICON_BULLET]Bias: T3 Rainforest, T5 Woods.</Text>
+			<Text>[ICON_GreatWork_Artifact] Artifacts, [ICON_GreatWork_Sculpture] Sculptures, and [ICON_GreatWork_Relic] Relics grant +2 [ICON_FOOD] Food, +2 [ICON_PRODUCTION] Production, +4 [ICON_GOLD] Gold and +2 [ICON_FAITH] Faith. Palace has slots for 5 Great Works. Receive a [ICON_GreatWork_Relic] Relic when completing each Government Plaza building.[NEWLINE][NEWLINE]Receive 50% more [ICON_GreatMerchant] Great Merchant, [ICON_GreatWriter] Great Writer, [ICON_GreatArtist] Great Artist, and [ICON_GreatMusician] Great Musician points. +100% [ICON_PRODUCTION] Production to Archaeologists.[NEWLINE][ICON_BULLET]Bias: T3 Rainforest, T5 Woods.</Text>
 		</Replace>
 		<!-- = leader ability (Mvemba a Nzinga) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RELIGIOUS_CONVERT_DESCRIPTION" Language="en_US">
@@ -957,7 +957,7 @@
 		</Row>
 		<!-- = leader ability (Nzinga Mbande) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_NZINGA_MBANDE_DESCRIPTION" Language="en_US">
-			<Text>+15% [ICON_GOLD] Gold and 15% [ICON_CULTURE] Culture in cities with a [ICON_DISTRICT_MBANZA] Mbanza (does not stack with multiples). Mbanza provides +2 adjacency to [ICON_DISTRICT_THEATER] Theater Squares and [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs. Archaeologists are 50% cheaper to purchase.[NEWLINE][NEWLINE]All civilian units ignore the Rainforest and Woods [ICON_MOVEMENT] Movement penalty.[NEWLINE][NEWLINE]Receive 50% more [ICON_GreatMerchant] Great Merchant points.</Text>
+			<Text>+15% [ICON_GOLD] Gold and 15% [ICON_CULTURE] Culture in cities with a [ICON_DISTRICT_MBANZA] Mbanza (does not stack with multiple). Mbanza provides +2 adjacency to [ICON_DISTRICT_THEATER] Theater Squares and [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs. Archaeologists are 50% cheaper to purchase.[NEWLINE][NEWLINE]All civilian units ignore the Rainforest and Woods [ICON_MOVEMENT] Movement penalty.</Text>
 		</Replace>
 		<Row Tag="BBG_LOC_MBANDE_COMMERCIAL_MBANZA" Language="en_US">
 			<Text>+{1_num} [ICON_GOLD] Gold per adjacent [ICON_DISTRICT_MBANZA] Mbanza.</Text>
