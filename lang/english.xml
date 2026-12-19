@@ -872,7 +872,7 @@
 		</Replace>
 		<!-- = leader ability (Gitarja) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_EXALTED_GODDESS_DESCRIPTION" Language="en_US">
-			<Text>Naval units can be purchased with [ICON_FAITH] Faith. Religious units pay no movement to embark or disembark.[NEWLINE][NEWLINE]After unlocking Sailing, [ICON_DISTRICT_CITY_CENTER] City Centers next to Coast and Lake tiles provide +2 [ICON_FAITH] Faith and other [ICON_DISTRICT] Districts next to Coast and Lake tiles provide +1 [ICON_FAITH] Faith, increasing to +2 [ICON_FAITH] Faith when Shipbuilding is unlocked. </Text>
+			<Text>Naval units can be purchased with [ICON_FAITH] Faith. Religious units pay no movement to embark or disembark.[NEWLINE][NEWLINE][ICON_DISTRICT_CITY_CENTER] City Centers adjacent to Coast and Lake tiles provide +2 [ICON_FAITH] Faith. After unlocking Sailing, other [ICON_DISTRICT] Specialty Districts adjacent to Coast and Lake tiles provide +1 [ICON_FAITH] Faith, increasing to +2 [ICON_FAITH] Faith when Shipbuilding is unlocked.</Text>
 		</Replace>
 		<!-- = unique improvement (Kampung) = -->
 		<Replace Tag="LOC_IMPROVEMENT_KAMPUNG_DESCRIPTION" Language="en_US">
