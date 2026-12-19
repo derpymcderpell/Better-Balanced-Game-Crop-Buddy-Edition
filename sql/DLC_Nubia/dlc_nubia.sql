@@ -98,6 +98,39 @@ INSERT OR IGNORE INTO Improvement_ValidTerrains (ImprovementType, TerrainType)
     VALUES
     ('IMPROVEMENT_PYRAMID' , 'TERRAIN_PLAINS'),
     ('IMPROVEMENT_PYRAMID' , 'TERRAIN_GRASS');
+
+-- December 19, 2026: Can built on hills at feudalism but -1 prod
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+    SELECT 'BBG_NUBIA_' || TerrainType || '_PYRAMID', 'MODIFIER_PLAYER_CITIES_ADJUST_IMPROVEMENT_VALID_TERRAIN', 'BBG_UTILS_PLAYER_HAS_CIVIC_FEUDALISM_REQSET' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_NUBIA_' || TerrainType || '_PYRAMID', 'ImprovementType', 'IMPROVEMENT_PYRAMID' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS' UNION
+    SELECT 'BBG_NUBIA_' || TerrainType || '_PYRAMID', 'TerrainType', TerrainType FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+INSERT INTO TraitModifiers (TraitType, ModifierId)
+    SELECT 'TRAIT_CIVILIZATION_TA_SETI', 'BBG_NUBIA_' || TerrainType || '_PYRAMID' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+
+INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_REQUIRES_PLOT_HAS_PYRAMID', 'REQUIREMENT_PLOT_IMPROVEMENT_TYPE_MATCHES');
+INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_REQUIRES_PLOT_HAS_PYRAMID', 'ImprovementType', 'IMPROVEMENT_PYRAMID');
+
+INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType)
+    SELECT 'BBG_REQUIRES_PLOT_HAS_' || TerrainType, 'REQUIREMENT_PLOT_TERRAIN_TYPE_MATCHES' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_REQUIRES_PLOT_HAS_' || TerrainType, 'TerrainType', TerrainType FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT 'BBG_PLOT_HAS_PYRAMID_' || TerrainType || '_REQSET', 'REQUIREMENTSET_TEST_ALL' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT 'BBG_PLOT_HAS_PYRAMID_' || TerrainType || '_REQSET', 'BBG_REQUIRES_PLOT_HAS_' || TerrainType FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS' UNION
+    SELECT 'BBG_PLOT_HAS_PYRAMID_' || TerrainType || '_REQSET', 'BBG_REQUIRES_PLOT_HAS_PYRAMID' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+	SELECT 'BBG_PYRAMID_HILL_PROD_MALUS_' || TerrainType, 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_PYRAMID_' || TerrainType || '_REQSET' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_PYRAMID_HILL_PROD_MALUS_' || TerrainType, 'Amount', -1 FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS' UNION
+    SELECT 'BBG_PYRAMID_HILL_PROD_MALUS_' || TerrainType, 'YieldType', 'YIELD_PRODUCTION' FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+INSERT INTO TraitModifiers (TraitType, ModifierId)
+	SELECT 'TRAIT_CIVILIZATION_TA_SETI', 'BBG_PYRAMID_HILL_PROD_MALUS_' || TerrainType FROM Terrains WHERE Hills=1 AND TerrainType!='TERRAIN_DESERT_HILLS';
+
 -- 05/09/2021 Pyramid moved to craftsmanship
 UPDATE Improvements SET PrereqTech=NULL, PrereqCivic='CIVIC_CRAFTSMANSHIP' WHERE ImprovementType='IMPROVEMENT_PYRAMID';
 
