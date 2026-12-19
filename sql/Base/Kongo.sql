@@ -270,7 +270,7 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
      ('TRAIT_LEADER_RELIGIOUS_CONVERT', 'BBG_MVEMBA_FAITH_BUY_NEIGHBOURHOOD_BUILDING');
 
 -- Give others trade yields from converted cities
-INSERT OR IGNORE INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+/*INSERT OR IGNORE INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
     ('BBG_MVEMBA_CITY_CONVERTED', 'REQUIREMENTSET_TEST_ALL');
 
 INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
@@ -322,7 +322,7 @@ INSERT INTO BeliefModifiers(BeliefType, ModifierId) VALUES
     ('BELIEF_FEED_THE_WORLD', 'BBG_FAITH_TO_INTERNATIONAL_TRADE_ROUTES'),
     
     ('BELIEF_RELIGIOUS_COMMUNITY', 'BBG_GOLD_TO_INTERNATIONAL_TRADE_ROUTES'),
-    ('BELIEF_RELIGIOUS_COMMUNITY', 'BBG_FAITH_TO_INTERNATIONAL_TRADE_ROUTES');
+    ('BELIEF_RELIGIOUS_COMMUNITY', 'BBG_FAITH_TO_INTERNATIONAL_TRADE_ROUTES');*/
     
 
 -- 19/12/25 Merchant point moved to Mbande
