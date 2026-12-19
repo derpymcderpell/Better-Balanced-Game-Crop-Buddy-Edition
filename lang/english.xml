@@ -248,7 +248,7 @@
 		</Replace>
 		<!-- = leader ability (Basil) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_BASIL_DESCRIPTION" Language="en_US">
-			<Text>Units receive +2 [ICON_STRENGTH] Combat Strength or [ICON_RELIGION] Religious Strength for each Holy City converted to Byzantium's Religion (including Byzantium's Holy City). Heavy and Light Cavalry units do full damage against cities following the same [ICON_RELIGION] Religion as Byzantium. Gain the Tagma unique unit when the Divine Right civic is discovered.</Text>
+			<Text>Units receive +2 [ICON_STRENGTH] Combat Strength or [ICON_RELIGION] Religious Strength for each Holy City converted to Byzantium's Religion (including Byzantium's Holy City).[NEWLINE][NEWLINE]Heavy and Light Cavalry units do full damage against Cities following the same [ICON_RELIGION] Religion as Byzantium. Gain the Tagma unique unit when the Divine Right civic is discovered.</Text>
 		</Replace>
 		<!-- = leader ability (Theodora) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="en_US">
