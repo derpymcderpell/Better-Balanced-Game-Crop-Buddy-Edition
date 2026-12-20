@@ -54,4 +54,4 @@ INSERT INTO TraitModifiers(TraitType, ModifierId)
 	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
 -- December 2, 2026: Removed negative loyalty from plantations
-DELETE FROM ImprovementModifiers WHERE ModifierId='PLANTATION_NEGATIVE_LOYALTY'
+DELETE FROM ImprovementModifiers WHERE ModifierId='PLANTATION_NEGATIVE_LOYALTY';
