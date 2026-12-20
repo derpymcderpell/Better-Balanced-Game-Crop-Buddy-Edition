@@ -1,7 +1,8 @@
 
 -- 04/07/24 England rework, remove the prod bonus on strategics
 -- 07/08/26 rework, revert prod
-UPDATE ModifierArguments SET Value='0' WHERE ModifierId='VICTORIA_STRATEGIC_RESOURCE' AND Name='Amount';
+--UPDATE ModifierArguments SET Value='0' WHERE ModifierId='VICTORIA_STRATEGIC_RESOURCE' AND Name='Amount';
+DELETE FROM TraitModifiers WHERE ModifierId='VICTORIA_STRATEGIC_RESOURCE';
 -- -- 15/06/23 bonus production only working on improved resources
 --UPDATE Modifiers SET SubjectRequirementSetId='PLOT_HAS_STRATEGIC_IMPROVED_REQUIREMENTS' WHERE ModifierId='VICTORIA_STRATEGIC_RESOURCE';
 
