@@ -52,7 +52,7 @@ INSERT INTO ModifierArguments(ModifierId, Name, Value) VALUES
 INSERT INTO ImprovementModifiers(ImprovementType, ModifierID) VALUES
     ('IMPROVEMENT_LUMBER_MILL', 'BBG_LUMBER_MILL_PROD_FLAT_TILE');
 
--- Camp +1 food if on flat tile
+-- Camp +2 gold if on flat tile
 INSERT OR IGNORE INTO Requirements (RequirementId, RequirementType) VALUES
     ('BBG_TILE_IS_GRASS', 'REQUIREMENT_PLOT_TERRAIN_TYPE_MATCHES'),
     ('BBG_TILE_IS_PLAINS', 'REQUIREMENT_PLOT_TERRAIN_TYPE_MATCHES');
@@ -76,6 +76,23 @@ INSERT OR IGNORE INTO ModifierArguments(ModifierId, Name, Value) VALUES
 INSERT OR IGNORE INTO ImprovementModifiers(ImprovementType, ModifierID) VALUES
     ('IMPROVEMENT_CAMP', 'BBG_CAMP_FOOD_FLAT_GRASSLANDS_TILE'),
 	('IMPROVEMENT_CAMP', 'BBG_CAMP_FOOD_FLAT_PLAINS_TILE');
+
+-- 10/12/26 Quarries on flat tiles get +1 production
+INSERT INTO Requirements (RequirementId, RequirementType, Inverse) VALUES
+    ('BBG_PLOT_IS_NOT_HILLS_REQUIREMENT', 'REQUIREMENT_PLOT_IS_HILLS', 1);
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_PLOT_HAS_FLAT_QUARRY_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_PLOT_HAS_FLAT_QUARRY_REQSET', 'REQUIRES_PLOT_HAS_QUARRY'),
+    ('BBG_PLOT_HAS_FLAT_QUARRY_REQSET', 'BBG_PLOT_IS_NOT_HILLS_REQUIREMENT');
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_FLAT_QUARRY_PRODUCTION', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_FLAT_QUARRY_REQSET');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_FLAT_QUARRY_PRODUCTION', 'YieldType', 'YIELD_PRODUCTION'),
+    ('BBG_FLAT_QUARRY_PRODUCTION', 'Amount', '1');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+    ('TRAIT_LEADER_MAJOR_CIV', 'BBG_FLAT_QUARRY_PRODUCTION'),
+    ('MINOR_CIV_DEFAULT_TRAIT', 'BBG_FLAT_QUARRY_PRODUCTION');
 
 -- 05/10/22 railroad from 1 coal 1 iron to 2 irons
 -- 16/04/23 from 2 irons to 1
