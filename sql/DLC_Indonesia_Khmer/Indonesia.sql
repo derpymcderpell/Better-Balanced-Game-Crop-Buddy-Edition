@@ -16,12 +16,16 @@ INSERT INTO Improvement_YieldChanges(ImprovementType, YieldType, YieldChange) VA
 INSERT INTO Improvement_Adjacencies(ImprovementType, YieldChangeId) VALUES
     ('IMPROVEMENT_KAMPUNG', 'BBG_KampungFaithFishing');
 
-INSERT INTO Adjacency_YieldChanges(ID, Description, YieldType, YieldChange, TilesRequired, AdjacentImprovement) VALUES
-    ('BBG_KampungCultureFishing', 'Placeholder', 'YIELD_CULTURE', 1, 1, 'IMPROVEMENT_FISHING_BOATS');
+INSERT INTO Adjacency_YieldChanges(ID, Description, YieldType, YieldChange, TilesRequired, AdjacentImprovement, AdjacentFeature) VALUES
+    ('BBG_KampungCultureFishing', 'Placeholder', 'YIELD_CULTURE', 1, 1, 'IMPROVEMENT_FISHING_BOATS', NULL),
+    ('BBG_KampungScienceReef', 'Placeholder', 'YIELD_SCIENCE', 1, 1, NULL, 'FEATURE_REEF'),
+    ('BBG_FishingScienceReef', 'Placeholder', 'YIELD_SCIENCE', 1, 1, NULL, 'FEATURE_REEF');
 INSERT INTO Improvement_YieldChanges(ImprovementType, YieldType, YieldChange) VALUES
     ('IMPROVEMENT_KAMPUNG', 'YIELD_CULTURE', 0);
 INSERT INTO Improvement_Adjacencies(ImprovementType, YieldChangeId) VALUES
-    ('IMPROVEMENT_KAMPUNG', 'BBG_KampungCultureFishing');
+    ('IMPROVEMENT_KAMPUNG', 'BBG_KampungCultureFishing'),
+    ('IMPROVEMENT_KAMPUNG', 'BBG_KampungScienceReef'),
+    ('IMPROVEMENT_FISHING_BOATS', 'BBG_FishingScienceReef');
 
 -- 29/03/25 Faith on districts works on all specialty district and city center
 -- 20/06/25 +1 base doubled when Shipbuilding is unlocked (city center always give 2)
