@@ -358,6 +358,9 @@ DELETE FROM TechnologyPrereqs WHERE Technology='TECH_GUIDANCE_SYSTEMS' AND Prere
 INSERT INTO TechnologyPrereqs (Technology, PrereqTech) VALUES
     ('TECH_COMPOSITES', 'TECH_NUCLEAR_FISSION'),
     ('TECH_GUIDANCE_SYSTEMS', 'TECH_NUCLEAR_FISSION');
+-- 10/12/26 Rocket Artillery (Guidance Systems) also requires Synthetic Materials
+INSERT INTO TechnologyPrereqs (Technology, PrereqTech) VALUES
+    ('TECH_GUIDANCE_SYSTEMS', 'TECH_SYNTHETIC_MATERIALS');
 
 -- 19/07/26 test for naval
 INSERT INTO TechnologyPrereqs (Technology, PrereqTech) VALUES
