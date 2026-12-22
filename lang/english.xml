@@ -1353,7 +1353,7 @@
 		</Replace> -->
 		<!-- = leader ability (Dido) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FOUNDER_CARTHAGE_DESCRIPTION" Language="en_US">
-			<Text>Settlers gain +2 [ICON_MOVEMENT] Movement and +2 Sight while embarked. Settlers ignore additional [ICON_MOVEMENT] Movement costs from embarking and disembarking.[NEWLINE]+1 [ICON_TRADEROUTE] Trade Route capacity for each Government Plaza building. +50% [ICON_PRODUCTION] Production toward [ICON_DISTRICT] Districts in the city with the Government Plaza.</Text>
+			<Text>Unlocks the unique Move Capital project in any City she has founded with a [ICON_DISTRICT_HARBOR] Cothon.[NEWLINE][NEWLINE]Settlers gain +2 [ICON_MOVEMENT] Movement and +2 Sight while embarked. Settlers ignore additional [ICON_MOVEMENT] Movement costs from embarking and disembarking.[NEWLINE][NEWLINE]+1 [ICON_TRADEROUTE] Trade Route capacity for each Government Plaza building. +50% [ICON_PRODUCTION] Production toward [ICON_DISTRICT] Districts in the city with the Government Plaza.</Text>
 		</Replace>
         <!-- = leader ability (Ahiram) (BBG Expanded) = -->
         <Replace Tag="LOC_TRAIT_LEADER_LIME_PHOE_AHIRAM_MERCHANT_PRINCES_DESCRIPTION" Language="en_US">
