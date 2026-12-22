@@ -308,12 +308,20 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS');
 
--- 20% prod to districts adj to EC
+-- 25% prod to districts adj to EC
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+	('BBG_REQUIRES_ADJACENT_ENTERTAINMENT_COMPLEX', 'REQUIREMENT_PLOT_ADJACENT_DISTRICT_TYPE_MATCHES');
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+	('BBG_REQUIRES_ADJACENT_ENTERTAINMENT_COMPLEX', 'DistrictType', 'DISTRICT_ENTERTAINMENT_COMPLEX');
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_REQUIRES_ADJACENT_ENTERTAINMENT_COMPLEX_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_REQUIRES_ADJACENT_ENTERTAINMENT_COMPLEX_REQSET', 'BBG_REQUIRES_ADJACENT_ENTERTAINMENT_COMPLEX');
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
-    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', '' FROM Districts;
+    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', 'BBG_REQUIRES_ADJACENT_ENTERTAINMENT_COMPLEX_REQSET' FROM Districts;
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'DistrictType', 'DISTRICT_ENTERTAINMENT_COMPLEX' FROM Districts UNION
-    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'Amount', 50 FROM Districts;
+    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'Amount', 25 FROM Districts;
 INSERT INTO TraitModifiers (TraitType, ModifierId)
     SELECT 'TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType FROM Districts;
 
@@ -372,6 +380,26 @@ INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
 
 UPDATE Buildings SET Housing=2 WHERE BuildingType='BUILDING_MER_COFFEE_HOUSE';
 UPDATE Building_GreatWorks SET NumSlots=2, ThemingUniquePerson=0 WHERE BuildingType='BUILDING_MER_COFFEE_HOUSE';
+
+-- gov title from EC buildings
+INSERT INTO Modifiers(ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId)
+    SELECT 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType, 'MODIFIER_ALL_PLAYERS_ADJUST_GOVERNOR_POINTS', 1, 1, 'BBG_BUILDING_IS_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+INSERT INTO ModifierArguments(ModifierId, Name, Value)
+    SELECT 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType, 'Delta', '1') FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+INSERT INTO RequirementSets(RequirementSetId, RequirementSetType)
+	SELECT 'BBG_BUILDING_IS_' || BuildingType, 'REQUIREMENTSET_TEST_ANY' FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+INSERT INTO RequirementSetRequirements(RequirementSetId, RequirementId)
+	SELECT 'BBG_BUILDING_IS_' || BuildingType, 'BBG_BUILDING_IS_' || BuildingType || '_REQUIREMENT' FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+INSERT INTO Requirements(RequirementId, RequirementType)
+	SELECT 'BBG_BUILDING_IS_' || BuildingType || '_REQUIREMENT', 'REQUIREMENT_PLAYER_HAS_BUILDING' FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+INSERT INTO RequirementArguments(RequirementId, Name, Value)
+	SELECT 'BBG_BUILDING_IS_' || BuildingType || '_REQUIREMENT', 'BuildingType', BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+INSERT INTO TraitModifiers(TraitType, ModifierId)
+    SELECT 'TRAIT_LEADER_MER_THERESIAN_REFORM', 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType) FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+
+-- gov title for each musician used (once per musician)
+INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType) VALUES
+	SELECT GreatPersonIndividualType, 'GREATPERSON_GOVERNOR_POINTS', 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE' FROM GreatPersonIndividuals WHERE GreatPersonClassType='GREAT_PERSON_CLASS_MUSICIAN';
 
 -- add river and lake names
 INSERT INTO Types(Type, Kind) VALUES
