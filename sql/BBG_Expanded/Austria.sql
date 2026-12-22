@@ -328,7 +328,7 @@ INSERT INTO TraitModifiers (TraitType, ModifierId)
 -- +1 musician point at civil service for TS in city with EC; for CH, at urbanization
 INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
     ('BBG_CITY_HAS_TS_AND_EC_WITH_CIVIL_SERVICE', 'REQUIREMENTS_TEST_ALL'),
-    ('BBG_CITY_HAS_CH_AND_EC_WITH_CIVIL_SERVICE', 'REQUIREMENTS_TEST_ALL');
+    ('BBG_CITY_HAS_CH_AND_EC_WITH_URBANIZATION', 'REQUIREMENTS_TEST_ALL');
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
     ('BBG_CITY_HAS_TS_AND_EC_WITH_CIVIL_SERVICE', 'BBG_CITY_HAS_DISTRICT_THEATER_REQUIREMENT'),
     ('BBG_CITY_HAS_TS_AND_EC_WITH_CIVIL_SERVICE', 'BBG_CITY_HAS_DISTRICT_ENTERTAINMENT_COMPLEX_REQUIREMENT'),
@@ -385,7 +385,7 @@ UPDATE Building_GreatWorks SET NumSlots=2, ThemingUniquePerson=0 WHERE BuildingT
 INSERT INTO Modifiers(ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId)
     SELECT 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType, 'MODIFIER_ALL_PLAYERS_ADJUST_GOVERNOR_POINTS', 1, 1, 'BBG_BUILDING_IS_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
 INSERT INTO ModifierArguments(ModifierId, Name, Value)
-    SELECT 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType, 'Delta', '1') FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+    SELECT 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType, 'Delta', '1' FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
 INSERT INTO RequirementSets(RequirementSetId, RequirementSetType)
 	SELECT 'BBG_BUILDING_IS_' || BuildingType, 'REQUIREMENTSET_TEST_ANY' FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
 INSERT INTO RequirementSetRequirements(RequirementSetId, RequirementId)
