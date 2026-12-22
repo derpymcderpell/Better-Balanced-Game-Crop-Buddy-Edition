@@ -367,6 +367,10 @@ INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId)
     SELECT TraitType, 'BBG_AUSTRIA_CH_EC_ADJ' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_MER_AUSTRIA';
 
 -- coffee house gives pop and housing and one less slot
+INSERT OR IGNORE INTO DynamicModifiers (ModifierType, CollectionType, EffectType)
+	VALUES ('MODIFIER_SINGLE_CITY_ADD_POPULATION', 'COLLECTION_OWNER', 'EFFECT_ADJUST_CITY_POPULATION');
+INSERT OR IGNORE INTO Types (Type, Kind)
+	VALUES ('MODIFIER_SINGLE_CITY_ADD_POPULATION', 'KIND_MODIFIER');
 INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent)
 	VALUES ('COFFEE_HOUSE_POPULATION', 'MODIFIER_SINGLE_CITY_ADD_POPULATION', '1', '1');
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
