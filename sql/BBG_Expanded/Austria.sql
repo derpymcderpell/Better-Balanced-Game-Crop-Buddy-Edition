@@ -398,7 +398,7 @@ INSERT INTO TraitModifiers(TraitType, ModifierId)
     SELECT 'TRAIT_LEADER_MER_THERESIAN_REFORM', 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
 
 -- gov title for each musician used (once per musician)
-INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType) VALUES
+INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType)
 	SELECT GreatPersonIndividualType, 'GREATPERSON_GOVERNOR_POINTS', 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE' FROM GreatPersonIndividuals WHERE GreatPersonClassType='GREAT_PERSON_CLASS_MUSICIAN';
 
 -- add river and lake names
