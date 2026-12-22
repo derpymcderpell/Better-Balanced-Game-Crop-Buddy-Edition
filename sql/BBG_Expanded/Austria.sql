@@ -316,8 +316,8 @@ INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', 'BBG_REQUIRES_ADJACENT_ENTERTAINMENT_COMPLEX_REQSET' FROM Districts;
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'DistrictType', 'DISTRICT_ENTERTAINMENT_COMPLEX' FROM Districts UNION
-    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'Amount', 25 FROM Districts;
+    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'DistrictType', DistrictType FROM Districts UNION
+    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'Amount', '25' FROM Districts;
 INSERT INTO TraitModifiers (TraitType, ModifierId)
     SELECT 'TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType FROM Districts;
 
