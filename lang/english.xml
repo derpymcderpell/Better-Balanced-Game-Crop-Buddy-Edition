@@ -4778,7 +4778,7 @@
 			<Text>European Capital of Music</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="en_US">
-			<Text>+50% [ICON_PRODUCTION] towards [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes and their Buildings. Completed [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes trigger a culture bomb and grant 25% [ICON_PRODUCTION] Production towards adjacent [ICON_DISTRICT] Districts.[NEWLINE][NEWLINE][ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes grant an additional +1 [ICON_CULTURE] Culture to [ICON_DISTRICT_THEATER] Theatre Squares and [ICON_GOLD] Gold to [ICON_COMMERCIAL_HUB] Commercial Hubs. Cities with an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex grant +1 [ICON_GreatMusician] Great Musician point per turn for having a [ICON_DISTRICT_THEATER] Theatre Square and Civil Service as well as a [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub and Urbanization.[NEWLINE][NEWLINE]Specialty districts provide +1 [ICON_Housing] Housing when a District of that type already exists in the [ICON_Capital] Capital.[NEWLINE][NEWLINE]One extra Diplomatic policy slot in any [ICON_GOVERNMENT] Government with Political Philosophy</Text>
+			<Text>+50% [ICON_PRODUCTION] towards [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes and their Buildings. Completed [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes trigger a culture bomb and grant 25% [ICON_PRODUCTION] Production towards adjacent [ICON_DISTRICT] Districts.[NEWLINE][NEWLINE][ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes grant an additional +1 [ICON_CULTURE] Culture to [ICON_DISTRICT_THEATER] Theatre Squares and [ICON_GOLD] Gold to [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs. Cities with an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex grant +1 [ICON_GreatMusician] Great Musician point per turn for having a [ICON_DISTRICT_THEATER] Theatre Square and Civil Service as well as a [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub and Urbanization.[NEWLINE][NEWLINE][ICON_DISTRICT] Specialty Districts provide +1 [ICON_Housing] Housing when a District of that type already exists in the [ICON_Capital] Capital.[NEWLINE][NEWLINE]One extra Diplomatic policy slot in any [ICON_GOVERNMENT] Government with Political Philosophy</Text>
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MER_CROWNLANDS_DESCRIPTION" Language="en_US">
@@ -4789,6 +4789,10 @@
 			<Text>Austrian unique industrial era unit replace Ranger. Higher [ICON_Ranged] Ranged Strength. +5 [ICON_Strength] Strength within 3 tiles of the borders of friendly territory. Exerts Zone-of-Control.</Text>
 		</Replace>
 
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BUILDING_MER_COFFEE_HOUSE_DESCRIPTION" Language="en_US">
+			<Text>Austrian unique Building that replaces the Zoo. Cheaper to build (290 [ICON_PRODUCTION] Production instead of 360 [ICON_PRODUCTION] Production) and available earlier at the Enlightenment.[NEWLINE][NEWLINE]Grants +1 [ICON_CITIZEN] Population and +2 [ICON_HOUSING] Housing when completed. [ICON_DISTRICT] Districts in this city yield +1  Science and +1  Culture. +2  Amenity to each City within 6 tiles of this [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex.[NEWLINE][NEWLINE]Has 2 slots for Great Works of any type.</Text>
+		</Row>
+		
 		<Row Tag="LOC_BUILDING_MER_COFFEE_HOUSE_DESCRIPTION" Language="en_US">
 			<Text>Austrian unique Building that replaces the Zoo. Cheaper to build (290 [ICON_PRODUCTION] Production instead of 360 [ICON_PRODUCTION] Production) and available earlier at the Enlightenment.[NEWLINE][NEWLINE]Grants +1 [ICON_CITIZEN] Population and +2 [ICON_HOUSING] Housing when completed. [ICON_DISTRICT] Districts in this city yield +1  Science and +1  Culture. +2  Amenity to each City within 6 tiles of this [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex.[NEWLINE][NEWLINE]Has 2 slots for Great Works of any type.</Text>
 		</Row>
