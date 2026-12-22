@@ -323,8 +323,8 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value)
 INSERT INTO TraitModifiers (TraitType, ModifierId)
     SELECT 'TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType FROM Districts;
 
--- +1 musician point at civil service for TS in city with EC; for CH, at urbanization
-INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+-- +1 musician point TS and CH in cities with coffee house
+/*INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
     ('BBG_CITY_HAS_TS_AND_EC', 'REQUIREMENTS_TEST_ALL'),
     ('BBG_CITY_HAS_CH_AND_EC', 'REQUIREMENTS_TEST_ALL');
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
@@ -349,7 +349,19 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_AUSTRIA_MUSICIAN_CS_MODIFIER', 'Amount', 1);
 INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_MUSICIAN_TS_GIVER'),
-    ('TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_MUSICIAN_CS_GIVER');
+    ('TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_MUSICIAN_CS_GIVER');*/
+
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_AUSTRIA_MUSICIAN_FROM_THEATRE', 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 'BBG_CITY_HAS_DISTRICT_THEATER'),
+    ('BBG_AUSTRIA_MUSICIAN_FROM_COMMERCIAL', 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 'BBG_CITY_HAS_DISTRICT_COMMERCIAL_HUB');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_AUSTRIA_MUSICIAN_FROM_THEATRE', 'GreatPersonClassType', 'GREAT_PERSON_CLASS_WRITER'),
+    ('BBG_AUSTRIA_MUSICIAN_FROM_THEATRE', 'Amount', 1),
+    ('BBG_AUSTRIA_MUSICIAN_FROM_COMMERCIAL', 'GreatPersonClassType', 'GREAT_PERSON_CLASS_WRITER'),
+    ('BBG_AUSTRIA_MUSICIAN_FROM_COMMERCIAL', 'Amount', 1);
+INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
+    ('BUILDING_MER_COFFEE_HOUSE', 'BBG_AUSTRIA_MUSICIAN_FROM_THEATRE'),
+    ('BUILDING_MER_COFFEE_HOUSE', 'BBG_AUSTRIA_MUSICIAN_FROM_COMMERCIAL');
 
 -- theatre and comm hub adj from EC
 INSERT INTO Adjacency_YieldChanges(ID, Description, YieldType, YieldChange, AdjacentDistrict) VALUES
