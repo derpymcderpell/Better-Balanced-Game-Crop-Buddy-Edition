@@ -28,15 +28,17 @@ INSERT INTO TypeTags (Type, Tag) VALUES
 -- 31/07/25 Delete project because bug
 --DELETE FROM Projects WHERE ProjectType='PROJECT_COTHON_CAPITAL_MOVE';
 
+-- December 22, 2026: Attempt to fix project
 DELETE FROM TraitModifiers WHERE ModifierId='DISTRICT_COMPLETE_MOVE_CAPITAL';
 
--- December 22, 2026: Attempt to fix project
-/*INSERT INTO Modifiers(ModifierId, ModifierType) VALUES
+UPDATE Projects SET UnlocksFromEffect=1 WHERE ProjectType='PROJECT_COTHON_CAPITAL_MOVE';
+
+INSERT INTO Modifiers(ModifierId, ModifierType) VALUES
     ('BBG_DIDO_ALLOW_PROJECT', 'MODIFIER_PLAYER_ALLOW_PROJECT_CATHERINE');
 INSERT INTO ModifierArguments(ModifierId, Name, Value) VALUES
     ('BBG_DIDO_ALLOW_PROJECT', 'ProjectType', 'PROJECT_COTHON_CAPITAL_MOVE');
 INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
-    ('TRAIT_LEADER_FOUNDER_CARTHAGE', 'BBG_DIDO_ALLOW_PROJECT');*/
+    ('TRAIT_LEADER_FOUNDER_CARTHAGE', 'BBG_DIDO_ALLOW_PROJECT');
 
 -- 19/08/25 Move Settler speed from Phoenicia to Dido
 UPDATE TraitModifiers SET TraitType='TRAIT_LEADER_FOUNDER_CARTHAGE' WHERE ModifierId='TRAIT_MEDITERRANEAN_COLONIES_GRANT_SETTLERS_ABILITY';
