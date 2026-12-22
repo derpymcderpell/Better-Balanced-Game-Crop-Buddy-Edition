@@ -65,9 +65,9 @@ UPDATE GreatPersonIndividuals SET ActionRequiresNonHostileTerritory=0 WHERE Grea
 --23/08/22 Sinan give 1 housing and 1 amenity on city center (2 charges) instead of culture bomb on industrial zone
 DELETE FROM GreatPersonIndividualActionModifiers WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_MIMAR_SINAN';
 
-INSERT INTO DynamicModifiers (ModifierType, CollectionType, EffectType)
+INSERT OR IGNORE INTO DynamicModifiers (ModifierType, CollectionType, EffectType)
 	VALUES ('MODIFIER_SINGLE_CITY_ADD_POPULATION', 'COLLECTION_OWNER', 'EFFECT_ADJUST_CITY_POPULATION');
-INSERT INTO Types (Type, Kind)
+INSERT OR IGNORE INTO Types (Type, Kind)
 	VALUES ('MODIFIER_SINGLE_CITY_ADD_POPULATION', 'KIND_MODIFIER');
 INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent)
 	VALUES ('GREATPERSON_CITY_POPULATION', 'MODIFIER_SINGLE_CITY_ADD_POPULATION', '1', '1');
