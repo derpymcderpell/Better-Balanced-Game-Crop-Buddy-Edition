@@ -4790,7 +4790,11 @@
 		</Replace>
 		
 		<Replace Tag="LOC_BUILDING_MER_COFFEE_HOUSE_DESCRIPTION" Language="en_US">
-			<Text>Austrian unique Building that replaces the Zoo. Cheaper to build (290 [ICON_PRODUCTION] Production instead of 360 [ICON_PRODUCTION] Production) and available earlier at the Enlightenment.[NEWLINE][NEWLINE]Grants +1 [ICON_CITIZEN] Population and +2 [ICON_HOUSING] Housing when completed. [ICON_DISTRICT] Districts in this city yield +1  Science and +1  Culture. +2  Amenity to each City within 6 tiles of this [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex.[NEWLINE][NEWLINE]Has 2 slots for Great Works of any type.</Text>
+			<Text>Austrian unique Building that replaces the Zoo. Cheaper to build (290 [ICON_PRODUCTION] Production instead of 360 [ICON_PRODUCTION] Production) and available earlier at the Enlightenment.[NEWLINE][NEWLINE]Grants +1 [ICON_CITIZEN] Population and +2 [ICON_HOUSING] Housing when completed. [ICON_DISTRICT] Districts in this city yield +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture. +2 [ICON_AMENITY] Amenities to each City within 6 tiles of this [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex.[NEWLINE][NEWLINE]Has 2 slots for Great Works of any type.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_BUILDING_MER_COFFEE_HOUSE_DESCRIPTION" Language="en_US">
+			<Text>Austrian unique Building that replaces the Zoo. Cheaper to build (290 [ICON_PRODUCTION] Production instead of 360 [ICON_PRODUCTION] Production) and available earlier at the Enlightenment.[NEWLINE][NEWLINE]Grants +1 [ICON_CITIZEN] Population and +2 [ICON_HOUSING] Housing when completed. [ICON_DISTRICT] Districts in this city yield +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture. +2 [ICON_AMENITY] Amenities to each City within 6 tiles of this [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex.[NEWLINE][NEWLINE]Has 2 slots for Great Works of any type.</Text>
 		</Replace>
 
 		<Row Tag="LOC_GREAT_PERSON_CLASS_AUSTRIAN_DIPLOMAT_NAME" Language="en_US">
