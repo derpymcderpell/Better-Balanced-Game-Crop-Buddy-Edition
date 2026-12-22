@@ -312,7 +312,7 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', '' FROM Districts;
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'DistrictType', 'DISTRICT_ENTERTAINMENT_COMPLEX' FROM Districts,
+    SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'DistrictType', 'DISTRICT_ENTERTAINMENT_COMPLEX' FROM Districts UNION
     SELECT 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType, 'Amount', 50 FROM Districts;
 INSERT INTO TraitModifiers (TraitType, ModifierId)
     SELECT 'TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_FASTER_ENTERTAINMENTS_' || DistrictType FROM Districts;
@@ -338,14 +338,14 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_AUSTRIA_MUSICIAN_TS_GIVER', 'ModifierId', 'BBG_AUSTRIA_MUSICIAN_TS_MODIFIER'),
     ('BBG_AUSTRIA_MUSICIAN_TS_MODIFIER', 'GreatPersonClassType', 'GREAT_PERSON_CLASS_MUSICIAN'),
-    ('BBG_AUSTRIA_MUSICIAN_TS_MODIFIER', 'Amount', 1);
+    ('BBG_AUSTRIA_MUSICIAN_TS_MODIFIER', 'Amount', 1),
 
     ('BBG_AUSTRIA_MUSICIAN_CS_GIVER', 'ModifierId', 'BBG_AUSTRIA_MUSICIAN_TS_MODIFIER'),
     ('BBG_AUSTRIA_MUSICIAN_CS_MODIFIER', 'GreatPersonClassType', 'GREAT_PERSON_CLASS_MUSICIAN'),
     ('BBG_AUSTRIA_MUSICIAN_CS_MODIFIER', 'Amount', 1);
 INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_MUSICIAN_TS_GIVER'),
-    ('TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_MUSICIAN_CS_GIVER'),
+    ('TRAIT_CIVILIZATION_MER_CROWNLANDS', 'BBG_AUSTRIA_MUSICIAN_CS_GIVER');
 
 -- theatre and comm hub adj from EC
 INSERT INTO Adjacency_YieldChanges(ID, Description, YieldType, YieldChange, AdjacentDistrict) VALUES
@@ -356,7 +356,7 @@ INSERT INTO District_Adjacencies(DistrictType, YieldChangeId) VALUES
     ('DISTRICT_COMMERCIAL_HUB', 'BBG_AUSTRIA_CH_EC_ADJ');
 INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId)
     SELECT TraitType, 'BBG_AUSTRIA_THEATRE_EC_ADJ' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_MER_AUSTRIA' UNION
-    SELECT TraitType, 'BBG_AUSTRIA_CH_EC_ADJ' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_MER_AUSTRIA' UNION
+    SELECT TraitType, 'BBG_AUSTRIA_CH_EC_ADJ' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_MER_AUSTRIA';
 
 -- coffee house gives pop and housing and one less slot
 INSERT INTO DynamicModifiers (ModifierType, CollectionType, EffectType)
