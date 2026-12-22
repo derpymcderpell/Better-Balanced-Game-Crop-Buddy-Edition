@@ -395,7 +395,7 @@ INSERT INTO Requirements(RequirementId, RequirementType)
 INSERT INTO RequirementArguments(RequirementId, Name, Value)
 	SELECT 'BBG_BUILDING_IS_' || BuildingType || '_REQUIREMENT', 'BuildingType', BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
 INSERT INTO TraitModifiers(TraitType, ModifierId)
-    SELECT 'TRAIT_LEADER_MER_THERESIAN_REFORM', 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType) FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
+    SELECT 'TRAIT_LEADER_MER_THERESIAN_REFORM', 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
 
 -- gov title for each musician used (once per musician)
 INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType) VALUES
