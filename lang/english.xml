@@ -4793,7 +4793,7 @@
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="en_US">
-			<Text>Receive a Great Diplomat for completing a Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time or activating a new [ICON_GreatMusician] Great Musician for the first time.[NEWLINE][NEWLINE]Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +4% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
+			<Text>Receive a Great Diplomat for completing a Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time. Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +4% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
 		</Replace>
 
 		<Replace Tag="LOC_UNIT_MER_GRENZER_DESCRIPTION" Language="en_US">
