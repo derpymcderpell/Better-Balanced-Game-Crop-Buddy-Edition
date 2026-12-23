@@ -415,7 +415,7 @@ INSERT INTO TraitModifiers(TraitType, ModifierId)
 
 -- gov title for each musician used (once per musician)
 INSERT INTO Modifiers(ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId)
-	SELECT 'BBG_AUSTRIA_MUSICIAN_GOVERNOR_POINTS_' || GreatPersonIndividualType, 'MODIFIER_ALL_PLAYERS_ADJUST_GOVERNOR_POINTS', 1, 1, 'BBG_PLAYER_IS_LEADER_MER_MARIA_THERESA_REQSET' FROM GreatPersonIndividuals WHERE GreatPersonClassType='GREAT_PERSON_CLASS_MUSICIAN';
+	SELECT 'BBG_AUSTRIA_MUSICIAN_GOVERNOR_POINTS_' || GreatPersonIndividualType, 'MODIFIER_PLAYER_ADJUST_GOVERNOR_POINTS', 1, 1, 'BBG_PLAYER_IS_LEADER_MER_MARIA_THERESA_REQSET' FROM GreatPersonIndividuals WHERE GreatPersonClassType='GREAT_PERSON_CLASS_MUSICIAN';
 INSERT INTO ModifierArguments(ModifierId, Name, Value)
 	SELECT 'BBG_AUSTRIA_MUSICIAN_GOVERNOR_POINTS_' || GreatPersonIndividualType, 'Delta', '1' FROM GreatPersonIndividuals WHERE GreatPersonClassType='GREAT_PERSON_CLASS_MUSICIAN';
 INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType)
