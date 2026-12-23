@@ -414,7 +414,7 @@ INSERT INTO TraitModifiers(TraitType, ModifierId)
     SELECT 'TRAIT_LEADER_MER_THERESIAN_REFORM', 'BBG_AUSTRIA_GOV_POINTS_FROM_' || BuildingType FROM Buildings WHERE PrereqDistrict='DISTRICT_ENTERTAINMENT_COMPLEX';
 
 -- gov title for each musician used (once per musician)
-INSERT INTO Modifiers(ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId)
+INSERT INTO Modifiers(ModifierId, ModifierType, RunOnce, Permanent, OwnerRequirementSetId)
 	SELECT 'BBG_AUSTRIA_MUSICIAN_GOVERNOR_POINTS_' || GreatPersonIndividualType, 'MODIFIER_PLAYER_ADJUST_GOVERNOR_POINTS', 1, 1, 'BBG_PLAYER_IS_LEADER_MER_MARIA_THERESA_REQSET' FROM GreatPersonIndividuals WHERE GreatPersonClassType='GREAT_PERSON_CLASS_MUSICIAN';
 INSERT INTO ModifierArguments(ModifierId, Name, Value)
 	SELECT 'BBG_AUSTRIA_MUSICIAN_GOVERNOR_POINTS_' || GreatPersonIndividualType, 'Delta', '1' FROM GreatPersonIndividuals WHERE GreatPersonClassType='GREAT_PERSON_CLASS_MUSICIAN';
