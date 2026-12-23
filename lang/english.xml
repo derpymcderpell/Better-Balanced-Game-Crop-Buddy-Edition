@@ -4177,7 +4177,18 @@
 
 		<!-- == Generals == -->
 
-		
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME" Language="en_US">
+			<Text>Subötai</Text>
+		</Replace>
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN_NAME" Language="en_US">
+			<Text>Albrecht von Wallenstein</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE" Language="en_US">
+			<Text>This [ICON_DISTRICT_ENCAMPMENT] Encampment and its Buildings generate +100% [ICON_GreatGeneral] Great General points.</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE" Language="en_US">
+			<Text>Instantly builds a Barracks (if the city has no Stable) and an Armory in this district. Armories provide +1 [ICON_Production] Production.</Text>
+		</Replace>
 		<Replace Tag="LOC_GREATPERSON_COMBAT_STRENGTH_AOE_MODERN_LAND" Language="en_US">
 			<Text>+5 [ICON_Strength] Combat Strength and +1 [ICON_Movement] Movement to Modern, Atomic and Information era land units within 2 tiles.</Text>
 		</Replace>
