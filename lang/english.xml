@@ -4786,14 +4786,14 @@
 		<!-- === BBG EXP 2 === TODO : better translate -->
 		<!-- AUSTRIA -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MER_CROWNLANDS_NAME" Language="en_US">
-			<Text>European Capital of Music</Text>
+			<Text>Musical Capital of Europe</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MER_CROWNLANDS_DESCRIPTION" Language="en_US">
 			<Text>+50% [ICON_PRODUCTION] towards [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes and their Buildings. Completed [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes trigger a culture bomb.[NEWLINE][NEWLINE][ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes grant an additional +1 [ICON_CULTURE] Culture to [ICON_DISTRICT_THEATER] Theatre Squares and [ICON_GOLD] Gold to [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs.[NEWLINE][NEWLINE][ICON_DISTRICT] Specialty Districts provide +1 [ICON_Housing] Housing when a [ICON_DISTRICT] District of that type already exists in the [ICON_Capital] Capital.[NEWLINE][NEWLINE]One extra Diplomatic policy slot in any [ICON_GOVERNMENT] Government with Political Philosophy</Text>
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="en_US">
-			<Text>Receive a Great Diplomat for completing a Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a [ICON_GOVERNOR] Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time. Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +4% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
+			<Text>Receive a Great Diplomat for completing a Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a [ICON_GOVERNOR] Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time. [ICON_GOVERNOR] Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +4% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
 		</Replace>
 
 		<Replace Tag="LOC_UNIT_MER_GRENZER_DESCRIPTION" Language="en_US">
