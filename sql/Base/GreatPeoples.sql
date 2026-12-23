@@ -219,7 +219,7 @@ INSERT INTO GreatPersonIndividualBirthModifiers (GreatPersonIndividualType, Modi
     ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'GREATPERSON_COMBAT_STRENGTH_AOE_RENAISSANCE_LAND'),
     ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'GREATPERSON_MOVEMENT_AOE_RENAISSANCE_LAND');
 
--- Subotai : the Encampment and its buildings generate +50% Great General points (= their own base points added a second time)
+-- Subotai : the Encampment and its buildings generate +100% Great General points (= their own base points added a second time)
 INSERT INTO Modifiers (ModifierId, ModifierType, Permanent)
     SELECT 'BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 1;
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
@@ -239,7 +239,7 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value)
     WHERE g.GreatPersonClassType='GREAT_PERSON_CLASS_GENERAL'
         AND (b.PrereqDistrict='DISTRICT_ENCAMPMENT' OR b.PrereqDistrict IN (SELECT CivUniqueDistrictType FROM DistrictReplaces WHERE ReplacesDistrictType='DISTRICT_ENCAMPMENT'));
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'Amount', g.PointsPerTurn / 2
+    SELECT 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'Amount', g.PointsPerTurn
     FROM Building_GreatPersonPoints g JOIN Buildings b ON b.BuildingType=g.BuildingType
     WHERE g.GreatPersonClassType='GREAT_PERSON_CLASS_GENERAL'
         AND (b.PrereqDistrict='DISTRICT_ENCAMPMENT' OR b.PrereqDistrict IN (SELECT CivUniqueDistrictType FROM DistrictReplaces WHERE ReplacesDistrictType='DISTRICT_ENCAMPMENT'));
