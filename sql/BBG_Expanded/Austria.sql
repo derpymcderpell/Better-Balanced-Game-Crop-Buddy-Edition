@@ -394,7 +394,7 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value)
 INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
     ('BUILDING_MER_COFFEE_HOUSE', 'COFFEE_HOUSE_POPULATION');
 
-UPDATE Buildings SET Housing=2 WHERE BuildingType='BUILDING_MER_COFFEE_HOUSE';
+UPDATE Buildings SET Housing=2, Entertainment=1 WHERE BuildingType='BUILDING_MER_COFFEE_HOUSE';
 UPDATE Building_GreatWorks SET NumSlots=2, ThemingUniquePerson=0, ThemingYieldMultiplier=0, ThemingTourismMultiplier=0 WHERE BuildingType='BUILDING_MER_COFFEE_HOUSE';
 
 -- gov title from EC buildings
