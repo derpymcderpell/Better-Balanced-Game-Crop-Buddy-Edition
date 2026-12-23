@@ -1537,7 +1537,7 @@
 			<Text>The Cradle of Civilization</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_FIRST_CIVILIZATION_DESCRIPTION" Language="en_US">
-			<Text>Farms receive +1 [ICON_FOOD] Food when adjacent to a River, and an additional +1 [ICON_PRODUCTION] Production if adjacent to a Ziggurat with Early Empire. Does not receive damage from Floods.[NEWLINE][ICON_BULLET]Bias: T3 Rivers, T4 Floodplains.</Text>
+			<Text>Farms receive +1 [ICON_FOOD] Food when adjacent to a River, and an additional +1 [ICON_PRODUCTION] Production if adjacent to a Ziggurat with Early Empire. Does not receive damage from Floods.[NEWLINE][NEWLINE]+50% [ICON_PRODUCTION] Production towards Granaries and Water Mills.[NEWLINE][ICON_BULLET]Bias: T3 Rivers, T4 Floodplains.</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_NAME" Language="en_US">
