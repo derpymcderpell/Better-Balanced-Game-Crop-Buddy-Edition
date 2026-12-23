@@ -37,4 +37,4 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 
 -- 11/06/2026 : Military slot become wildcard at military tradition from start of the game
 -- 14/07/26 moved to early empire
---UPDATE Modifiers SET OwnerRequirementSetId = 'BBG_UTILS_PLAYER_HAS_CIVIC_EARLY_EMPIRE_REQSET' WHERE ModifierId = 'TRAIT_REPLACE_MILITARY_SLOT_WITH_WILDCARD';
+UPDATE Modifiers SET OwnerRequirementSetId = 'BBG_UTILS_PLAYER_HAS_CIVIC_EARLY_EMPIRE_REQSET' WHERE ModifierId = 'TRAIT_REPLACE_MILITARY_SLOT_WITH_WILDCARD';
