@@ -1382,7 +1382,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_LITHUANIAN_UNION_DESCRIPTION" Language="en_US">
-			<Text>[ICON_DISTRICT_HOLY_SITE] Holy Sites gain standard [ICON_FAITH] Faith adjacency from adjacent [ICON_DISTRICT] Districts.[NEWLINE]All [ICON_GreatWork_Relic] Relics generate an additional +2 [ICON_FAITH] Faith, +2 [ICON_CULTURE] Culture, and +4 [ICON_GOLD] Gold. Receive a [ICON_GreatWork_Relic] Relic when founding and when completing a Religion.[NEWLINE][NEWLINE]The Religion founded by Poland becomes the majority in an adjacent city that loses a tile to a Polish Culture Bomb.[NEWLINE][NEWLINE]One Military policy slot in the current [ICON_GOVERNMENT] government is converted to a Wildcard policy slot.</Text>
+			<Text>[ICON_DISTRICT_HOLY_SITE] Holy Sites gain standard [ICON_FAITH] Faith adjacency from adjacent [ICON_DISTRICT] Districts.[NEWLINE]All [ICON_GreatWork_Relic] Relics generate an additional +2 [ICON_FAITH] Faith, +2 [ICON_CULTURE] Culture, and +4 [ICON_GOLD] Gold. Receive a [ICON_GreatWork_Relic] Relic when founding and when completing a Religion.[NEWLINE][NEWLINE]The Religion founded by Poland becomes the majority in an adjacent city that loses a tile to a Polish Culture Bomb.[NEWLINE][NEWLINE]One Military policy slot in the current [ICON_GOVERNMENT] government is converted to a Wildcard policy slot at Early Empire.</Text>
 		</Replace>
 
 
@@ -4793,7 +4793,7 @@
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="en_US">
-			<Text>Receive a Great Diplomat for completing a Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time. Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +4% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
+			<Text>Receive a Great Diplomat for completing a Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a [ICON_GOVERNOR] Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time. Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +4% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
 		</Replace>
 
 		<Replace Tag="LOC_UNIT_MER_GRENZER_DESCRIPTION" Language="en_US">
@@ -4815,10 +4815,10 @@
 			<Text>Great Diplomat</Text>
 		</Row>
 		<Row Tag="LOC_UNIT_GREAT_DIPLOMAT_DESCRIPTION" Language="en_US">
-			<Text>Generates +1 [ICON_FAVOR] Diplomatic Favour per turn if adjacent to another major Civilization's Palace.</Text>
+			<Text>Generates +1 [ICON_FAVOR] Diplomatic Favour per turn if adjacent to another major Civilization's Palace.[NEWLINE][NEWLINE]Ignores non-River [ICON_MOVEMENT] Terrain Movement costs.</Text>
 		</Row>
 		<Row Tag="LOC_BBG_DIPLOMAT_PASSIVE" Language="en_US">
-			<Text>Generates +1 [ICON_FAVOR] Diplomatic Favour per turn if adjacent to another major Civilization's Palace.</Text>
+			<Text>Generates +1 [ICON_FAVOR] Diplomatic Favour per turn if adjacent to another major Civilization's Palace.[NEWLINE][NEWLINE]Ignores non-River [ICON_MOVEMENT] Terrain Movement costs.</Text>
 		</Row>
 
 		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_1_NAME" Language="en_US">
