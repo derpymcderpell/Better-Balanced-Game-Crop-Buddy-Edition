@@ -4311,7 +4311,7 @@ function Initialize()
 			-- 	--print("Sumeria Detected")
 			 	if currentTurn == startTurn then
 			 		ApplySumeriaTrait()
-			 		InitBarbData()
+			 		--InitBarbData()
 			 	end
 			-- 	--print("Sumeria Warcart Added")
 			 end
