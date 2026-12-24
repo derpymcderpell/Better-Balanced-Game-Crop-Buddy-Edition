@@ -149,6 +149,10 @@
 		<Criteria id="NO_BBGTS"> <!--new beta environment-->
 			<ModInUse inverse="1">d6b111c4-be33-4878-b1fc-8741b1cd6af7</ModInUse>
 		</Criteria>
+		<Criteria id="NO_BASE_BBG"> <!--normal BBG-->
+			<ModInUse inverse="1">cb84075d-5007-4207-b662-c35a5f7be260</ModInUse>
+			<ModInUse inverse="1">cb84075d-5007-4207-b662-c35a5f7be251</ModInUse>
+		</Criteria>
 		<!-- -->
 		<!--BBCC-->
 		<Criteria id="core_bbcc">
