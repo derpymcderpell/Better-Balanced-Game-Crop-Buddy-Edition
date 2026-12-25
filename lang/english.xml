@@ -1075,7 +1075,7 @@
 		</Replace>
 		<!-- = leader ability (Sundiata) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="en_US">
-			<Text>Patronage of [ICON_GREATPERSON] Great People costs 30% less [ICON_GOLD] Gold.[NEWLINE][NEWLINE][ICON_DISTRICT_THEATER] Theater Squares grant major adjacency to [ICON_DISTRICT_COMMERCIAL_HUB] Sugubas. Cities with a [ICON_DISTRICT_THEATER] Theater Square and [ICON_DISTRICT_COMMERCIAL_HUB] Suguba receive +1 [ICON_GreatWriter] Great Writer point. Markets gain 2 slots for [ICON_GREATWORK_WRITING] Great Works of Writing in cities founded by Sundiata. [ICON_GREATWORK_WRITING] Great Works of Writing grant +1 [ICON_CULTURE] Culture and +4 [ICON_GOLD] Gold.</Text>
+			<Text>Patronage of [ICON_GREATPERSON] Great People costs 30% less [ICON_GOLD] Gold.[NEWLINE][NEWLINE][ICON_DISTRICT_THEATER] Theater Squares grant major adjacency to [ICON_DISTRICT_COMMERCIAL_HUB] Sugubas. Cities with a [ICON_DISTRICT_THEATER] Theater Square and [ICON_DISTRICT_COMMERCIAL_HUB] Suguba receive +1 [ICON_GreatWriter] Great Writer point. Markets gain 2 slots for [ICON_GREATWORK_WRITING] Great Works of Writing in cities founded by Sundiata. [ICON_GREATWORK_WRITING] Great Works of Writing grant +1 [ICON_CULTURE] Culture and +5 [ICON_GOLD] Gold.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SUGUBA_THEATER_SUNDIATA" Language="en_US">
 			<Text>Theater Square adjacency: +{1_num} [ICON_GOLD] Gold (Sogolon).</Text>
