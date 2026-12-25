@@ -126,7 +126,7 @@ INSERT INTO Types (Type, Kind) VALUES
 INSERT INTO UnitAbilities (UnitAbilityType, Name, Description, Inactive) VALUES
     ('BBG_GLOBAL_COALITION_GDR_BONUS_STRENGTH', null, null, 1);
 
-INSERT INTO TypeTags (Type, Tag)
+INSERT INTO TypeTags (Type, Tag) VALUES
     ('BBG_GLOBAL_COALITION_GDR_BONUS_STRENGTH', 'CLASS_GIANT_DEATH_ROBOT');
 
 INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId) VALUES
