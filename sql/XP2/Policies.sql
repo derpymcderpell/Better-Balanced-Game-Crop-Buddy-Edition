@@ -114,17 +114,11 @@ INSERT INTO TypeTags (Type, Tag) VALUES
 
 -- December 3, 2026: Global Coalition only +5 but additional +5 for GDRs
 
-INSERT INTO Requirements (RequirementId, RequirementType) VALUES
-    ("UNIT_IS_GDR", "REQUIREMENT_UNIT_PROMOTION_CLASS_MATCHES");
-
-INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
-    ("UNIT_IS_GDR", "UnitPromotionClass", "PROMOTION_CLASS_GIANT_DEATH_ROBOT");
-
 INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
-    ("UNIT_IS_GDR_REQSET", "REQUIREMENTSET_TEST_ALL");
+    ('UNIT_IS_GDR_REQSET', 'REQUIREMENTSET_TEST_ALL');
 
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
-    ("UNIT_IS_GDR_REQSET", "UNIT_IS_GDR");
+    ('UNIT_IS_GDR_REQSET', 'BBG_UNIT_IS_PROMOTION_CLASS_GIANT_DEATH_ROBOT');
 
 INSERT INTO Modifiers (ModifierId, ModifierType, Repeatable, SubjectRequirementSetId) VALUES
     ('BBG_GLOBAL_COALITION_GDR_STRENGTH_MODIFIER', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH', 1, 'UNIT_IS_GDR_REQSET');
@@ -162,7 +156,7 @@ INSERT OR IGNORE INTO RequirementArguments (RequirementId, Name, Value) VALUES
     ('BBG_REQUIRES_PLOT_IS_GDR', 'UnitType', 'UNIT_GIANT_DEATH_ROBOT');
 
 INSERT OR IGNORE INTO RequirementSets(RequirementSetId, RequirementSetType) VALUES
-    ('BBG_PLOT_IS_GDR_REQSET', 'REQUIREMENTSET_TEST_ALL');
+    ('BBG_PLOT_IS_GDR_REQSET', '');
 
 INSERT OR IGNORE INTO Requirements(RequirementId, RequirementType) VALUES
     ('BBG_PLOT_IS_GDR_REQSET', 'BBG_REQUIRES_PLOT_IS_GDR');
