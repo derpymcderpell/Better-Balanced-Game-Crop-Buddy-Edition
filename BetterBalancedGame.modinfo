@@ -3,7 +3,7 @@
 <!-- Maybe change Expanded Criteria ? -->
 
 <!-- Release ModID-->
-<Mod id="c38feb86-299c-483e-93e6-324e68f98af1" version="70500">
+<Mod id="c38feb86-299c-483e-93e6-324e68f98af1" version="1.0">
 
 <!-- BETA ModID old mod id-->
 <!-- <Mod id="cb84075d-5007-4207-b662-c35a5f7be250" version="7058"> -->
@@ -23,7 +23,7 @@
 		</Description>
 		<Teaser>Balances multiplayer FFA games</Teaser>
 		<Authors>https://github.com/derpymcderpell/Better-Balanced-Game-Crop-Buddy-Edition/tree/main</Authors>
-		<Version>70500</Version>
+		<Version>1.0</Version>
 		<SpecialThanks>Original BBG: abstr, acsess, Apeul, Bastik, Bobnotarobot, Calcifer, codenaugh, coloo, D. / Jack The Narrator, Hej, Facu, FaelSCCP, FlashyFeeds, fl0r3k, GLaYD, goldfire, iElden, Ignasiuz, keride, Kid, Klas, MarsLife(puj), Moumoulax, Onyxum, OSCAR., Pebbleton, priz, robal, seed.of.apricot, Sent Kurokawa, _vadya_queen, VioletXU1534, Vodairo, wazabaza, WhySoHate, Ybanca, Yenaleesternberg, ZhenjaMax, 3JIO6HbIU_Kycb</SpecialThanks>
 		<CompatibleVersions>2.0</CompatibleVersions>
 	</Properties>
