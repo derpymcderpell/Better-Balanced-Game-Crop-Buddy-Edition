@@ -123,5 +123,5 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_QINSHI_APPEAL_' || BuildingType, 'MODIFIER_SINGLE_CITY_ADJUST_CITY_APPEAL', 'BBG_PLAYER_IS_LEADER_QIN_REQSET' FROM Buildings WHERE IsWonder=1;
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT 'BBG_QINSHI_APPEAL_' || BuildingType, 'Amount', 1 FROM Buildings WHERE IsWonder=1;
-INSERT INTO BuildingModifier (BuildingType, ModifierId)
+INSERT INTO BuildingModifiers (BuildingType, ModifierId)
     SELECT BuildingType, 'BBG_QINSHI_APPEAL_' || BuildingType FROM Buildings WHERE IsWonder=1;
