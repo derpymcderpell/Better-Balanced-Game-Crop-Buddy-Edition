@@ -3916,7 +3916,7 @@
 		</Replace>
 		<!-- = Ecommerce = -->
 		<Replace Tag="LOC_POLICY_ECOMMERCE_DESCRIPTION" Language="en_US">
-			<Text>+6 [ICON_PRODUCTION] Production and +5 [ICON_GOLD] Gold from all [ICON_TRADE_ROUTE] Trade Routes.</Text>
+			<Text>+4 [ICON_PRODUCTION] Production and +5 [ICON_GOLD] Gold from all [ICON_TRADE_ROUTE] Trade Routes.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_ECOMMERCE_EXPANSION1_DESCRIPTION" Language="en_US">
 			<Text>+6 [ICON_PRODUCTION] Production and +5 [ICON_GOLD] Gold from all [ICON_TRADE_ROUTE] Trade Routes.</Text>
