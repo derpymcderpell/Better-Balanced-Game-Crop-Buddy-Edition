@@ -4789,7 +4789,7 @@
 			<Text>Musical Capital of Europe</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MER_CROWNLANDS_DESCRIPTION" Language="en_US">
-			<Text>+25% [ICON_PRODUCTION] towards [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes and their Buildings. Completed [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes trigger a culture bomb.[NEWLINE][NEWLINE][ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes grant an additional +1 [ICON_CULTURE] Culture to [ICON_DISTRICT_THEATER] Theatre Squares and [ICON_GOLD] Gold to [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs.[NEWLINE][NEWLINE][ICON_DISTRICT] Specialty Districts provide +1 [ICON_Housing] Housing when a [ICON_DISTRICT] District of that type already exists in the [ICON_Capital] Capital.[NEWLINE][NEWLINE]One extra Diplomatic policy slot in any [ICON_GOVERNMENT] Government with Political Philosophy</Text>
+			<Text>+25% [ICON_PRODUCTION] towards [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes and their Buildings. Completed [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes trigger a culture bomb.[NEWLINE][NEWLINE][ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complexes grant an additional +1 [ICON_CULTURE] Culture to [ICON_DISTRICT_THEATER] Theatre Squares.[NEWLINE][NEWLINE][ICON_DISTRICT] Specialty Districts provide +1 [ICON_Housing] Housing when a [ICON_DISTRICT] District of that type already exists in the [ICON_Capital] Capital.[NEWLINE][NEWLINE]One extra Diplomatic policy slot in any [ICON_GOVERNMENT] Government with Political Philosophy</Text>
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="en_US">
