@@ -21,7 +21,7 @@ DELETE FROM BuildingModifiers WHERE ModifierId='ELECTRONICSFACTORY_CULTURE';
 INSERT INTO Building_YieldChanges (BuildingType, YieldType, YieldChange) VALUES
     ('BUILDING_ELECTRONICS_FACTORY', 'YIELD_CULTURE', 4);
 
-INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, AdjacentDistrict) VALUES
+/*INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, AdjacentDistrict) VALUES
     ('BBG_HOJO_NO_NEIGHBOURHOOD_EXTRA_IZ', 'BBG_HOJO_NO_NEIGHBOURHOOD_EXTRA_IZ_DESC', 'YIELD_PRODUCTION', -1, 'DISTRICT_NEIGHBORHOOD');
 INSERT INTO District_Adjacencies (DistrictType, YieldChangeId) VALUES
     ('DISTRICT_INDUSTRIAL_ZONE', 'BBG_HOJO_NO_NEIGHBOURHOOD_EXTRA_IZ');
@@ -73,4 +73,4 @@ INSERT INTO District_Adjacencies (DistrictType, YieldChangeId) VALUES
 INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId)
    SELECT TraitType, 'BBG_HOJO_NO_NEIGHBOURHOOD_EXTRA_CAMPUS' FROM CivilizationTraits WHERE CivilizationType != 'CIVILIZATION_JAPAN' GROUP BY CivilizationType;
 INSERT INTO ExcludedAdjacencies(TraitType, YieldChangeId) VALUES
-	('TRAIT_LEADER_TOKUGAWA', 'BBG_HOJO_NO_NEIGHBOURHOOD_EXTRA_CAMPUS');
+	('TRAIT_LEADER_TOKUGAWA', 'BBG_HOJO_NO_NEIGHBOURHOOD_EXTRA_CAMPUS');*/
