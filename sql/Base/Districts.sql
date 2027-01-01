@@ -68,6 +68,7 @@ INSERT INTO District_Adjacencies(DistrictType, YieldChangeId)
 INSERT INTO District_Adjacencies(DistrictType, YieldChangeId) 
     SELECT DistrictType, 'BBG_NEIGHBORHOOD_ADJACENCY_PRODUCTION' FROM District_Adjacencies WHERE YieldChangeId='Government_Production';
 
+-- Japan exclusion
 INSERT OR IGNORE INTO ExcludedAdjacencies (TraitType, YieldChangeId) VALUES
     ('TRAIT_LEADER_DIVINE_WIND', 'BBG_NEIGHBORHOOD_ADJACENCY_FOOD'),
     ('TRAIT_LEADER_DIVINE_WIND', 'BBG_NEIGHBORHOOD_ADJACENCY_GOLD'),
