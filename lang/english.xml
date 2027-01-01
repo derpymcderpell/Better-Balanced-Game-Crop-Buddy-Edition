@@ -461,7 +461,7 @@
 		</Replace>
 		<!-- = leader ability (Egypt, Cleopatra Egyptian) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MEDITERRANEAN_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your [ICON_TRADEROUTE] Trade Routes to other civilizations provide +6 [ICON_GOLD] Gold for Egypt. Other civilizations' [ICON_TRADEROUTE] Trade Routes to Egypt provide +1 [ICON_FOOD] Food for them and +2 [ICON_GOLD] Gold for Egypt. Trading with Allies earns twice as many bonus Alliance Points.[NEWLINE][NEWLINE] -2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production on domestic [ICON_TRADEROUTE] Trade Routes.[NEWLINE][NEWLINE]+15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs in cities settled on Rivers. +5% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders in cities settled on Rivers. 1% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders on Rivers for each [ICON_DISTRICT_WONDER] Wonder in her empire also on a River.</Text>
+			<Text>Your [ICON_TRADEROUTE] Trade Routes to other civilizations provide +6 [ICON_GOLD] Gold for Egypt. Other civilizations' [ICON_TRADEROUTE] Trade Routes to Egypt provide +1 [ICON_FOOD] Food for them and +2 [ICON_GOLD] Gold for Egypt. Trading with Allies earns twice as many bonus [ICON_ALLIANCE] Alliance Points.[NEWLINE][NEWLINE]-2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production on domestic [ICON_TRADEROUTE] Trade Routes.[NEWLINE][NEWLINE]+15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hubs in cities settled on Rivers. +5% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders in cities settled on Rivers. 1% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_WONDER] Wonders on Rivers for each [ICON_DISTRICT_WONDER] Wonder in her empire also on a River.</Text>
 		</Replace>
 		<!-- = leader ability (Ramses II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="en_US">
@@ -1258,7 +1258,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="en_US">
-			<Text>Nubian unique builder improvement unlocked at Craftsmanship. Can be built on any flat tile or desert hill. Cannot be built next to another Nubian Pyramid.[NEWLINE][NEWLINE]+2 [ICON_FOOD] Food and +2 [ICON_FAITH] Faith.[NEWLINE][NEWLINE]Receives additional yields from adjacent [ICON_DISTRICT] Districts:[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food for the [ICON_DISTRICT_CITY_CENTER] City Center and [ICON_DISTRICT_AQUEDUCT] Aqueduct.[NEWLINE][ICON_BULLET]+3 [ICON_SCIENCE] Science per adjacent [ICON_DISTRICT_CAMPUS] Campus.[NEWLINE][ICON_BULLET]+3 [ICON_CULTURE] Culture per adjacent [ICON_DISTRICT_THEATER] Theater Square.[NEWLINE][ICON_BULLET]+2 [ICON_FAITH] Faith per adjacent [ICON_DISTRICT_HOLY_SITE] Holy Site.[NEWLINE][ICON_BULLET]+4 [ICON_GOLD] Gold per adjacent [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub and [ICON_DISTRICT_HARBOR] Harbor.[NEWLINE][ICON_BULLET]+2 [ICON_PRODUCTION] Production per adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, [ICON_DISTRICT_ENCAMPMENT] Encampment, and Aerodrome.[NEWLINE][ICON_BULLET]+2 [ICON_CULTURE] Culture, +1 [ICON_SCIENCE] Science, and +3 [ICON_GOLD] Gold per adjacent Government Plaza and Diplomatic Quarter.[NEWLINE][NEWLINE]Can be built on all Hills after completing Feudalism but receives -1 [ICON_PRODUCTION] Production on these tiles.</Text>
+			<Text>Nubian unique builder improvement unlocked at Craftsmanship. Can be built on any flat tile or desert hill. Cannot be built next to another Nubian Pyramid.[NEWLINE][NEWLINE]+2 [ICON_FOOD] Food and +2 [ICON_FAITH] Faith.[NEWLINE][NEWLINE]Receives additional yields from adjacent [ICON_DISTRICT] Districts:[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food for the [ICON_DISTRICT_CITY_CENTER] City Center and [ICON_DISTRICT_AQUEDUCT] Aqueduct.[NEWLINE][ICON_BULLET]+3 [ICON_SCIENCE] Science per adjacent [ICON_DISTRICT_CAMPUS] Campus.[NEWLINE][ICON_BULLET]+3 [ICON_CULTURE] Culture per adjacent [ICON_DISTRICT_THEATER] Theater Square.[NEWLINE][ICON_BULLET]+2 [ICON_FAITH] Faith per adjacent [ICON_DISTRICT_HOLY_SITE] Holy Site.[NEWLINE][ICON_BULLET]+4 [ICON_GOLD] Gold per adjacent [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub and [ICON_DISTRICT_HARBOR] Harbor.[NEWLINE][ICON_BULLET]+2 [ICON_PRODUCTION] Production per adjacent [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, [ICON_DISTRICT_ENCAMPMENT] Encampment, and [ICON_DISTRICT_AERODROME] Aerodrome.[NEWLINE][ICON_BULLET]+2 [ICON_CULTURE] Culture, +1 [ICON_SCIENCE] Science, and +3 [ICON_GOLD] Gold per adjacent Government Plaza and Diplomatic Quarter.[NEWLINE][NEWLINE]Can be built on all Hills after completing Feudalism but receives -1 [ICON_PRODUCTION] Production on these tiles.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PYRAMID_DISTRICT_SCIENCE_DESC" Language="en_US">
 			<Text>+1 [ICON_SCIENCE] Science from adjacent pyramid</Text>
@@ -1484,7 +1484,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KILLER_OF_CYRUS_DESCRIPTION" Language="en_US">
-			<Text>All units receive +2 [ICON_STRENGTH] Combat Strength when attacking wounded units, increasing to +3 [ICON_STRENGTH] Combat Strength after you enter the Medieval Era. When they eliminate a unit, they heal up to 30 hit points.</Text>
+			<Text>All units receive +2 [ICON_STRENGTH] Combat Strength when attacking [ICON_Damaged] wounded units, increasing to +3 [ICON_STRENGTH] Combat Strength after you enter the Medieval Era. When they eliminate a unit, they heal up to 30 hit points.</Text>
 		</Replace>
 		<!-- = unit bonus after stirrups = -->		
 		<Row Tag="LOC_BBG_TOMYRIS_BONUS_VS_WOUNDED_UNITS_STIRRUPS_MODIFIER_DESC" Language="en_US">
@@ -1544,7 +1544,7 @@
 			<Text>Adventures of Enkidu</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>When at war with a common foe, they and their allies share pillage rewards and combat experience gains if within 5 tiles. Their Alliances gain additional Alliance Points for being at war with a common foe. Receive bonus [ICON_InfluencePerTurn] influence points from your maximum alliance level (2/4/6).[NEWLINE][NEWLINE]When you capture a [ICON_BARBARIAN] Barbarian Outpost, receive a Tribal Village reward in addition to the usual [ICON_GOLD] Gold reward. Pay half the usual cost to levy City-state units.[NEWLINE][NEWLINE]Spawn with a free War Cart.</Text>
+			<Text>When at war with a common foe, they and their allies share pillage rewards and combat experience gains if within 5 tiles. Their Alliances gain additional [ICON_ALLIANCE] Alliance Points for being at war with a common foe. Receive bonus [ICON_InfluencePerTurn] influence points from your maximum alliance level (2/4/6).[NEWLINE][NEWLINE]When you capture a [ICON_BARBARIAN] Barbarian Outpost, receive a Tribal Village reward in addition to the usual [ICON_GOLD] Gold reward. Pay half the usual cost to levy City-state units.[NEWLINE][NEWLINE]Spawn with a free War Cart.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_SUMMER_COMBAT_ALLY_1" Language="en_US">
 			<Text>+1 [ICON_STRENGTH] Combat Strength for Alliance level (Adventures of Enkidu)</Text>
@@ -1628,11 +1628,11 @@
 
 		<!-- == SWEDEN == -->
 		<Replace Tag="LOC_TRAIT_LEADER_KRISTINA_AUTO_THEME_DESCRIPTION" Language="en_US">
-			<Text>Buildings with at least three Great Work slots and [ICON_DISTRICT_WONDER] Wonders with at least two Great Work slots are automatically themed when they have all their slots filled. She may construct the Queen's Bibliotheque in the Government Plaza.</Text>
+			<Text>Buildings with at least three [ICON_GreatWork_Sculpture] Great Work slots and [ICON_DISTRICT_WONDER] Wonders with at least two Great Work slots are automatically [ICON_ThemeBonusActive] Themed when they have all their slots filled. She may construct the Queen's Bibliotheque in the Government Plaza.</Text>
 		</Replace>
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_NOBEL_PRIZE_DESCRIPTION" Language="en_US">
-			<Text>Sweden gains 15 [ICON_FAVOR] Diplomatic Favor (on Online speed) when earning a [ICON_GreatPerson] Great Person. Having Sweden in the game adds three unique World Congress competitions starting in the Renaissance Era.[NEWLINE][NEWLINE]+50% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_CAMPUS] Campus, [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, and Government Plaza buildings.[NEWLINE][NEWLINE]+1 [ICON_GreatEngineer] Great Engineer point from Industrial Zone buildings.[NEWLINE][NEWLINE]+1 [ICON_GreatScientist] Great Scientist point from Campus buildings.[NEWLINE]+2 [ICON_GREATWRITER] Great Writer points from tier 1 Gov't Plaza building.[NEWLINE]+2 [ICON_GREATARTIST] Great Artist points from tier 2 Gov't Plaza building.[NEWLINE]+2 [ICON_GREATMUSICIAN] Great Musician points from tier 3 Gov't Plaza building. +2 [ICON_GREATSCIENTIST] Great Scientist points and +2 [ICON_GREATENGINEER] Great Engineer points from the first tier of Government Plaza building. +3 for the second tier and +8 for the third tier.[NEWLINE][ICON_BULLET]Bias: Special "King of the North"</Text>
+			<Text>Sweden gains 15 [ICON_FAVOR] Diplomatic Favor (on Online speed) when earning a [ICON_GreatPerson] Great Person. Having Sweden in the game adds three unique World Congress competitions starting in the Renaissance Era.[NEWLINE][NEWLINE]+50% [ICON_PRODUCTION] Production towards [ICON_DISTRICT_CAMPUS] Campus, [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone, and Government Plaza buildings.[NEWLINE][NEWLINE]+1 [ICON_GreatEngineer] Great Engineer point from Industrial Zone buildings.[NEWLINE][NEWLINE]+1 [ICON_GreatScientist] Great Scientist point from Campus buildings.[NEWLINE]+2 [ICON_GREATWRITER] Great Writer points from tier 1 Government Plaza building.[NEWLINE]+2 [ICON_GREATARTIST] Great Artist points from tier 2 Gov't Plaza building.[NEWLINE]+2 [ICON_GREATMUSICIAN] Great Musician points from tier 3 Gov't Plaza building. +2 [ICON_GREATSCIENTIST] Great Scientist points and +2 [ICON_GREATENGINEER] Great Engineer points from the first tier of Government Plaza building. +3 for the second tier and +8 for the third tier.[NEWLINE][ICON_BULLET]Bias: Special "King of the North"</Text>
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_QUEENS_BIBLIOTHEQUE_DESCRIPTION" Language="en_US">
@@ -3926,7 +3926,7 @@
 		</Replace>
 		<!-- = Global Coalition = -->
 		<Replace Tag="LOC_POLICY_FUTURE_COUNTER_DOMINATION_DESCRIPTION" Language="en_US">
-			<Text>+5 [ICON_STRENGTH] Combat Strength for units in friendly territory. Additional +5 [ICON_STRENGTH] Combat Strength for Giant Death Robots.</Text>
+			<Text>+5 [ICON_STRENGTH] Combat Strength for units in friendly territory.[NEWLINE][NEWLINE]Additional +5 [ICON_STRENGTH] Combat Strength for Giant Death Robots.</Text>
 		</Replace>
 		<!-- = Diplomatic Capital = -->
 		<Replace Tag="LOC_POLICY_FUTURE_VICTORY_DIPLOMATIC_DESCRIPTION" Language="en_US">
