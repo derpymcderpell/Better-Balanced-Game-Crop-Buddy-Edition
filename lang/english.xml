@@ -200,7 +200,7 @@
 			<Text>When each [ICON_DISTRICT] Specialty District is constructed for the first time, receive the lowest [ICON_PRODUCTION] Production cost building that can currently be constructed in that [ICON_DISTRICT] District.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_HAMMURABI_XP1_DESCRIPTION" Language="en_US">
-			<Text>When each [ICON_DISTRICT] Specialty District type except the Government Plaza is constructed for the first time, receive the lowest [ICON_PRODUCTION] Production cost building that can currently be constructed in that District.</Text>
+			<Text>When each [ICON_DISTRICT] Specialty District type except the [ICON_DISTRICT_GOVERNMENT] Government Plaza is constructed for the first time, receive the lowest [ICON_PRODUCTION] Production cost building that can currently be constructed in that District.</Text>
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_PALGUM_DESCRIPTION" Language="en_US">
@@ -317,10 +317,10 @@
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Mandate of Heaven) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_DESCRIPTION" Language="en_US">
-			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical [ICON_DISTRICT] Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the [ICON_DISTRICT_WONDER] Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food and Appeal per [ICON_DISTRICT_WONDER] Wonder built in each city.[NEWLINE][NEWLINE]When completing a [ICON_DISTRICT_WONDER] Wonder, receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the [ICON_DISTRICT_WONDER] Wonder if available.[NEWLINE][NEWLINE]Canals are unlocked with the Masonry technology.</Text>
+			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical [ICON_DISTRICT] Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the [ICON_DISTRICT_WONDER] Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food and Appeal per [ICON_DISTRICT_WONDER] Wonder built in each city.[NEWLINE][NEWLINE]When completing a [ICON_DISTRICT_WONDER] Wonder, receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the [ICON_DISTRICT_WONDER] Wonder if available.[NEWLINE][NEWLINE][ICON_DISTRICT_CANAL] Canals are unlocked with the Masonry technology.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical [ICON_DISTRICT] Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the [ICON_DISTRICT_WONDER] Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food and Appeal per [ICON_DISTRICT_WONDER] Wonder built in each city.[NEWLINE][NEWLINE]When completing a [ICON_DISTRICT_WONDER] Wonder, receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the [ICON_DISTRICT_WONDER] Wonder if available.[NEWLINE][NEWLINE]Canals are unlocked with the Masonry technology.</Text>
+			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical [ICON_DISTRICT] Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the [ICON_DISTRICT_WONDER] Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food and Appeal per [ICON_DISTRICT_WONDER] Wonder built in each city.[NEWLINE][NEWLINE]When completing a [ICON_DISTRICT_WONDER] Wonder, receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the [ICON_DISTRICT_WONDER] Wonder if available.[NEWLINE][NEWLINE][ICON_DISTRICT_CANAL] Canals are unlocked with the Masonry technology.</Text>
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Unifier) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_QIN_ALT_DESCRIPTION" Language="en_US">
@@ -341,7 +341,7 @@
 		</Replace>
 		<!-- = leader ability (Wu Zetian) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="en_US">
-			<Text>Receive a free spy (and extra spy capacity) after discovering Civil Service. Can purchase Spies with [ICON_FAITH] Faith. All offensive Spies operate at 1 level higher. Whenever an offensive spy mission is successful, you also gain 100% of the [ICON_SCIENCE] Science, [ICON_CULTURE] Culture, and [ICON_FAITH] Faith that the targeted city earned that turn.[NEWLINE][NEWLINE]Land units within 3 tiles of a Recon unit receive +3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]When completing a Government Plaza building or Diplomatic Quarter building receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration.[NEWLINE][NEWLINE]+2 Sight on Spies and Traders. +1 on Recon units at Machinery.</Text>
+			<Text>Receive a free spy (and extra spy capacity) after discovering Civil Service. Can purchase Spies with [ICON_FAITH] Faith. All offensive Spies operate at 1 level higher. Whenever an offensive spy mission is successful, you also gain 100% of the [ICON_SCIENCE] Science, [ICON_CULTURE] Culture, and [ICON_FAITH] Faith that the targeted city earned that turn.[NEWLINE][NEWLINE]Land units within 3 tiles of a Recon unit receive +3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]When completing a [ICON_DISTRICT_GOVERNMENT] Government Plaza building or Diplomatic Quarter building receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration.[NEWLINE][NEWLINE]+2 Sight on Spies and Traders. +1 on Recon units at Machinery.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_RECON_ABILITY_PREVIEW" Language="en_US">
 			<Text>Nearby Recon unit: +3</Text>
@@ -433,7 +433,7 @@
 		<!-- == DUTCH == -->
 		<!-- = civilization ability = -->
 		 <Replace Tag="LOC_TRAIT_CIVILIZATION_GROTE_RIVIEREN_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Major adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones if next to a river.[NEWLINE][NEWLINE]Culture Bomb adjacent tiles when completing a [ICON_DISTRICT_HARBOR] Harbor.[NEWLINE][NEWLINE]+50% [ICON_Production] Production towards Dams and Flood Barriers.[NEWLINE][ICON_BULLET]Bias: T2 Rivers, T3 Coast.</Text>
+			<Text>Major adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones if next to a river.[NEWLINE][NEWLINE]Culture Bomb adjacent tiles when completing a [ICON_DISTRICT_HARBOR] Harbor.[NEWLINE][NEWLINE]+50% [ICON_Production] Production towards [ICON_DISTRICT_DAM] Dams and Flood Barriers.[NEWLINE][ICON_BULLET]Bias: T2 Rivers, T3 Coast.</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="en_US">
@@ -868,7 +868,7 @@
 		<!-- == INDONESIA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_INDONESIA_NUSANTARA_DESCRIPTION" Language="en_US">
-			<Text>Coast and Lake tiles provide a minor adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_HOLY_SITE] Holy Sites, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones. +1 [ICON_AMENITIES] Amenity from each [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex adjacent to a Coast or Lake tile. +1 additional [ICON_AMENITIES] Amenity from Water Parks.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
+			<Text>Coast and Lake tiles provide a minor adjacency bonus for [ICON_DISTRICT_CAMPUS] Campuses, [ICON_DISTRICT_THEATER] Theater Squares, [ICON_DISTRICT_HOLY_SITE] Holy Sites, and [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zones. +1 [ICON_AMENITIES] Amenity from each [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex adjacent to a Coast or Lake tile. +1 additional [ICON_AMENITIES] Amenity from [ICON_DISTRICT_WATER_ENTERTAINMENT_COMPLEX] Water Parks.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
 		</Replace>
 		<!-- = leader ability (Gitarja) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_EXALTED_GODDESS_DESCRIPTION" Language="en_US">
@@ -946,7 +946,7 @@
 		<!-- == KONGO == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_NKISI_DESCRIPTION" Language="en_US">
-			<Text>[ICON_GreatWork_Artifact] Artifacts, [ICON_GreatWork_Sculpture] Sculptures, and [ICON_GreatWork_Relic] Relics grant +2 [ICON_FOOD] Food, +2 [ICON_PRODUCTION] Production, +4 [ICON_GOLD] Gold and +2 [ICON_FAITH] Faith. Palace has slots for 5 Great Works. Receive a [ICON_GreatWork_Relic] Relic when completing each Government Plaza building.[NEWLINE][NEWLINE]Receive 50% more [ICON_GreatMerchant] Great Merchant, [ICON_GreatWriter] Great Writer, [ICON_GreatArtist] Great Artist, and [ICON_GreatMusician] Great Musician points. +100% [ICON_PRODUCTION] Production to Archaeologists.[NEWLINE][ICON_BULLET]Bias: T3 Rainforest, T5 Woods.</Text>
+			<Text>[ICON_GreatWork_Artifact] Artifacts, [ICON_GreatWork_Sculpture] Sculptures, and [ICON_GreatWork_Relic] Relics grant +2 [ICON_FOOD] Food, +2 [ICON_PRODUCTION] Production, +4 [ICON_GOLD] Gold and +2 [ICON_FAITH] Faith. Palace has slots for 5 Great Works. Receive a [ICON_GreatWork_Relic] Relic when completing each [ICON_DISTRICT_GOVERNMENT] Government Plaza building.[NEWLINE][NEWLINE]Receive 50% more [ICON_GreatMerchant] Great Merchant, [ICON_GreatWriter] Great Writer, [ICON_GreatArtist] Great Artist, and [ICON_GreatMusician] Great Musician points. +100% [ICON_PRODUCTION] Production to Archaeologists.[NEWLINE][ICON_BULLET]Bias: T3 Rainforest, T5 Woods.</Text>
 		</Replace>
 		<!-- = leader ability (Mvemba a Nzinga) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RELIGIOUS_CONVERT_DESCRIPTION" Language="en_US">
@@ -1353,7 +1353,7 @@
 		</Replace> -->
 		<!-- = leader ability (Dido) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FOUNDER_CARTHAGE_DESCRIPTION" Language="en_US">
-			<Text>Unlocks the unique Move Capital project in any City she has founded with a [ICON_DISTRICT_HARBOR] Cothon.[NEWLINE][NEWLINE]Settlers gain +2 [ICON_MOVEMENT] Movement and +2 Sight while embarked. Settlers ignore additional [ICON_MOVEMENT] Movement costs from embarking and disembarking.[NEWLINE][NEWLINE]+1 [ICON_TRADEROUTE] Trade Route capacity for each Government Plaza building. +50% [ICON_PRODUCTION] Production toward [ICON_DISTRICT] Districts in the city with the Government Plaza.</Text>
+			<Text>Unlocks the unique Move Capital project in any City she has founded with a [ICON_DISTRICT_HARBOR] Cothon.[NEWLINE][NEWLINE]Settlers gain +2 [ICON_MOVEMENT] Movement and +2 Sight while embarked. Settlers ignore additional [ICON_MOVEMENT] Movement costs from embarking and disembarking.[NEWLINE][NEWLINE]+1 [ICON_TRADEROUTE] Trade Route capacity for each [ICON_DISTRICT_GOVERNMENT] Government Plaza building. +50% [ICON_PRODUCTION] Production toward [ICON_DISTRICT] Districts in the city with the [ICON_DISTRICT_GOVERNMENT] Government Plaza.</Text>
 		</Replace>
         <!-- = leader ability (Ahiram) (BBG Expanded) = -->
         <Replace Tag="LOC_TRAIT_LEADER_LIME_PHOE_AHIRAM_MERCHANT_PRINCES_DESCRIPTION" Language="en_US">
@@ -1389,7 +1389,7 @@
 		<!-- == PORTUGAL == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_PORTUGAL_DESCRIPTION" Language="en_US">
-			<Text>International [ICON_TRADEROUTE] Trade Routes must originate from a coastal city and can only travel over water or canal tiles, but receive +50% [ICON_GOLD] Gold with Cartography, +50% [ICON_SCIENCE] Science with Education, and +50% [ICON_CULTURE] Culture with Medieval Faires. Trader units have +50% range over water and can embark as soon as they are unlocked.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
+			<Text>International [ICON_TRADEROUTE] Trade Routes must originate from a coastal city and can only travel over water or [ICON_DISTRICT_CANAL] Canal tiles, but receive +50% [ICON_GOLD] Gold with Cartography, +50% [ICON_SCIENCE] Science with Education, and +50% [ICON_CULTURE] Culture with Medieval Faires. Trader units have +50% range over water and can embark as soon as they are unlocked.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_JOAO_III_DESCRIPTION" Language="en_US">
@@ -1636,7 +1636,7 @@
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_QUEENS_BIBLIOTHEQUE_DESCRIPTION" Language="en_US">
-			<Text>A building unique to Sweden. +6 Great Work slots (any type). This building is not mutually exclusive with other buildings in Government Plaza.[NEWLINE]Awards +1 [Icon_Governor] Governor Title.</Text>
+			<Text>A building unique to Sweden. +6 Great Work slots (any type). This building is not mutually exclusive with other buildings in [ICON_DISTRICT_GOVERNMENT] Government Plaza.[NEWLINE]Awards +1 [Icon_Governor] Governor Title.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_OPEN_AIR_MUSEUM_DESCRIPTION" Language="en_US">
 			<Text>Swedish unique builder improvement unlocked with Diplomatic Service. Limited to one per city. Tiles with Open-Air Museums cannot be swapped.[NEWLINE][NEWLINE]+2 [ICON_CULTURE] Culture and +2 [ICON_TOURISM] Tourism for each type of terrain (Snow, Tundra, Desert, Plains or Grassland) in which at least one Swedish city is founded.[NEWLINE]+2 Loyalty per turn in this city.</Text>
@@ -1723,7 +1723,7 @@
 			<Text>Roof of the World</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_DHARMA_KINGS_DESCRIPTION_XP2" Language="en_US">
-			<Text>Citizens may work mountain tiles. Mountain tiles gain additional yields for each district within 2 tiles:[NEWLINE]+2 [ICON_FOOD] Food per [ICON_DISTRICT_CITY_CENTER] City Center,[NEWLINE]+1 [ICON_PRODUCTION] Production per [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone,[NEWLINE]+1 [ICON_GOLD] Gold per [ICON_DISTRICT_HARBOR] Harbor and [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub,[NEWLINE]+1 [ICON_SCIENCE] Science per [ICON_DISTRICT_CAMPUS] Campus,[NEWLINE]+1 [ICON_CULTURE] Culture per [ICON_DISTRICT_THEATER] Theater Square,[NEWLINE]+1 [ICON_FAITH] Faith +1 per [ICON_DISTRICT_HOLY_SITE] Holy Site.[NEWLINE][NEWLINE]Can purchase buildings in specialty districts adjacent to a mountain tile with [ICON_FAITH] Faith, excluding the Government Plaza district.[NEWLINE][NEWLINE]+5% [ICON_FAITH] Faith in cities with a [ICON_GOVERNOR] Governor for each promotion it has.[NEWLINE]Bias: T3 Mountains (plain, grassland, and tundra).</Text>
+			<Text>Citizens may work mountain tiles. Mountain tiles gain additional yields for each district within 2 tiles:[NEWLINE]+2 [ICON_FOOD] Food per [ICON_DISTRICT_CITY_CENTER] City Center,[NEWLINE]+1 [ICON_PRODUCTION] Production per [ICON_DISTRICT_INDUSTRIAL_ZONE] Industrial Zone,[NEWLINE]+1 [ICON_GOLD] Gold per [ICON_DISTRICT_HARBOR] Harbor and [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub,[NEWLINE]+1 [ICON_SCIENCE] Science per [ICON_DISTRICT_CAMPUS] Campus,[NEWLINE]+1 [ICON_CULTURE] Culture per [ICON_DISTRICT_THEATER] Theater Square,[NEWLINE]+1 [ICON_FAITH] Faith +1 per [ICON_DISTRICT_HOLY_SITE] Holy Site.[NEWLINE][NEWLINE]Can purchase buildings in specialty districts adjacent to a mountain tile with [ICON_FAITH] Faith, excluding the [ICON_DISTRICT_GOVERNMENT] Government Plaza district.[NEWLINE][NEWLINE]+5% [ICON_FAITH] Faith in cities with a [ICON_GOVERNOR] Governor for each promotion it has.[NEWLINE]Bias: T3 Mountains (plain, grassland, and tundra).</Text>
 		</Replace>
 		<!-- = leader ability Trisong -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_CAPTURE_OF_CHANGAN_NAME" Language="en_US">
@@ -2113,7 +2113,7 @@
 			<Text>Provides +2 additional Strategic Resources per turn of each one you have revealed.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_FOREIGN_INVESTOR_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_FAVOR] Diplomatic Favor and +1 [ICON_InfluencePerTurn] Influence per turn for each tier of Government Plaza building constructed.</Text>
+			<Text>+1 [ICON_FAVOR] Diplomatic Favor and +1 [ICON_InfluencePerTurn] Influence per turn for each tier of [ICON_DISTRICT_GOVERNMENT] Government Plaza building constructed.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PUPPETEER_DESCRIPTION" Language="en_US">
 			<Text>While established in a City-state, double the number of envoys you have there.</Text>
@@ -3569,7 +3569,7 @@
 		</Replace>
 		<!-- = Legacy = -->
 		<Replace Tag="LOC_GOVT_INHERENT_BONUS_AUTOCRACY_ETHIOPIA" Language="en_US">
-			<Text>+1 to all yields for each Government Plaza, Diplomatic Quarter and buildings within these districts. Monuments provide +1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production in cities with a Specialty District.</Text>
+			<Text>+1 to all yields for each [ICON_DISTRICT_GOVERNMENT] Government Plaza, Diplomatic Quarter and buildings within these districts. Monuments provide +1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production in cities with a Specialty District.</Text>
 		</Replace>
 		<!-- == CLASSICAL REPUBLIC == -->
 		<!-- = Government = -->
@@ -4796,7 +4796,7 @@
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="en_US">
-			<Text>Receive a Great Diplomat for completing a Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a [ICON_GOVERNOR] Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time. [ICON_GOVERNOR] Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +3% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
+			<Text>Receive a Great Diplomat for completing a [ICON_DISTRICT_GOVERNMENT] Government Plaza Building for the first time.[NEWLINE][NEWLINE]Receive a [ICON_GOVERNOR] Governor Title for completing an [ICON_DISTRICT_ENTERTAINMENT_COMPLEX] Entertainment Complex Building for the first time. [ICON_GOVERNOR] Governors grant 15% [ICON_PRODUCTION] Production towards [ICON_DISTRICT] Districts and, for each promotion, including the first, one additional yield:[NEWLINE][ICON_BULLET]Pingala: +3% [ICON_SCIENCE] Science.[NEWLINE][ICON_BULLET]Moksha: +3% [ICON_CULTURE] Culture.[NEWLINE][ICON_BULLET]Liang and Amani: +3% [ICON_FOOD] Food.[NEWLINE][ICON_BULLET]Magnus and Victor: +3% [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]Reyna: +5% [ICON_GOLD] Gold.</Text>
 		</Replace>
 
 		<Replace Tag="LOC_UNIT_MER_GRENZER_DESCRIPTION" Language="en_US">
