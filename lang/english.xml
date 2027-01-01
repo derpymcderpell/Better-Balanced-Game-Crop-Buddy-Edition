@@ -1649,28 +1649,28 @@
 			<Text>Where Men Become Gods</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_LIME_TEO_MEN_BECOME_GODS_DESC" Language="en_US">
-			<Text>When you are Suzerain of a City-state, all [ICON_TRADEROUTE] Trade Routes receive additional yields based on the type of City-state.  If you are suzerain to 2 or more City-states of that type, triple these yields.[NEWLINE]+1 [ICON_FOOD] Food for Religious[NEWLINE]+1 [ICON_PRODUCTION] Production for Millitaristic and Industrial[NEWLINE]+3 [ICON_GOLD] Gold for Commercial[NEWLINE]+1 [ICON_SCIENCE] Science for Scientific[NEWLINE]+1 [ICON_CULTURE] Culture for Cultural.[NEWLINE][ICON_BULLET]Bias: None.</Text>
+			<Text>When you are Suzerain of a City-State, all [ICON_TRADEROUTE] Trade Routes receive additional yields based on the type of City-State. If you are suzerain to 2 or more City-states of that type, triple these yields:[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] Food for Religious[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] Production for Millitaristic and Industrial[NEWLINE][ICON_BULLET]+3 [ICON_GOLD] Gold for Commercial[NEWLINE][ICON_BULLET]+1 [ICON_SCIENCE] Science for Scientific[NEWLINE][ICON_BULLET]+1 [ICON_CULTURE] Culture for Cultural.[NEWLINE][NEWLINE][ICON_BULLET]Bias: None.</Text>
 		</Replace>
 		<!-- = Leader ability -->
 		<Replace Tag="LOC_TRAIT_LEADER_LIME_TEO_OWL_FIRE_IS_BORN_NAME" Language="en_US">
 			<Text>Lord of the West</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_LIME_TEO_OWL_FIRE_IS_BORN_DESC" Language="en_US">
-			<Text>+1 [ICON_TRADEROUTE]Trade route capacity when completing the Pochteca Enclave and its buildings.[NEWLINE]+50% [ICON_PRODUCTION] Production for buildings in the Pochteca Enclave.[NEWLINE]Unlock the unique [ICON_GOVERNOR] Governor, Fire is Born.</Text>
+			<Text>+1 [ICON_TRADEROUTE]Trade route capacity when completing the Pochteca Enclave and its buildings. +50% [ICON_PRODUCTION] Production towards these buildings.[NEWLINE][NEWLINE]Unlock the unique [ICON_GOVERNOR] Governor Fire is Born.</Text>
 		</Replace>
 		<!-- = Unique unit -->
 		<Replace Tag="LOC_UNIT_LIME_TEO_OWL_WARRIOR_NAME" Language="en_US">
 			<Text>Ehuatl Wearer</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_LIME_TEO_OWL_WARRIOR_DESC" Language="en_US">
-			<Text>Unique Swordsman unlocked at Political Philosophy, +1 sight range and does not require strategic resources.</Text>
+			<Text>Unique Swordsman unlocked at Political Philosophy. +1 Sight and does not require strategic resources.</Text>
 		</Replace>
 		<!-- = Unique district -->
 		<Replace Tag="LOC_DISTRICT_LIME_TEO_TOLLAN_NAME" Language="en_US">
 			<Text>Pochteca Enclave</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_LIME_TEO_TOLLAN_DESC" Language="en_US">
-			<Text>Unlocked at State Workforce and replaces the Diplomatic Quarter.[NEWLINE]+1 [ICON_ENVOY] Envoy when built next to a [ICON_DISTRICT_CITY_CENTER] city center.[NEWLINE]Grants a [ICON_GOVERNOR] Governor Title when first completed.[NEWLINE][NEWLINE]Does not count towards district limit based on [ICON_CITIZEN] population and does not provide yields on internal [ICON_TRADEROUTE] trade routes.</Text>
+			<Text>Unlocked at State Workforce and replaces the Diplomatic Quarter.[NEWLINE]+1 [ICON_ENVOY] Envoy when built next to a [ICON_DISTRICT_CITY_CENTER] city center.[NEWLINE]Grants a [ICON_GOVERNOR] Governor Title when first completed.[NEWLINE][NEWLINE]Does not count towards [ICON_DISTRICT] District limit based on [ICON_CITIZEN] Population and does not provide yields on domestic [ICON_TRADEROUTE] Trade Routes.</Text>
 		</Replace>
        
 
@@ -2084,7 +2084,7 @@
 		</Replace>
 		
 		<Replace Tag="LOC_BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE_NAME" Language="en_US">
-			<Text>Anti Static Strategy</Text>
+			<Text>Anti-Static Strategy</Text>
 		</Replace>
 		
 		<Replace Tag="LOC_ABILITY_TOMYRIS_HEAL_AFTER_DEFEATING_UNIT_DESCRIPTION" Language="en_US">
@@ -2463,7 +2463,7 @@
 			<Text>All [ICON_DISTRICT_WONDER] World Wonders provide +6 [ICON_FAITH] Faith.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_ZEN_MEDITATION_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_AMENITIES] Amenity in cities with a specialty district.</Text>
+			<Text>+1 [ICON_AMENITIES] Amenity in Cities with a [ICON_DISTRICT] Specialty District.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_JESUIT_EDUCATION_DESCRIPTION" Language="en_US">
 			<Text>May purchase [ICON_DISTRICT_CAMPUS] Campus and [ICON_DISTRICT_THEATER] Theater Square district buildings with [ICON_FAITH] Faith. Reduce purchase cost for [ICON_DISTRICT_CAMPUS] Campus and [ICON_DISTRICT_THEATER] Theater Square buildings by 15%.</Text>
@@ -2489,42 +2489,45 @@
 		</Replace>
 		<!-- == Founder Beliefs == -->
 		<Replace Tag="LOC_BELIEF_PILGRIMAGE_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_FAITH] Faith for each city following this Religion. Gain an additional +1 [ICON_FAITH] Faith with Theology.</Text>
+			<Text>+2 [ICON_FAITH] Faith for each City following this [ICON_RELIGION] Religion. Gain an additional +1 [ICON_FAITH] Faith with Theology.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_TITHE_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_GOLD] Gold for each city following the Religion. Gain an additional +1 [ICON_GOLD] Gold with Theology.</Text>
+			<Text>+2 [ICON_GOLD] Gold for each City following this [ICON_RELIGION] Religion. Gain an additional +1 [ICON_GOLD] Gold with Theology.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_STEWARDSHIP_DESCRIPTION" Language="en_US">
-			<Text>Each [ICON_DISTRICT_CAMPUS] Campus or [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub district in a city following this Religion provides +2 [ICON_SCIENCE] Science and +2 [ICON_GOLD] Gold respectively.</Text>
+			<Text>Each [ICON_DISTRICT_CAMPUS] Campus or [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub district in a City following this [ICON_RELIGION] Religion provides +2 [ICON_SCIENCE] Science and +2 [ICON_GOLD] Gold respectively.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_STEWARDSHIP_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Each [ICON_DISTRICT_CAMPUS] Campus or [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub district in a city following this Religion provides +2 [ICON_SCIENCE] Science and +2 [ICON_GOLD] Gold respectively.</Text>
+			<Text>Each [ICON_DISTRICT_CAMPUS] Campus or [ICON_DISTRICT_COMMERCIAL_HUB] Commercial Hub district in a City following this [ICON_RELIGION] Religion provides +2 [ICON_SCIENCE] Science and +2 [ICON_GOLD] Gold respectively.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_LAY_MINISTRY_DESCRIPTION" Language="en_US">
-			<Text>Each [ICON_DISTRICT_HOLY_SITE] Holy Site or [ICON_DISTRICT_THEATER] Theater Square district in a city following this Religion provides +2 [ICON_FAITH] Faith and +2 [ICON_CULTURE] Culture respectively.</Text>
+			<Text>Each [ICON_DISTRICT_HOLY_SITE] Holy Site or [ICON_DISTRICT_THEATER] Theater Square district in a City following this [ICON_RELIGION] Religion provides +2 [ICON_FAITH] Faith and +2 [ICON_CULTURE] Culture respectively.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_SCIENCE] Science for every 3 followers of this Religion in other civilizations.</Text>
+			<Text>+1 [ICON_SCIENCE] Science for every 3 followers of this [ICON_RELIGION] Religion in other civilizations.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_WORLD_CHURCH_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_CULTURE] Culture for every 3 followers of this Religion in other civilizations.</Text>
+			<Text>+1 [ICON_CULTURE] Culture for every 3 followers of this [ICON_RELIGION] Religion in other civilizations.</Text>
+		</Replace>
+		<Replace Tag="LOC_BELIEF_SACRED_PLACES_DESCRIPTION" Language="en_US">
+			<Text>+2 [ICON_SCIENCE] Science, [ICON_CULTURE] Culture, [ICON_GOLD] Gold, and [ICON_FAITH] Faith for each City following this [ICON_RELIGION] Religion that has a [ICON_DISTRICT_WONDER] World Wonder.</Text>
 		</Replace>
 		<!-- == Enhancer Beliefs == -->
 		<Replace Tag="LOC_BELIEF_DEFENDER_OF_FAITH_DESCRIPTION" Language="en_US">
 			<Text>Combat units gain +3 [ICON_STRENGTH] Combat Strength when defending within the borders of friendly cities that follow this Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_HOLY_WATERS_DESCRIPTION" Language="en_US">
-			<Text>Increases Healing of your units by +20 within the borders of cities that follow your religion.</Text>
+			<Text>Increases Healing of your units by +20 within the borders of Cities that follow your [ICON_RELIGION] Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_JUST_WAR_DESCRIPTION" Language="en_US">
-			<Text>Combat units gain +5 [ICON_STRENGTH] Combat Strength near foreign cities that follow this Religion.</Text>
+			<Text>Combat units gain +5 [ICON_STRENGTH] Combat Strength near foreign Cities that follow this [ICON_RELIGION] Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_HOLY_ORDER_DESCRIPTION" Language="en_US">
 			<Text>Missionaries and Apostles are 25% cheaper to produce</Text>
 		</Replace>
 		<!-- == Worship Buildings == -->
 		<Replace Tag="LOC_BELIEF_CATHEDRAL_DESCRIPTION" Language="en_US">
-			<Text>Allows construction of Cathedrals (+3 [ICON_FAITH] Faith, 1 slot for a Great Work of any type).</Text>
+			<Text>Allows construction of Cathedrals (+3 [ICON_FAITH] Faith, 1 slot for a [ICON_GreatWork_Sculpture] Great Work of any type).</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_DAR_E_MEHR_DESCRIPTION" Language="en_US">
 			<Text>+2 [ICON_CULTURE] Culture.</Text>
@@ -2551,7 +2554,7 @@
 			<Text>Allows construction of Mosques (+3 [ICON_FAITH] Faith, grants 1 free Missionary of that city's majority [ICON_RELIGION] Religion when constructed, Missionaries and Apostles created here have +2 spreads).</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_MOSQUE_DESCRIPTION" Language="en_US">
-			<Text>Grants 1 free Missionary of that city's majority Religion when constructed. Missionary and Apostles created here have +2 spreads.</Text>
+			<Text>Grants 1 free Missionary of that city's majority [ICON_RELIGION] Religion when constructed. Missionary and Apostles created here have +2 spreads.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_PAGODA_EXPANSION2_DESCRIPTION" Language="en_US">
 			<Text>Allows construction of Pagodas (+3 [ICON_FAITH] Faith, +1 [ICON_InfluencePerTurn] Influence Point per turn).</Text>
