@@ -667,10 +667,10 @@
 		<!-- == GEORGIA == -->
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_DESCRIPTION" Language="en_US">
-			<Text>When making Dedications at the beginning of a [ICON_GLORY_GOLDEN_AGE] Golden Age or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age, receive the [ICON_GLORY_NORMAL_AGE] Normal Age bonus towards improving Era Score in addition to the other bonus.[NEWLINE]+50% [ICON_PRODUCTION] Production towards Walls.[NEWLINE][ICON_BULLET]Bias: T4 Quarry Resources.</Text>
+			<Text>When making Dedications at the beginning of a [ICON_GLORY_GOLDEN_AGE] Golden Age or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age, receive the [ICON_GLORY_NORMAL_AGE] Normal Age bonus towards improving [ICON_GLORY_GOLDEN_AGE] Era Score in addition to the other bonus.[NEWLINE]+50% [ICON_PRODUCTION] Production towards Walls.[NEWLINE][ICON_BULLET]Bias: T4 Quarry Resources.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>When making Dedications at the beginning of a [ICON_GLORY_GOLDEN_AGE] Golden Age or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age, receive the [ICON_GLORY_NORMAL_AGE] Normal Age bonus towards improving Era Score in addition to the other bonus.[NEWLINE]+50% [ICON_PRODUCTION] Production towards Walls.[NEWLINE][ICON_BULLET]Bias: T4 Quarry Resources.</Text>
+			<Text>When making Dedications at the beginning of a [ICON_GLORY_GOLDEN_AGE] Golden Age or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age, receive the [ICON_GLORY_NORMAL_AGE] Normal Age bonus towards improving [ICON_GLORY_GOLDEN_AGE] Era Score in addition to the other bonus.[NEWLINE]+50% [ICON_PRODUCTION] Production towards Walls.[NEWLINE][ICON_BULLET]Bias: T4 Quarry Resources.</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RELIGION_CITY_STATES_DESCRIPTION" Language="en_US">
@@ -3228,13 +3228,13 @@
 			<Text>Free Inquiry Golden Age:[NEWLINE][ICON_TECHBOOSTED] Eurekas provide an additional 10% of technology costs. Commercial Hub and Harbor district's [ICON_GOLD] Gold adjacency bonus provides [ICON_SCIENCE] Science as well.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_SCIENTIFIC_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Free Inquiry Normal Age:[NEWLINE]Gain +1 Era Score each time you trigger a [ICON_TECHBOOSTED] Eureka. +1 Era Score for constructing a building that provides Science as your base yield.</Text>
+			<Text>Free Inquiry Normal Age:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you trigger a [ICON_TECHBOOSTED] Eureka. +1 [ICON_GLORY_GOLDEN_AGE] Era Score for constructing a building that provides Science as your base yield.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_SCIENTIFIC_BONUS_DARK_AGE" Language="en_US">
-			<Text>Free Inquiry Dark Age:[NEWLINE]Gain +1 Era Score each time you trigger a [ICON_TECHBOOSTED] Eureka. +1 Era Score for constructing a building that provides Science as your base yield.</Text>
+			<Text>Free Inquiry Dark Age:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you trigger a [ICON_TECHBOOSTED] Eureka. +1 [ICON_GLORY_GOLDEN_AGE] Era Score for constructing a building that provides Science as your base yield.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_2" Language="en_US">
-			<Text>Free Inquiry: Gain +1 Era Score each time you trigger a [ICON_TECHBOOSTED] Eureka. +1 Era Score for constructing a building that provides Science as your base yield. If chosen at the start of a Golden Age, [ICON_TECHBOOSTED] Eurekas provide an additional 10% of technology costs. Commercial Hub and Harbor district's [ICON_GOLD] Gold adjacency bonus provides [ICON_SCIENCE] Science as well. Classical and Medieval Eras.</Text>
+			<Text>Free Inquiry: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you trigger a [ICON_TECHBOOSTED] Eureka. +1 [ICON_GLORY_GOLDEN_AGE] Era Score for constructing a building that provides Science as your base yield. If chosen at the start of a Golden Age, [ICON_TECHBOOSTED] Eurekas provide an additional 10% of technology costs. Commercial Hub and Harbor district's [ICON_GOLD] Gold adjacency bonus provides [ICON_SCIENCE] Science as well. Classical and Medieval Eras.</Text>
 		</Replace>
 
 		<!-- == Pen, Brush, and Voice == -->		
@@ -3242,13 +3242,13 @@
 			<Text>Pen, Brush, and Voice Golden Age:[NEWLINE][ICON_CivicBoosted] Inspirations provide an additional 10% of civic costs. Each city receives +2 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold for each [ICON_DISTRICT] Specialty District.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_CULTURAL_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Pen, Brush, and Voice Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you trigger an [ICON_CivicBoosted] Inspiration. +1 Era Score for constructing a building with a Great Work Slot.</Text>
+			<Text>Pen, Brush, and Voice Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you trigger an [ICON_CivicBoosted] Inspiration. +1 [ICON_GLORY_GOLDEN_AGE] Era Score for constructing a building with a Great Work Slot.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_CULTURAL_BONUS_DARK_AGE" Language="en_US">
-			<Text>Pen, Brush, and Voice Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you trigger an [ICON_CivicBoosted] Inspiration. +1 Era Score for constructing a building with a Great Work Slot.</Text>
+			<Text>Pen, Brush, and Voice Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you trigger an [ICON_CivicBoosted] Inspiration. +1 [ICON_GLORY_GOLDEN_AGE] Era Score for constructing a building with a Great Work Slot.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_3" Language="en_US">
-			<Text>Pen, Brush, and Voice: Gain +1 Era Score each time you trigger an [ICON_CivicBoosted] Inspiration. +1 Era Score for constructing a building with a Great Work Slot. If chosen at the start of a Golden Age, [ICON_CivicBoosted] Inspirations provide an additional 10% of civic costs. Each city receives +2 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold for each specialty district. Classical and Medieval Eras.</Text>
+			<Text>Pen, Brush, and Voice: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you trigger an [ICON_CivicBoosted] Inspiration. +1 [ICON_GLORY_GOLDEN_AGE] Era Score for constructing a building with a Great Work Slot. If chosen at the start of a Golden Age, [ICON_CivicBoosted] Inspirations provide an additional 10% of civic costs. Each city receives +2 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold for each specialty district. Classical and Medieval Eras.</Text>
 		</Replace>
 
 		<!-- == Exodus of the Evangelists (Drums of War) == -->
@@ -3259,13 +3259,13 @@
 			<Text>Drums of War Golden Age:[NEWLINE]+2 Horses, Iron, and Niter per turn once discovered. +15% [ICON_PRODUCTION] Production toward military units. +1 [ICON_PRODUCTION] Production for Encampments and their Buildings. Combat victories provide [ICON_CULTURE] Culture equal to 40% of the [ICON_STRENGTH] Combat Strength of the defeated unit.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_RELIGIOUS_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Drums of War Normal Age:[NEWLINE]Gain +1 Era Score each time you recruit a Great Person.</Text>
+			<Text>Drums of War Normal Age:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you recruit a Great Person.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_RELIGIOUS_BONUS_DARK_AGE" Language="en_US">
-			<Text>Drums of War Dark Age:[NEWLINE]Gain +1 Era Score each time you recruit a Great Person.</Text>
+			<Text>Drums of War Dark Age:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you recruit a Great Person.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_4" Language="en_US">
-			<Text>Drums of War: Gain +1 Era Score each time you recruit a Great Person. If chosen at the start of a Golden Age, +2 Strategic Resources of each type discovered per turn. +15% [ICON_PRODUCTION] Production toward military units. +1 [ICON_PRODUCTION] Production for Encampments and their Buildings. Combat victories provide [ICON_CULTURE] Culture equal to 40% of the [ICON_STRENGTH] Combat Strength of the defeated unit. Classical and Medieval Eras.</Text>
+			<Text>Drums of War: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you recruit a Great Person. If chosen at the start of a Golden Age, +2 Strategic Resources of each type discovered per turn. +15% [ICON_PRODUCTION] Production toward military units. +1 [ICON_PRODUCTION] Production for Encampments and their Buildings. Combat victories provide [ICON_CULTURE] Culture equal to 40% of the [ICON_STRENGTH] Combat Strength of the defeated unit. Classical and Medieval Eras.</Text>
 		</Replace>
 
 		<!-- == Monumentality == -->
@@ -3273,13 +3273,13 @@
 			<Text>Monumentality Golden Age:[NEWLINE]+2 [ICON_MOVEMENT] Movement for all Builders. May purchase civilian units with [ICON_FAITH] Faith. Builders and Settlers are 10% cheaper to purchase with [ICON_FAITH] Faith and [ICON_GOLD] Gold.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_INFRASTRUCTURE_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Monumentality Golden Age:[NEWLINE]Gain +1 Era Score each time you construct a new [ICON_DISTRICT] Specialty District.</Text>
+			<Text>Monumentality Golden Age:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you construct a new [ICON_DISTRICT] Specialty District.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_INFRASTRUCTURE_BONUS_DARK_AGE" Language="en_US">
-			<Text>Monumentality Golden Age:[NEWLINE]Gain +1 Era Score each time you construct a new [ICON_DISTRICT] Specialty District.</Text>
+			<Text>Monumentality Golden Age:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you construct a new [ICON_DISTRICT] Specialty District.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_5" Language="en_US">
-			<Text>Monumentality: Gain +1 Era Score each time you construct a new [ICON_DISTRICT] Specialty District. If chosen at the start of a Golden Age, +2 [ICON_MOVEMENT] Movement for all Builders. May purchase civilian units with [ICON_FAITH] Faith. Builders and Settlers are 10% cheaper to purchase with [ICON_FAITH] Faith and [ICON_GOLD] Gold. Classical and Medieval Eras.</Text>
+			<Text>Monumentality: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you construct a new [ICON_DISTRICT] Specialty District. If chosen at the start of a Golden Age, +2 [ICON_MOVEMENT] Movement for all Builders. May purchase civilian units with [ICON_FAITH] Faith. Builders and Settlers are 10% cheaper to purchase with [ICON_FAITH] Faith and [ICON_GOLD] Gold. Classical and Medieval Eras.</Text>
 		</Replace>
 
 		<!-- == Hic Sunt Dracones == -->		
@@ -3287,13 +3287,13 @@
 			<Text>Hic Sunt Dracones Golden Age:[NEWLINE]+3 starting [ICON_CITIZEN] Population for newly settled cities. +100% [ICON_PRODUCTION] Production toward the first 2 districts of a city. +2 [ICON_MOVEMENT] Movement for settlers, naval units, and embarked units.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_EXPLORATION_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Hic Sunt Dracones Dedication Bonus:[NEWLINE]Gain +3 Era Score each time you discover a new Continent or natural wonder. Gain +1 Era Score each time you kill a non-Barbarian naval unit in combat.</Text>
+			<Text>Hic Sunt Dracones Dedication Bonus:[NEWLINE]Gain +3 [ICON_GLORY_GOLDEN_AGE] Era Score each time you discover a new Continent or natural wonder. Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian naval unit in combat.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_EXPLORATION_BONUS_DARK_AGE" Language="en_US">
-			<Text>Hic Sunt Dracones Dedication Bonus:[NEWLINE]Gain +3 Era Score each time you discover a new Continent or natural wonder. Gain +1 Era Score each time you kill a non-Barbarian naval unit in combat.</Text>
+			<Text>Hic Sunt Dracones Dedication Bonus:[NEWLINE]Gain +3 [ICON_GLORY_GOLDEN_AGE] Era Score each time you discover a new Continent or natural wonder. Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian naval unit in combat.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_6" Language="en_US">
-			<Text>Hic Sunt Dracones: Gain +3 Era Score each time you discover a new Continent or natural wonder. Gain +1 Era Score each time you kill a non-barbarian naval unit in combat. If chosen at the start of a Golden Age, +3 starting [ICON_CITIZEN] Population for newly settled cities. +100% [ICON_PRODUCTION] Production toward the first 2 districts of a city. +2 [ICON_MOVEMENT] Movement for settlers, naval units, and embarked units. Renaissance Era only.</Text>
+			<Text>Hic Sunt Dracones: Gain +3 [ICON_GLORY_GOLDEN_AGE] Era Score each time you discover a new Continent or natural wonder. Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-barbarian naval unit in combat. If chosen at the start of a Golden Age, +3 starting [ICON_CITIZEN] Population for newly settled cities. +100% [ICON_PRODUCTION] Production toward the first 2 districts of a city. +2 [ICON_MOVEMENT] Movement for settlers, naval units, and embarked units. Renaissance Era only.</Text>
 		</Replace>
 
 		<!-- == Reform the Coinage == -->
@@ -3301,13 +3301,13 @@
 			<Text>Reform the Coinage Golden Age:[NEWLINE]Your Traders cannot be plundered. International [ICON_TradeRoute] Trade Routes provide +3 [ICON_Gold] Gold per specialty district in the foreign city.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_ECONOMIC_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Reform the Coinage Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you successfully complete a [ICON_TradeRoute] Trade Route.</Text>
+			<Text>Reform the Coinage Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you successfully complete a [ICON_TradeRoute] Trade Route.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_ECONOMIC_BONUS_DARK_AGE" Language="en_US">
-			<Text>Reform the Coinage Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you successfully complete a [ICON_TradeRoute] Trade Route.</Text>
+			<Text>Reform the Coinage Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you successfully complete a [ICON_TradeRoute] Trade Route.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_7" Language="en_US">
-			<Text>Reform the Coinage: Gain +1 Era Score each time you successfully complete a [ICON_TradeRoute] Trade Route.  If chosen at the start of a Golden Age, your Traders cannot be plundered. International [ICON_TradeRoute] Trade Routes provide +3 [ICON_Gold] Gold per specialty district in the foreign city. Renaissance Era only.</Text>
+			<Text>Reform the Coinage: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you successfully complete a [ICON_TradeRoute] Trade Route.  If chosen at the start of a Golden Age, your Traders cannot be plundered. International [ICON_TradeRoute] Trade Routes provide +3 [ICON_Gold] Gold per specialty district in the foreign city. Renaissance Era only.</Text>
 		</Replace>
 
 		<!-- == Heartbeat of Steam == -->
@@ -3315,13 +3315,13 @@
 			<Text>Heartbeat of Steam Golden Age:[NEWLINE]+10% [ICON_Production] Production toward Industrial era and later wonders. Campus district's [ICON_SCIENCE] Science adjacency bonus provides [ICON_PRODUCTION] Production as well. +25% [ICON_PRODUCTION] Production on Projects.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_INDUSTRIAL_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Heartbeat of Steam Dedication Bonus:[NEWLINE]Gain +1 Era Score  for each Industrial or later building constructed.</Text>
+			<Text>Heartbeat of Steam Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score  for each Industrial or later building constructed.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_INDUSTRIAL_BONUS_DARK_AGE" Language="en_US">
-			<Text>Heartbeat of Steam Dedication Bonus:[NEWLINE]Gain +1 Era Score  for each Industrial or later building constructed.</Text>
+			<Text>Heartbeat of Steam Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score  for each Industrial or later building constructed.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_8" Language="en_US">
-			<Text>Heartbeat of Steam: Gain +2 Era Score  for each Industrial or later building constructed. If chosen at the start of a Golden Age, +10% [ICON_Production] Production toward Industrial era and later wonders. Campus district's [ICON_SCIENCE] Science adjacency bonus provides [ICON_PRODUCTION] Production as well. +25% [ICON_PRODUCTION] Production on Projects. Renaissance Era only.</Text>
+			<Text>Heartbeat of Steam: Gain +2 [ICON_GLORY_GOLDEN_AGE] Era Score  for each Industrial or later building constructed. If chosen at the start of a Golden Age, +10% [ICON_Production] Production toward Industrial era and later wonders. Campus district's [ICON_SCIENCE] Science adjacency bonus provides [ICON_PRODUCTION] Production as well. +25% [ICON_PRODUCTION] Production on Projects. Renaissance Era only.</Text>
 		</Replace>
 
 		<!-- == To Arms! == -->
@@ -3332,13 +3332,13 @@
 			<Text>To Arms! Golden Age:[NEWLINE]Unlock a special Casus Belli which gives 75% less warmonger penalties than Formal War and can be used immediately after Denouncing the target. +15% [ICON_PRODUCTION] Production towards military units. All military units gain +10 [ICON_STRENGTH] Combat Strength against cities.</Text>
 		</Replace> == -->
 		<Replace Tag="LOC_MOMENT_CATEGORY_MILITARY_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>To Arms! Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you kill a non-Barbarian Corps in combat and +2 Era Score each time you kill a non-Barbarian Army in combat.</Text>
+			<Text>To Arms! Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian Corps in combat and +2 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian Army in combat.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_MILITARY_BONUS_DARK_AGE" Language="en_US">
-			<Text>To Arms! Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you kill a non-Barbarian Corps in combat and +2 Era Score each time you kill a non-Barbarian Army in combat.</Text>
+			<Text>To Arms! Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian Corps in combat and +2 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian Army in combat.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_9" Language="en_US">
-			<Text>To Arms!: Gain +1 Era Score each time you kill a non-barbarian [ICON_CORPS] Corps in combat and +2 Era Score each time you kill a non-barbarian [ICON_ARMY] Army in combat. If chosen at the start of a Golden Age, +15% [ICON_PRODUCTION] Production towards military units and military units gain +10 [ICON_STRENGTH] Combat Strength against cities. Renaissance and Industrial Eras.</Text>
+			<Text>To Arms!: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-barbarian [ICON_CORPS] Corps in combat and +2 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-barbarian [ICON_ARMY] Army in combat. If chosen at the start of a Golden Age, +15% [ICON_PRODUCTION] Production towards military units and military units gain +10 [ICON_STRENGTH] Combat Strength against cities. Renaissance and Industrial Eras.</Text>
 		</Replace>
 		<Row Tag="LOC_MILITARY_GA_BUFF_DESCRIPTION" Language="en_US">
 			<Text>+10 [ICON_STRENGTH] Combat Strength against defensible districts (To Arms! Golden Age dedication).</Text>
@@ -3352,13 +3352,13 @@
 			<Text>Bodyguard of Lies Golden Age:[NEWLINE]Spies take no time to establish their presence in another civilization's city. Time to complete all offensive missions reduced by 25%.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_ESPIONAGE_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Bodyguard of Lies Dedication Bonus:[NEWLINE]Gain +1 Era Score for each successful offensive Spy operation.</Text>
+			<Text>Bodyguard of Lies Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each successful offensive Spy operation.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_ESPIONAGE_BONUS_DARK_AGE" Language="en_US">
-			<Text>Bodyguard of Lies Dedication Bonus:[NEWLINE]Gain +1 Era Score for each successful offensive Spy operation.</Text>
+			<Text>Bodyguard of Lies Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each successful offensive Spy operation.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_10" Language="en_US">
-			<Text>Bodyguard of Lies: Gain +1 Era Score for each successful offensive Spy operation. If chosen at the start of a Golden Age, Spies take no time to establish presence in an enemy city. Time to complete all offensive missions reduced by 25%. Industrial and later Eras.</Text>
+			<Text>Bodyguard of Lies: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each successful offensive Spy operation. If chosen at the start of a Golden Age, Spies take no time to establish presence in an enemy city. Time to complete all offensive missions reduced by 25%. Industrial and later Eras.</Text>
 		</Replace>
 
 		<!-- == Wish You Were Here == -->
@@ -3366,13 +3366,13 @@
 			<Text>Wish You Were Here Golden Age:[NEWLINE]Cities with [ICON_Governor] Governors receive +50%  [ICON_Tourism] Tourism from World Wonders. Tiles within cities with a National Park receive +1 Appeal. Each city generates +2 [ICON_GREATMUSICIAN] Great Muscician points per turn, doubled if the city has a Broadcast Center.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_TOURISM_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Wish You Were Here Dedication Bonus:[NEWLINE]Gain +1 Era Score for each Artifact extracted.</Text>
+			<Text>Wish You Were Here Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each Artifact extracted.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_TOURISM_BONUS_DARK_AGE" Language="en_US">
-			<Text>Wish You Were Here Dedication Bonus:[NEWLINE]Gain +1 Era Score for each Artifact extracted.</Text>
+			<Text>Wish You Were Here Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each Artifact extracted.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_11" Language="en_US">
-			<Text>Wish You Were Here:  Gain +1 Era Score for each Artifact extracted. If chosen at the start of a Golden Age, Cities with [ICON_Governor] Governors receive +50%  [ICON_Tourism] Tourism from World Wonders. Tiles within cities with a National Park receive +1 Appeal. Each city generates +2 [ICON_GREATMUSICIAN] Great Muscician points per turn, doubled if the city has a Broadcast Center.</Text>
+			<Text>Wish You Were Here:  Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each Artifact extracted. If chosen at the start of a Golden Age, Cities with [ICON_Governor] Governors receive +50%  [ICON_Tourism] Tourism from World Wonders. Tiles within cities with a National Park receive +1 Appeal. Each city generates +2 [ICON_GREATMUSICIAN] Great Muscician points per turn, doubled if the city has a Broadcast Center.</Text>
 		</Replace>
 
 		<!-- == Sky and Stars == -->
@@ -3380,13 +3380,13 @@
 			<Text>Sky and Stars Golden Age:[NEWLINE]Receive the Eurekas for Smart Materials and Offworld Mission. +100% XP earned for all Air Units. Aluminum mines accumulate +2 more resources per turn.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_AERONAUTICAL_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Sky and Stars Dedication Bonus:[NEWLINE]Gain +1 Era Score for each Aerodrome building constructed. Gain +1 Era Score each time a [ICON_GreatPerson] Great Person is earned or purchased.</Text>
+			<Text>Sky and Stars Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each Aerodrome building constructed. Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time a [ICON_GreatPerson] Great Person is earned or purchased.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_AERONAUTICAL_BONUS_DARK_AGE" Language="en_US">
-			<Text>Sky and Stars Dedication Bonus:[NEWLINE]Gain +1 Era Score for each Aerodrome building constructed. Gain +1 Era Score each time a [ICON_GreatPerson] Great Person is earned or purchased.</Text>
+			<Text>Sky and Stars Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each Aerodrome building constructed. Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time a [ICON_GreatPerson] Great Person is earned or purchased.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_12" Language="en_US">
-			<Text>Sky and Stars: Gain +1 Era Score for each Aerodrome building constructed. Gain +1 Era Score each time a [ICON_GreatPerson] Great Person is earned or purchased. If chosen at the start of a Golden Age, Receive the Eurekas for Smart Materials and Offworld Mission. +100% XP earned for all Air Units. Aluminum mines accumulate +2 more resources per turn. Industrial and later Eras.</Text>
+			<Text>Sky and Stars: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score for each Aerodrome building constructed. Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time a [ICON_GreatPerson] Great Person is earned or purchased. If chosen at the start of a Golden Age, Receive the Eurekas for Smart Materials and Offworld Mission. +100% XP earned for all Air Units. Aluminum mines accumulate +2 more resources per turn. Industrial and later Eras.</Text>
 		</Replace>
 
 		<!-- == Automaton Warefare == -->
@@ -3394,13 +3394,13 @@
 			<Text>Automaton Warfare Golden Age:[NEWLINE]Gain a Giant Death Robot in your capital if you have unlocked Robotics. +25% [ICON_PRODUCTION] Production toward GDRs. Receive 3 [ICON_Resource_Uranium] Uranium per turn. [ICON_Resource_Uranium] Uranium mines accumulate +1 more resource per turn.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_AUTOMATON_BONUS_NORMAL_AGE" Language="en_US">
-			<Text>Automaton Warfare Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you kill a non-Barbarian unit with a Giant Death Robot.</Text>
+			<Text>Automaton Warfare Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian unit with a Giant Death Robot.</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_AUTOMATON_BONUS_DARK_AGE" Language="en_US">
-			<Text>Automaton Warfare Dedication Bonus:[NEWLINE]Gain +1 Era Score each time you kill a non-Barbarian unit with a Giant Death Robot.</Text>
+			<Text>Automaton Warfare Dedication Bonus:[NEWLINE]Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian unit with a Giant Death Robot.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_13" Language="en_US">
-			<Text>Automaton Warfare: Gain +1 Era Score each time you kill a non-Barbarian unit with a Giant Death Robot. If chosen at the start of a Golden Age, gain a Giant Death Robot in your capital. Receive 3 [ICON_Resource_Uranium] Uranium per turn. [ICON_Resource_Uranium] Uranium mines accumulate +1 more resource per turn. Modern and later Eras.</Text>
+			<Text>Automaton Warfare: Gain +1 [ICON_GLORY_GOLDEN_AGE] Era Score each time you kill a non-Barbarian unit with a Giant Death Robot. If chosen at the start of a Golden Age, gain a Giant Death Robot in your capital. Receive 3 [ICON_Resource_Uranium] Uranium per turn. [ICON_Resource_Uranium] Uranium mines accumulate +1 more resource per turn. Modern and later Eras.</Text>
 		</Replace>
 
 
@@ -4880,7 +4880,7 @@
 
 		<!-- POLAND -->		
 		<Replace Tag="LOC_TRAIT_LEADER_JFD_NATIONAL_EDUCATION_DESCRIPTION" Language="en_US">
-			<Text>Strategic Resources and improved tiles gains bonus yields next to Encampment and its buildings (do not stacks) : [NEWLINE]- District : +1 [ICON_FOOD] Food [NEWLINE]- Barracks and Stable : +1 [ICON_Culture] Culture[NEWLINE]- Armory : +1 [ICON_SCIENCE] Science[NEWLINE]- Military Academy : +1 [ICON_PRODUCTION] Production.[NEWLINE][NEWLINE]Gain the Uhlan unique unit when they research the Metal Casting technology.</Text>
+			<Text>Strategic Resources and improved tiles gain non-stacking bonus yields when adjecent to [ICON_DISTRICT_ENCAMPMENT] Encampments and their Buildings: [NEWLINE][ICON_BULLET]District: +1 [ICON_FOOD] Food [NEWLINE][ICON_BULLET]Barracks and Stable: +1 [ICON_Culture] Culture[NEWLINE][ICON_BULLET]Armory: +1 [ICON_SCIENCE] Science[NEWLINE][ICON_BULLET]Military Academy: +1 [ICON_PRODUCTION] Production.[NEWLINE][NEWLINE]+1 [ICON_GLORY_GOLDEN_AGE] Era Score when completing an [ICON_DISTRICT_ENCAMPMENT] Encampment.[NEWLINE][NEWLINE]Gain the Uhlan unique unit when they research the Metal Casting technology.</Text>
 		</Replace>
 		
 		<!-- TAINO - Anacaona -->
